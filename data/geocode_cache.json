@@ -1,0 +1,1131 @@
+{
+ "aarhus|are": null,
+ "abilene, tx|usa": {
+  "lat": 32.4536,
+  "lng": -99.7311
+ },
+ "ahmadnagar|ind": {
+  "lat": 23.6816,
+  "lng": 77.7069
+ },
+ "ahmedabad|ind": {
+  "lat": 23.0215,
+  "lng": 72.5801
+ },
+ "akola|ind": {
+  "lat": 20.7618,
+  "lng": 77.1921
+ },
+ "akron, oh|usa": {
+  "lat": 41.0831,
+  "lng": -81.5185
+ },
+ "allahabad|ind": {
+  "lat": 25.4381,
+  "lng": 81.8338
+ },
+ "alpharetta, ga|usa": {
+  "lat": 34.0756,
+  "lng": -84.2946
+ },
+ "amravati|ind": {
+  "lat": 21.1545,
+  "lng": 77.6443
+ },
+ "anchorage, ak|usa": {
+  "lat": 61.2163,
+  "lng": -149.8949
+ },
+ "andhra pradesh|ind": {
+  "lat": 15.9241,
+  "lng": 80.1864
+ },
+ "ankleshwar|ind": {
+  "lat": 21.6293,
+  "lng": 72.9945
+ },
+ "annapolis, md|usa": {
+  "lat": 38.9786,
+  "lng": -76.4928
+ },
+ "aventura, fl|usa": {
+  "lat": 25.9565,
+  "lng": -80.1392
+ },
+ "bainbridge island, wa|usa": {
+  "lat": 47.6515,
+  "lng": -122.5247
+ },
+ "batavia, il|usa": {
+  "lat": 41.85,
+  "lng": -88.3126
+ },
+ "baton rouge, la|usa": {
+  "lat": 30.4494,
+  "lng": -91.187
+ },
+ "beckley, wv|usa": {
+  "lat": 37.7782,
+  "lng": -81.1882
+ },
+ "belgaum|ind": {
+  "lat": 15.8573,
+  "lng": 74.5069
+ },
+ "bellevue, wa|usa": {
+  "lat": 47.6144,
+  "lng": -122.1923
+ },
+ "beloeil|can": {
+  "lat": 45.5643,
+  "lng": -73.204
+ },
+ "bengaluru|sgp": null,
+ "bensalem, pa|usa": {
+  "lat": 40.1046,
+  "lng": -74.9513
+ },
+ "berwick, pa|usa": {
+  "lat": 41.0602,
+  "lng": -76.2461
+ },
+ "bharuch|ind": {
+  "lat": 21.708,
+  "lng": 72.9957
+ },
+ "bhiwani|ind": {
+  "lat": 28.7932,
+  "lng": 76.1391
+ },
+ "bidar|ind": {
+  "lat": 18.0207,
+  "lng": 77.2487
+ },
+ "bihar|ind": {
+  "lat": 25.6441,
+  "lng": 85.9065
+ },
+ "birmingham, mi|usa": {
+  "lat": 42.5467,
+  "lng": -83.2113
+ },
+ "blainville|can": {
+  "lat": 45.6793,
+  "lng": -73.8762
+ },
+ "bloomfield hills, mi|usa": {
+  "lat": 42.5836,
+  "lng": -83.2455
+ },
+ "bloomington, mn|usa": {
+  "lat": 44.8322,
+  "lng": -93.3205
+ },
+ "boca raton, fl|usa": {
+  "lat": 26.3587,
+  "lng": -80.0831
+ },
+ "boise, id|usa": {
+  "lat": 43.6166,
+  "lng": -116.2009
+ },
+ "bolingbrook, il|usa": {
+  "lat": 41.7003,
+  "lng": -88.0718
+ },
+ "boulder, co|usa": {
+  "lat": 40.015,
+  "lng": -105.2705
+ },
+ "bowling green, ky|usa": {
+  "lat": 36.9929,
+  "lng": -86.4429
+ },
+ "bowmanville|can": {
+  "lat": 43.9123,
+  "lng": -78.6892
+ },
+ "brampton|can": {
+  "lat": 43.6858,
+  "lng": -79.7599
+ },
+ "brantford|can": {
+  "lat": 43.1408,
+  "lng": -80.2632
+ },
+ "bridgeport, ct|usa": {
+  "lat": 41.1793,
+  "lng": -73.1888
+ },
+ "brooklyn, oh|usa": {
+  "lat": 41.4398,
+  "lng": -81.7406
+ },
+ "broomfield, co|usa": {
+  "lat": 39.9404,
+  "lng": -105.0521
+ },
+ "brossard|can": {
+  "lat": 45.4555,
+  "lng": -73.4679
+ },
+ "brunswick, me|usa": {
+  "lat": 43.9167,
+  "lng": -69.9659
+ },
+ "bruxelles|bel": {
+  "lat": 50.8467,
+  "lng": 4.3525
+ },
+ "burlington, vt|usa": {
+  "lat": 44.4762,
+  "lng": -73.2129
+ },
+ "burlington|can": {
+  "lat": 43.3249,
+  "lng": -79.7967
+ },
+ "burnaby|can": {
+  "lat": 49.2434,
+  "lng": -122.9725
+ },
+ "butler, pa|usa": {
+  "lat": 40.8605,
+  "lng": -79.8971
+ },
+ "campinas|bra": {
+  "lat": -22.9056,
+  "lng": -47.0596
+ },
+ "canonsburg, pa|usa": {
+  "lat": 40.2588,
+  "lng": -80.1867
+ },
+ "cap rouge|can": {
+  "lat": 46.7499,
+  "lng": -71.3453
+ },
+ "cape breton|can": {
+  "lat": 46.0137,
+  "lng": -60.214
+ },
+ "cardston|can": {
+  "lat": 49.2001,
+  "lng": -113.3166
+ },
+ "cdmx|mex": {
+  "lat": 19.3208,
+  "lng": -99.1515
+ },
+ "chandigarh|ind": {
+  "lat": 30.7334,
+  "lng": 76.7797
+ },
+ "chattanooga, tn|usa": {
+  "lat": 35.0457,
+  "lng": -85.3095
+ },
+ "cherry hill, nj|usa": {
+  "lat": 39.9348,
+  "lng": -75.0307
+ },
+ "chhattisgarh|ind": {
+  "lat": 21.6637,
+  "lng": 81.8406
+ },
+ "ciudad autónoma de buenos aires|arg": {
+  "lat": -34.6096,
+  "lng": -58.3888
+ },
+ "ciudad de mexico|mex": {
+  "lat": 19.4326,
+  "lng": -99.1332
+ },
+ "coimbatore|ind": {
+  "lat": 11.0018,
+  "lng": 76.9628
+ },
+ "columbia, tn|usa": {
+  "lat": 35.6148,
+  "lng": -87.0338
+ },
+ "coral gables|usa": {
+  "lat": 25.7331,
+  "lng": -80.2585
+ },
+ "corvallis, or|usa": {
+  "lat": 44.5646,
+  "lng": -123.262
+ },
+ "costa mesa, ca|usa": {
+  "lat": 33.6633,
+  "lng": -117.9033
+ },
+ "covington, wa|usa": {
+  "lat": 47.3658,
+  "lng": -122.1002
+ },
+ "cypress, tx|usa": {
+  "lat": 29.9691,
+  "lng": -95.6972
+ },
+ "daerah khusus ibukota jakarta|idn": {
+  "lat": -6.1754,
+  "lng": 106.8272
+ },
+ "dayton, oh|usa": {
+  "lat": 39.7589,
+  "lng": -84.1916
+ },
+ "dharwad|ind": {
+  "lat": 15.3707,
+  "lng": 75.1333
+ },
+ "dollard-des-ormeaux|can": {
+  "lat": 45.4842,
+  "lng": -73.8065
+ },
+ "dorset|gbr": {
+  "lat": 50.75,
+  "lng": -2.3333
+ },
+ "dubai|hkg": null,
+ "durango, co|usa": {
+  "lat": 37.2769,
+  "lng": -107.8766
+ },
+ "east hartford, ct|usa": {
+  "lat": 41.7679,
+  "lng": -72.6445
+ },
+ "eau claire, wi|usa": {
+  "lat": 44.8113,
+  "lng": -91.4985
+ },
+ "edina, mn|usa": {
+  "lat": 44.8897,
+  "lng": -93.3501
+ },
+ "edmonton|can": {
+  "lat": 53.5462,
+  "lng": -113.4912
+ },
+ "elgin, il|usa": {
+  "lat": 42.0373,
+  "lng": -88.2811
+ },
+ "ernakulam|ind": {
+  "lat": 9.9837,
+  "lng": 76.274
+ },
+ "european union|gbr": null,
+ "evansville, in|usa": {
+  "lat": 37.9705,
+  "lng": -87.5716
+ },
+ "faridabad|ind": {
+  "lat": 28.4031,
+  "lng": 77.3106
+ },
+ "for those who work at home, oh|usa": null,
+ "fort frances|can": {
+  "lat": 48.6114,
+  "lng": -93.3968
+ },
+ "fort lauderdale, fl|usa": {
+  "lat": 26.1223,
+  "lng": -80.1434
+ },
+ "fort myers, fl|usa": {
+  "lat": 26.6406,
+  "lng": -81.8723
+ },
+ "fort wayne, in|usa": {
+  "lat": 41.08,
+  "lng": -85.1386
+ },
+ "fort worth, tx|usa": {
+  "lat": 32.7532,
+  "lng": -97.3327
+ },
+ "fort wright, ky|usa": {
+  "lat": 39.0517,
+  "lng": -84.5341
+ },
+ "frankfurt a. main|deu": {
+  "lat": 50.1106,
+  "lng": 8.6821
+ },
+ "franklin, tn|usa": {
+  "lat": 35.9252,
+  "lng": -86.8689
+ },
+ "frederick, md|usa": {
+  "lat": 39.4158,
+  "lng": -77.4128
+ },
+ "fredericksburg, va|usa": {
+  "lat": 38.3001,
+  "lng": -77.4571
+ },
+ "fresno, ca|usa": {
+  "lat": 36.7394,
+  "lng": -119.7848
+ },
+ "gandhidham|ind": {
+  "lat": 23.0719,
+  "lng": 70.1317
+ },
+ "gandhinagar|ind": {
+  "lat": 23.2233,
+  "lng": 72.6492
+ },
+ "geneva|sgp": null,
+ "georgetown, de|usa": {
+  "lat": 38.6901,
+  "lng": -75.3859
+ },
+ "ghaziabad|ind": {
+  "lat": 28.775,
+  "lng": 77.4587
+ },
+ "grand rapids, mi|usa": {
+  "lat": 42.9632,
+  "lng": -85.6679
+ },
+ "grandview heights, oh|usa": {
+  "lat": 39.9819,
+  "lng": -83.045
+ },
+ "greenbelt, md|usa": {
+  "lat": 39.0046,
+  "lng": -76.8757
+ },
+ "greensburg, pa|usa": {
+  "lat": 40.3025,
+  "lng": -79.5443
+ },
+ "greenwood village|usa": {
+  "lat": 39.6172,
+  "lng": -104.9508
+ },
+ "hajipur|ind": {
+  "lat": 25.6906,
+  "lng": 85.209
+ },
+ "hampstead, md|usa": {
+  "lat": 39.6028,
+  "lng": -76.8535
+ },
+ "harrisburg, pa|usa": {
+  "lat": 40.2663,
+  "lng": -76.8861
+ },
+ "hartford, ct|usa": {
+  "lat": 41.7662,
+  "lng": -72.6733
+ },
+ "havelock|can": {
+  "lat": 45.0453,
+  "lng": -73.7585
+ },
+ "heathrow, fl|usa": {
+  "lat": 28.7784,
+  "lng": -81.3746
+ },
+ "hisar|ind": {
+  "lat": 29.2397,
+  "lng": 75.8175
+ },
+ "hong kong|chn": {
+  "lat": 22.2818,
+  "lng": 114.1583
+ },
+ "hong kong|jpn": null,
+ "hong kong|sgp": {
+  "lat": 23.3944,
+  "lng": 113.4892
+ },
+ "houston|hkg": null,
+ "hubli-dharwad|ind": {
+  "lat": 15.3518,
+  "lng": 75.138
+ },
+ "idaho falls, id|usa": {
+  "lat": 43.4888,
+  "lng": -112.0363
+ },
+ "indianapolis, in|usa": {
+  "lat": 39.7683,
+  "lng": -86.1584
+ },
+ "irving, tx|usa": {
+  "lat": 32.8295,
+  "lng": -96.9442
+ },
+ "iselin, nj|usa": {
+  "lat": 40.5725,
+  "lng": -74.3163
+ },
+ "jacksonville, fl|usa": {
+  "lat": 30.3262,
+  "lng": -81.6579
+ },
+ "jamnagar|ind": {
+  "lat": 22.4732,
+  "lng": 70.0552
+ },
+ "janesville, wi|usa": {
+  "lat": 42.683,
+  "lng": -89.0227
+ },
+ "jersey city, nj|usa": {
+  "lat": 40.7216,
+  "lng": -74.0475
+ },
+ "jhansi|ind": {
+  "lat": 25.5299,
+  "lng": 78.6528
+ },
+ "jharkhand|ind": {
+  "lat": 23.456,
+  "lng": 85.2557
+ },
+ "kalyan|ind": {
+  "lat": 19.2397,
+  "lng": 73.1366
+ },
+ "kanpur|ind": {
+  "lat": 26.4609,
+  "lng": 80.3218
+ },
+ "kelowna|can": {
+  "lat": 49.8879,
+  "lng": -119.4959
+ },
+ "kenora|can": {
+  "lat": 54.0246,
+  "lng": -89.1618
+ },
+ "kent, wa|usa": {
+  "lat": 47.3827,
+  "lng": -122.227
+ },
+ "kochi|ind": {
+  "lat": 9.9679,
+  "lng": 76.2444
+ },
+ "kolhapur|ind": {
+  "lat": 16.7028,
+  "lng": 74.2405
+ },
+ "kottayam|ind": {
+  "lat": 9.6287,
+  "lng": 76.6455
+ },
+ "kozhikode|ind": {
+  "lat": 11.2451,
+  "lng": 75.7755
+ },
+ "lake oswego, or|usa": {
+  "lat": 45.4207,
+  "lng": -122.6706
+ },
+ "lake worth, fl|usa": {
+  "lat": 26.616,
+  "lng": -80.057
+ },
+ "lancaster, pa|usa": {
+  "lat": 40.038,
+  "lng": -76.3057
+ },
+ "las vegas, nv|usa": {
+  "lat": 36.1674,
+  "lng": -115.1484
+ },
+ "latur|ind": {
+  "lat": 18.3553,
+  "lng": 76.7549
+ },
+ "laval|can": {
+  "lat": 45.606,
+  "lng": -73.7344
+ },
+ "layton, ut|usa": {
+  "lat": 41.0751,
+  "lng": -111.9742
+ },
+ "lexington, ky|usa": {
+  "lat": 38.0464,
+  "lng": -84.497
+ },
+ "little rock, ar|usa": {
+  "lat": 34.7465,
+  "lng": -92.2896
+ },
+ "london|are": null,
+ "london|fra": {
+  "lat": 46.6296,
+  "lng": 5.0978
+ },
+ "london|hkg": null,
+ "london|jey": null,
+ "london|sgp": null,
+ "long beach, ca|usa": {
+  "lat": 33.769,
+  "lng": -118.1916
+ },
+ "louisville, ky|usa": {
+  "lat": 38.2542,
+  "lng": -85.7594
+ },
+ "lucknow|ind": {
+  "lat": 26.8381,
+  "lng": 80.9346
+ },
+ "madhya pradesh|ind": {
+  "lat": 23.8143,
+  "lng": 77.5341
+ },
+ "madison, wi|usa": {
+  "lat": 43.0747,
+  "lng": -89.3842
+ },
+ "manchester, nh|usa": {
+  "lat": 42.9956,
+  "lng": -71.4548
+ },
+ "manchester|usa": {
+  "lat": 42.9956,
+  "lng": -71.4548
+ },
+ "mangalore|ind": {
+  "lat": 12.8698,
+  "lng": 74.843
+ },
+ "maple valley, wa|usa": {
+  "lat": 47.3664,
+  "lng": -122.0437
+ },
+ "marsh harbour|bhs": {
+  "lat": 26.5383,
+  "lng": -77.061
+ },
+ "martinsville, in|usa": {
+  "lat": 39.4278,
+  "lng": -86.4283
+ },
+ "mathura|ind": {
+  "lat": 27.4956,
+  "lng": 77.6856
+ },
+ "medicine hat|can": {
+  "lat": 50.043,
+  "lng": -110.679
+ },
+ "meerut|ind": {
+  "lat": 29.0019,
+  "lng": 77.768
+ },
+ "memphis, tn|usa": {
+  "lat": 35.146,
+  "lng": -90.0518
+ },
+ "metropolitana de santiago|chl": {
+  "lat": -33.5739,
+  "lng": -70.6206
+ },
+ "miami lakes, fl|usa": {
+  "lat": 25.9087,
+  "lng": -80.3087
+ },
+ "miamisburg, oh|usa": {
+  "lat": 39.6428,
+  "lng": -84.2866
+ },
+ "mississauga|can": {
+  "lat": 43.5885,
+  "lng": -79.6437
+ },
+ "montreal|hkg": null,
+ "montreal|jey": null,
+ "montreal|sgp": null,
+ "mumbai|hkg": null,
+ "mysore|ind": {
+  "lat": 12.3052,
+  "lng": 76.6554
+ },
+ "nagpur|ind": {
+  "lat": 21.1498,
+  "lng": 79.0821
+ },
+ "nashik|ind": {
+  "lat": 20.0112,
+  "lng": 73.7902
+ },
+ "navi mumbai|ind": {
+  "lat": 19.0308,
+  "lng": 73.0199
+ },
+ "new westminster|can": {
+  "lat": 49.2068,
+  "lng": -122.9109
+ },
+ "new york city & westport, ct|usa": null,
+ "new york|sgp": null,
+ "newark, de|usa": {
+  "lat": 39.6828,
+  "lng": -75.7516
+ },
+ "newmarket|can": {
+  "lat": 44.0563,
+  "lng": -79.4617
+ },
+ "newport|usa": {
+  "lat": 41.49,
+  "lng": -71.3138
+ },
+ "north andover, ma|usa": {
+  "lat": 42.703,
+  "lng": -71.1309
+ },
+ "northridge, ca|usa": {
+  "lat": 34.2346,
+  "lng": -118.5369
+ },
+ "norwalk|usa": {
+  "lat": 41.1176,
+  "lng": -73.4079
+ },
+ "odisha|ind": {
+  "lat": 20.5431,
+  "lng": 84.6897
+ },
+ "onalaska, wi|usa": {
+  "lat": 43.8831,
+  "lng": -91.2344
+ },
+ "orlando, fl|usa": {
+  "lat": 28.5421,
+  "lng": -81.379
+ },
+ "oshawa|can": {
+  "lat": 43.8976,
+  "lng": -78.8635
+ },
+ "osmanabad|ind": {
+  "lat": 18.1854,
+  "lng": 76.042
+ },
+ "overland park, ks|usa": {
+  "lat": 38.9743,
+  "lng": -94.6852
+ },
+ "owensboro, ky|usa": {
+  "lat": 37.7742,
+  "lng": -87.1133
+ },
+ "oxon hill, md|usa": {
+  "lat": 38.8034,
+  "lng": -76.9897
+ },
+ "paducah, ky|usa": {
+  "lat": 37.0834,
+  "lng": -88.6
+ },
+ "palm beach gardens, fl|usa": {
+  "lat": 26.8234,
+  "lng": -80.1387
+ },
+ "paramus, nj|usa": {
+  "lat": 40.9453,
+  "lng": -74.0736
+ },
+ "passo fundo|bra": {
+  "lat": -28.2551,
+  "lng": -52.3967
+ },
+ "peoria, az|usa": {
+  "lat": 33.6104,
+  "lng": -112.2423
+ },
+ "pichandarkovil|ind": {
+  "lat": 10.8776,
+  "lng": 78.708
+ },
+ "pierrefonds|can": {
+  "lat": 45.4955,
+  "lng": -73.8472
+ },
+ "pittsburgh riverfront, pa|usa": null,
+ "plano, tx|usa": {
+  "lat": 33.0137,
+  "lng": -96.6925
+ },
+ "plymouth meeting, pa|usa": null,
+ "pointe-claire|can": {
+  "lat": 45.4567,
+  "lng": -73.8067
+ },
+ "portland, or|usa": {
+  "lat": 45.5202,
+  "lng": -122.6742
+ },
+ "poulsbo, wa|usa": {
+  "lat": 47.7391,
+  "lng": -122.6393
+ },
+ "prosper, tx|usa": {
+  "lat": 33.2372,
+  "lng": -96.7977
+ },
+ "puducherry|ind": {
+  "lat": 10.9156,
+  "lng": 79.8069
+ },
+ "punjab|ind": {
+  "lat": 30.9293,
+  "lng": 75.5005
+ },
+ "racine, wi|usa": {
+  "lat": 42.7314,
+  "lng": -87.7835
+ },
+ "rajasthan|ind": {
+  "lat": 26.8106,
+  "lng": 73.7685
+ },
+ "rajkot|ind": {
+  "lat": 22.3053,
+  "lng": 70.8028
+ },
+ "raleigh, nc|usa": {
+  "lat": 35.7804,
+  "lng": -78.6391
+ },
+ "raleigh|usa": {
+  "lat": 35.7804,
+  "lng": -78.6391
+ },
+ "reading, pa|usa": {
+  "lat": 40.3353,
+  "lng": -75.9279
+ },
+ "recife|bra": {
+  "lat": -8.0585,
+  "lng": -34.8848
+ },
+ "red deer|can": {
+  "lat": 52.2691,
+  "lng": -113.8141
+ },
+ "reno, nv|usa": {
+  "lat": 39.5262,
+  "lng": -119.8127
+ },
+ "reston, va|usa": {
+  "lat": 38.9588,
+  "lng": -77.3586
+ },
+ "richardson, tx|usa": {
+  "lat": 32.9482,
+  "lng": -96.7297
+ },
+ "richmond hill|can": {
+  "lat": 43.8801,
+  "lng": -79.4393
+ },
+ "riverwoods, il|usa": {
+  "lat": 42.1676,
+  "lng": -87.8971
+ },
+ "rockford, il|usa": {
+  "lat": 42.2714,
+  "lng": -89.094
+ },
+ "rockville, md|usa": {
+  "lat": 39.0818,
+  "lng": -77.1517
+ },
+ "rohtak|ind": {
+  "lat": 28.9011,
+  "lng": 76.5802
+ },
+ "roseville|usa": {
+  "lat": 38.7521,
+  "lng": -121.288
+ },
+ "sacramento, ca|usa": {
+  "lat": 38.5811,
+  "lng": -121.4939
+ },
+ "saharanpur|ind": {
+  "lat": 29.9857,
+  "lng": 77.5041
+ },
+ "saint-sauveur|can": {
+  "lat": 45.8943,
+  "lng": -74.1581
+ },
+ "sainte-foy|can": {
+  "lat": 46.7743,
+  "lng": -71.2994
+ },
+ "san antonio, tx|usa": {
+  "lat": 29.4246,
+  "lng": -98.4951
+ },
+ "san diego, ca|usa": {
+  "lat": 32.7157,
+  "lng": -117.1638
+ },
+ "san jose, ca|usa": {
+  "lat": 37.3362,
+  "lng": -121.8906
+ },
+ "san juan capistrano, ca|usa": {
+  "lat": 33.5017,
+  "lng": -117.6626
+ },
+ "santa barbara, ca|usa": {
+  "lat": 34.4221,
+  "lng": -119.7027
+ },
+ "sao paolo|bra": {
+  "lat": -23.5507,
+  "lng": -46.6334
+ },
+ "sarasota, fl|usa": {
+  "lat": 27.3366,
+  "lng": -82.5309
+ },
+ "saskatoon|can": {
+  "lat": 52.1318,
+  "lng": -106.6608
+ },
+ "scarborough|can": {
+  "lat": 43.773,
+  "lng": -79.2576
+ },
+ "secunderabad|ind": {
+  "lat": 17.4337,
+  "lng": 78.5007
+ },
+ "shanghai|hkg": null,
+ "shanghai|sgp": null,
+ "sheboygan, wi|usa": {
+  "lat": 43.7129,
+  "lng": -87.937
+ },
+ "silverdale, wa|usa": {
+  "lat": 47.6594,
+  "lng": -122.6766
+ },
+ "singapore|are": null,
+ "singapore|hkg": {
+  "lat": 23.3944,
+  "lng": 113.4892
+ },
+ "singspore|sgp": null,
+ "sioux city, ia|usa": {
+  "lat": 42.4967,
+  "lng": -96.4059
+ },
+ "solapur|ind": {
+  "lat": 17.8499,
+  "lng": 75.2763
+ },
+ "sonipat|ind": {
+  "lat": 28.9954,
+  "lng": 77.0234
+ },
+ "south bend, in|usa": {
+  "lat": 41.6834,
+  "lng": -86.25
+ },
+ "south dennis|usa": {
+  "lat": 41.6866,
+  "lng": -70.155
+ },
+ "soyagaon|ind": {
+  "lat": 20.4409,
+  "lng": 75.9886
+ },
+ "stittsville|can": {
+  "lat": 45.2585,
+  "lng": -75.9206
+ },
+ "surat|ind": {
+  "lat": 21.2095,
+  "lng": 72.8317
+ },
+ "surendra nagar|ind": {
+  "lat": 21.7979,
+  "lng": 88.2884
+ },
+ "tacoma, wa|usa": {
+  "lat": 47.2455,
+  "lng": -122.4383
+ },
+ "teaneck, nj|usa": {
+  "lat": 40.886,
+  "lng": -74.0073
+ },
+ "tembhurni|ind": {
+  "lat": 20.8557,
+  "lng": 78.0035
+ },
+ "tempe, az|usa": {
+  "lat": 33.4255,
+  "lng": -111.94
+ },
+ "thane|ind": {
+  "lat": 19.3654,
+  "lng": 73.3685
+ },
+ "the woodlands, tx|usa": {
+  "lat": 30.1734,
+  "lng": -95.5047
+ },
+ "thiruvananthapuram|ind": {
+  "lat": 8.4882,
+  "lng": 76.9476
+ },
+ "thousand oaks, ca|usa": {
+  "lat": 34.1706,
+  "lng": -118.8376
+ },
+ "timonium, md|usa": {
+  "lat": 39.4368,
+  "lng": -76.6187
+ },
+ "tiruppur|ind": {
+  "lat": 10.7915,
+  "lng": 77.5325
+ },
+ "tokyo prefecture|jpn": null,
+ "tokyo-to|jpn": {
+  "lat": 35.6769,
+  "lng": 139.7639
+ },
+ "toledo, oh|usa": {
+  "lat": 41.6529,
+  "lng": -83.5378
+ },
+ "toms river, nj|usa": {
+  "lat": 39.9528,
+  "lng": -74.1967
+ },
+ "troy, mi|usa": {
+  "lat": 42.6056,
+  "lng": -83.1499
+ },
+ "tucson, az|usa": {
+  "lat": 32.2229,
+  "lng": -110.9748
+ },
+ "tysons corner, va|usa": {
+  "lat": 38.9186,
+  "lng": -77.2315
+ },
+ "uttarakhand|ind": {
+  "lat": 30.0417,
+  "lng": 79.0897
+ },
+ "vadodara|ind": {
+  "lat": 22.2973,
+  "lng": 73.1943
+ },
+ "valencia, ca|usa": {
+  "lat": 34.4132,
+  "lng": -118.5598
+ },
+ "vancouver, wa|usa": {
+  "lat": 45.6307,
+  "lng": -122.6745
+ },
+ "varanasi|ind": {
+  "lat": 25.3356,
+  "lng": 83.0076
+ },
+ "vaudreuil-dorion|can": {
+  "lat": 45.3972,
+  "lng": -74.0255
+ },
+ "ventura, ca|usa": {
+  "lat": 34.4458,
+  "lng": -119.0779
+ },
+ "warangal|ind": {
+  "lat": 17.9821,
+  "lng": 79.5971
+ },
+ "waukesha, wi|usa": {
+  "lat": 43.0623,
+  "lng": -88.3124
+ },
+ "west palm beach, fl|usa": {
+  "lat": 26.7154,
+  "lng": -80.0533
+ },
+ "west palm beach|usa": {
+  "lat": 26.7154,
+  "lng": -80.0533
+ },
+ "westlake, oh|usa": {
+  "lat": 41.4553,
+  "lng": -81.9179
+ },
+ "westminster, co|usa": {
+  "lat": 39.8367,
+  "lng": -105.0372
+ },
+ "wexford, pa|usa": {
+  "lat": 40.6265,
+  "lng": -80.0559
+ },
+ "weyburn|can": {
+  "lat": 49.6651,
+  "lng": -103.854
+ },
+ "whittier, ca|usa": {
+  "lat": 33.9749,
+  "lng": -118.0339
+ },
+ "wilmington, de|usa": {
+  "lat": 39.7383,
+  "lng": -75.5527
+ },
+ "wilmington|usa": {
+  "lat": 39.7383,
+  "lng": -75.5527
+ },
+ "windsor|can": {
+  "lat": 42.2859,
+  "lng": -82.9781
+ },
+ "winnetka, il|usa": {
+  "lat": 42.1081,
+  "lng": -87.7365
+ },
+ "winnipeg|can": {
+  "lat": 49.8955,
+  "lng": -97.1385
+ },
+ "worcester, ma|usa": {
+  "lat": 42.2626,
+  "lng": -71.8019
+ },
+ "wynnewood, pa|usa": {
+  "lat": 40.0029,
+  "lng": -75.2707
+ },
+ "yamunanagar|ind": {
+  "lat": 30.1231,
+  "lng": 77.2863
+ },
+ "yorkton|can": {
+  "lat": 51.212,
+  "lng": -102.4612
+ }
+}

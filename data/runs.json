@@ -1,0 +1,196 @@
+[
+ {
+  "at": "2026-12-14T21:26:58+00:00",
+  "kind": "discover",
+  "sources_ok": 5,
+  "sources_failed": {},
+  "new": [
+   "Asante Capital (ib/boutique)",
+   "Campbell Lutyens (ib/boutique)",
+   "Probitas Partners (ib/boutique)",
+   "Rede Partners (ib/boutique)",
+   "Ansatz (quant/hedge_fund)",
+   "Kore Trading (quant/prop)",
+   "Ansatz Capital (quant/prop)"
+  ],
+  "gone": {
+   "wikipedia-list-of-investment-banks": [
+    "Brewin Dolphin"
+   ],
+   "nu-fintech-quant-internships": [
+    "Cubist Systematic Strategies"
+   ]
+  },
+  "boards_added": [
+   "Ansatz: lever/ansatzcapital",
+   "Quadrature Capital: ashby/quadrature",
+   "Ansatz Capital: lever/ansatzcapital",
+   "Seven Research: greenhouse/sevenresearch"
+  ]
+ },
+ {
+  "at": "2026-12-14T21:28:26+00:00",
+  "kind": "wikidata",
+  "items": 183,
+  "linked_by_search": [
+   "Acadian Asset Management -> Acadian Asset Management",
+   "AQR Capital Management -> AQR Capital Management",
+   "Axpo -> Axpo Holding",
+   "BP Trading & Shipping -> BP Shipping",
+   "Castleton Commodities International -> Castleton Commodities International",
+   "Danske Commodities -> Danske Commodities",
+   "ENGIE Global Energy Management & Sales -> Engie",
+   "GAM Investments -> GAM (company)",
+   "Graham Capital Management -> Graham Capital Management",
+   "Lincoln International -> Lincoln International",
+   "Noble Resources -> Noble Group",
+   "PDT Partners -> PDT Partners",
+   "PEAK6 -> Peak6",
+   "Piper Sandler -> Piper Sandler Companies",
+   "Quantlab Financial -> Quantlab",
+   "RWE Supply & Trading -> RWE",
+   "Shell Trading -> Shell plc",
+   "TotalEnergies Trading & Shipping -> TotalEnergies",
+   "TransMarket Group -> TransMarket Group",
+   "Vattenfall Energy Trading -> Vattenfall",
+   "Verbund -> Verbund",
+   "Voleon Group -> The Voleon Group"
+  ],
+  "website_mismatch": [
+   "Banco Bradesco: https://www.bradesco.com.br vs Wikidata https://banco.bradesco/",
+   "BMO Capital Markets: https://capitalmarkets.bmo.com vs Wikidata https://www.bmocm.com/",
+   "Cantor Fitzgerald: https://www.cantor.com vs Wikidata https://www.cantorfitzgerald.com/",
+   "Capital Fund Management: https://www.cfm.com vs Wikidata https://www.cfm.fr/",
+   "Crédit Agricole CIB: https://www.ca-cib.com vs Wikidata http://www.ca-cib.fr/",
+   "DBS Bank: https://www.dbs.com vs Wikidata https://www.dbs.com.sg/",
+   "Gunvor: https://gunvorgroup.com vs Wikidata https://centalion.com/",
+   "Handelsbanken: https://www.handelsbanken.com vs Wikidata https://www.handelsbanken.se",
+   "Hudson River Trading: https://www.hudsonrivertrading.com vs Wikidata https://www.hudson-trading.com",
+   "ICBC: https://www.icbc-ltd.com vs Wikidata https://www.icbc.com.cn",
+   "ICICI Bank: https://www.icicibank.com vs Wikidata https://www.icici.bank.in/",
+   "Kotak Mahindra Bank: https://www.kotak.com vs Wikidata https://www.kotak.bank.in/",
+   "Leerink Partners: https://www.leerink.com vs Wikidata https://www.svbsecurities.com/",
+   "Louis Dreyfus Company: https://www.ldc.com vs Wikidata http://www.louisdreyfus.com/",
+   "Mizuho Financial Group: https://www.mizuhogroup.com vs Wikidata http://www.mizuho-fg.co.jp/",
+   "Natixis: https://www.natixis.com vs Wikidata https://www.groupebpce.com/",
+   "Norges Bank Investment Management: https://www.nbim.no vs Wikidata http://www.norges-bank.no/",
+   "Sanlam: https://www.sanlam.com vs Wikidata https://www.sanlam.co.za",
+   "Sberbank: https://www.sberbank.com vs Wikidata https://www.sberbank.ru",
+   "SBI Capital Markets: https://www.sbicaps.com vs Wikidata https://sbi.bank.in",
+   "Statkraft: https://www.statkraft.com vs Wikidata https://statkraft.no",
+   "TD Securities: https://www.tdsecurities.com vs Wikidata https://www.td.com",
+   "Tudor Investment Corporation: https://www.tudor.com vs Wikidata https://www.tudorfunds.com/"
+  ],
+  "untrusted": [
+   "Banco Bradesco",
+   "Gunvor",
+   "Natixis",
+   "Norges Bank Investment Management"
+  ],
+  "no_article": 106
+ },
+ {
+  "at": "2026-12-14T21:35:28+00:00",
+  "kind": "careers_pages",
+  "checked": 288,
+  "boards": {
+   "accept": 40,
+   "unreachable": 9,
+   "pending": 11,
+   "reject": 3
+  },
+  "status": {
+   "custom_page": 69,
+   "ats": 36,
+   "no_website": 21,
+   "site_http_0": 11,
+   "ats_pending": 103,
+   "ats_unsupported": 20,
+   "not_found": 9,
+   "site_http_403": 19,
+   "unchecked": 3
+  },
+  "accepted_boards": {
+   "greenhouse": 12,
+   "lever": 2,
+   "workday": 18,
+   "bamboohr": 1,
+   "oracle": 7,
+   "breezy": 1,
+   "eightfold": 1,
+   "ashby": 1,
+   "workable": 1
+  }
+ },
+ {
+  "at": "2026-12-14T21:43:43+00:00",
+  "kind": "probe",
+  "probed": 149,
+  "accepted": 9,
+  "rejected": 5,
+  "found": [
+   "AlphaGrep: greenhouse/alphagrepsecurities",
+   "BTG Pactual: greenhouse/btgpactual",
+   "Ducera Partners: greenhouse/ducerapartners",
+   "IMC Trading: greenhouse/imc",
+   "Lincoln International: greenhouse/lincolninternational",
+   "LionTree: greenhouse/liontree",
+   "SEB: lever/eu:seb",
+   "Squarepoint Capital: greenhouse/squarepointcapital",
+   "The Raine Group: lever/raine"
+  ]
+ },
+ {
+  "at": "2026-12-14T21:44:47+00:00",
+  "kind": "careers_llm",
+  "pages": 64,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 2,
+  "switched_to_board": 0,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-14T21:44:48+00:00",
+  "kind": "jobs",
+  "baseline": true,
+  "boards_checked": 181,
+  "boards_ok": 149,
+  "errors": {
+   "b2c2|greenhouse|eu:b2c2": "RuntimeError: greenhouse: HTTP 0",
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422",
+   "da-vinci-trading|greenhouse|eu:davinciderivatives": "RuntimeError: greenhouse: HTTP 0",
+   "glencore|greenhouse|eu:glencoreuk": "RuntimeError: greenhouse: HTTP 0",
+   "hap-capital|lever|hap-capital": "RuntimeError: lever: HTTP 404",
+   "man-group|greenhouse|eu:mangroup": "RuntimeError: greenhouse: HTTP 0",
+   "quantbox-research|greenhouse|eu:quantboxresearchpte": "RuntimeError: greenhouse: HTTP 0",
+   "winton-group|greenhouse|eu:winton": "RuntimeError: greenhouse: HTTP 0"
+  },
+  "jobs_open": 8677,
+  "jobs_new": 0,
+  "jobs_closed": 0,
+  "jobs_rejected": 30182,
+  "per_sector": {
+   "quant": 2837,
+   "ib": 5560,
+   "commodities": 296
+  },
+  "boards_judged": {
+   "accept": 96,
+   "pending": 21,
+   "reject": 3
+  },
+  "boards_retired": [],
+  "cities": 351,
+  "located_share": 0.755,
+  "geocoded": 300
+ }
+]
