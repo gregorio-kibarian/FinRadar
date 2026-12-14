@@ -192,5 +192,116 @@
   "cities": 351,
   "located_share": 0.755,
   "geocoded": 300
+ },
+ {
+  "at": "2026-12-14T22:07:00+00:00",
+  "kind": "discover",
+  "sources_ok": 5,
+  "sources_failed": {},
+  "new": [],
+  "gone": {
+   "wikipedia-list-of-investment-banks": [
+    "Brewin Dolphin"
+   ],
+   "nu-fintech-quant-internships": [
+    "Cubist Systematic Strategies"
+   ]
+  },
+  "boards_added": []
+ },
+ {
+  "at": "2026-12-14T22:07:00+00:00",
+  "kind": "wikidata",
+  "items": 0,
+  "linked_by_search": [],
+  "website_mismatch": [],
+  "untrusted": [],
+  "no_article": 106
+ },
+ {
+  "at": "2026-12-14T22:11:42+00:00",
+  "kind": "careers_pages",
+  "checked": 288,
+  "boards": {
+   "unreachable": 8,
+   "accept": 2
+  },
+  "status": {
+   "custom_page": 66,
+   "ats": 128,
+   "no_website": 20,
+   "site_http_0": 11,
+   "ats_unsupported": 19,
+   "ats_pending": 18,
+   "not_found": 8,
+   "site_http_403": 18,
+   "unchecked": 3
+  },
+  "accepted_boards": {
+   "greenhouse": 61,
+   "lever": 7,
+   "workday": 56,
+   "bamboohr": 1,
+   "ashby": 6,
+   "oracle": 13,
+   "workable": 3,
+   "breezy": 1,
+   "eightfold": 2,
+   "smartrecruiters": 1
+  }
+ },
+ {
+  "at": "2026-12-14T22:11:54+00:00",
+  "kind": "probe",
+  "probed": 2,
+  "accepted": 0,
+  "rejected": 0,
+  "found": []
+ },
+ {
+  "at": "2026-12-14T22:22:24+00:00",
+  "kind": "careers_llm",
+  "pages": 66,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 2,
+  "switched_to_board": 0,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-14T22:22:25+00:00",
+  "kind": "jobs",
+  "baseline": false,
+  "boards_checked": 180,
+  "boards_ok": 158,
+  "errors": {
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422",
+   "hap-capital|lever|hap-capital": "RuntimeError: lever: HTTP 404"
+  },
+  "jobs_open": 8915,
+  "jobs_new": 3,
+  "jobs_closed": 9,
+  "jobs_rejected": 148,
+  "per_sector": {
+   "ib": 5565,
+   "quant": 3068,
+   "commodities": 298
+  },
+  "boards_judged": {
+   "pending": 20,
+   "accept": 7
+  },
+  "boards_retired": [],
+  "cities": 412,
+  "located_share": 0.77,
+  "geocoded": 88
  }
 ]

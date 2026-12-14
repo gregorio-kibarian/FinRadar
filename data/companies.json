@@ -50,7 +50,7 @@
   "employees": 20872,
   "employees_as_of": 2023,
   "description": "Dutch bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:35:40+00:00"
  },
  {
@@ -109,7 +109,7 @@
    "accepted_at": "2026-12-14T21:28:28+00:00",
    "why": "postings carry its domain acadian-asset.com; 100% of 10 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "act-group",
@@ -142,7 +142,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:26:58+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "greenhouse",
@@ -193,7 +193,7 @@
    "accepted_at": "2026-12-14T21:28:29+00:00",
    "why": "postings carry its domain akunacapital.com; 97% of 32 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "all-options",
@@ -226,7 +226,7 @@
   "lat": 51.816,
   "lng": 4.9613,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:35:57+00:00"
  },
  {
@@ -270,7 +270,7 @@
   },
   "founded": 1922,
   "description": "American investment firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -306,7 +306,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:26:59+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -340,7 +340,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:00+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "alphagrepsecurities",
@@ -398,7 +398,7 @@
    6.6333
   ],
   "description": "Swiss electric utility company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -430,7 +430,7 @@
   "lat": 40.7288,
   "lng": -74.012,
   "location_precision": "approx",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "approx_city": "New York",
   "approx_country": "USA"
  },
@@ -465,7 +465,7 @@
   "lat": 40.7264,
   "lng": -73.9868,
   "location_precision": "approx",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "aqr-capital-management",
@@ -527,7 +527,7 @@
    "accepted_at": "2026-12-14T21:28:30+00:00",
    "why": "postings carry its domain aqr.com; 100% of 49 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "aquatic-capital-management",
@@ -573,7 +573,7 @@
   "lat": 41.8721,
   "lng": -87.649,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "arb-trading-group",
@@ -604,7 +604,7 @@
   "lat": 42.3619,
   "lng": -92.4969,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -661,7 +661,7 @@
    "token": "sjobs.brassring.com",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "greenhouse",
@@ -712,7 +712,7 @@
   "lat": 45.7748,
   "lng": 4.8493,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "arrowstreet-capital",
@@ -772,7 +772,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:01+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "asante-capital",
@@ -804,7 +804,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "British private equity placement and advisory firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -841,7 +841,7 @@
    "token": "aspectcapital-94a5ce",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -897,7 +897,7 @@
    "token": "axposystemsag",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:01+00:00"
  },
  {
@@ -924,9 +924,11 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:b2c2",
-   "found_by": "seed"
+   "found_by": "seed",
+   "accepted_at": "2026-12-14T22:22:26+00:00",
+   "why": "postings carry its name \"B2C2\"; 100% of 3 readable roles are about quantitative finance"
   },
-  "careers_status": "ats_pending",
+  "careers_status": "ats",
   "seed_boards": [
    {
     "type": "greenhouse",
@@ -940,7 +942,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:02+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "balyasny-asset-management",
@@ -980,7 +982,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "Chicago-based hedge fund",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:29+00:00"
  },
  {
@@ -1037,7 +1039,7 @@
   "employees": 25781,
   "employees_as_of": 2017,
   "description": "Italian bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1083,7 +1085,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00",
    "untrusted": true
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1147,7 +1149,7 @@
   },
   "founded": 1857,
   "description": "bank company based in Cantabria, Spain",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "bank-of-america",
@@ -1224,7 +1226,7 @@
     "why": "postings carry its name \"Bank of America\"; 274 of its 3097 roles are investment banking roles"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "bank-of-china",
@@ -1276,7 +1278,7 @@
   "employees": 310042,
   "employees_as_of": 2015,
   "description": "state-owned bank in China",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1325,7 +1327,7 @@
   },
   "founded": 1908,
   "description": "bank in China",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1394,7 +1396,7 @@
   "employees": 79900,
   "employees_as_of": 2017,
   "description": "British bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "bb-energy",
@@ -1432,7 +1434,7 @@
    "accepted_at": "2026-12-14T21:28:41+00:00",
    "why": "postings carry its name \"BB Energy\"; 67% of 3 readable roles are about commodities trading"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "approx_city": "Athens",
   "approx_country": "GRC"
  },
@@ -1491,7 +1493,7 @@
    "accepted_at": "2026-12-14T21:29:57+00:00",
    "why": "postings carry its name \"BBVA\"; 8 of its 200 roles are investment banking roles"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "bdo-international",
@@ -1542,7 +1544,7 @@
    4.3517
   ],
   "description": "international network of public accounting, tax, consulting and business advisory firms",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1589,7 +1591,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:03+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "berenberg",
@@ -1649,7 +1651,7 @@
    "token": "berenberg",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1696,7 +1698,7 @@
   },
   "founded": 1983,
   "description": "American private middle-market investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:47+00:00"
  },
  {
@@ -1738,7 +1740,7 @@
   "lat": 41.8605,
   "lng": -87.6382,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "blackrock",
@@ -1803,7 +1805,7 @@
   "employees": 19800,
   "employees_as_of": 2023,
   "description": "American multinational investment management corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "blocktech",
@@ -1844,7 +1846,7 @@
   "lat": 52.3496,
   "lng": 4.9185,
   "location_precision": "approx",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "approx_city": "Amsterdam",
   "approx_country": "NLD"
  },
@@ -1892,7 +1894,7 @@
   },
   "founded": 1987,
   "description": "American financial services provider",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:55+00:00"
  },
  {
@@ -1946,7 +1948,7 @@
   "employees": 180000,
   "employees_as_of": 2025,
   "description": "French bank and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:36:55+00:00"
  },
  {
@@ -2028,7 +2030,7 @@
    -0.1275
   ],
   "description": "the maritime arm of British headquartered global oil company, BP",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "brevan-howard",
@@ -2085,7 +2087,7 @@
   },
   "founded": 2002,
   "description": "European hedge fund company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "brewin-dolphin",
@@ -2204,7 +2206,7 @@
   "employees": 1300,
   "employees_as_of": 2025,
   "description": "asset manager",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "brookfield-asset-management",
@@ -2234,7 +2236,7 @@
    "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:46:36+00:00",
-   "pending_why": "postings carry its domain brookfield.com, but none of its 149 roles is a quantitative finance role today"
+   "pending_why": "postings carry its name \"Brookfield\", but none of its 149 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -2265,7 +2267,7 @@
    -75
   ],
   "description": "Canadian-American asset management company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "btg-pactual",
@@ -2310,7 +2312,7 @@
   },
   "founded": 1983,
   "description": "Brazilian financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "btgpactual",
@@ -2378,7 +2380,7 @@
    "pending_since": "2026-12-14T21:28:53+00:00",
    "pending_why": "postings carry its domain bunge.com, but none of its 8 roles is a commodities trading role today"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "campbell-and-company",
@@ -2405,7 +2407,7 @@
    "quantt-directory"
   ],
   "seed_boards": [],
-  "careers_status": "ats_unsupported",
+  "careers_status": "custom_page",
   "lat": 39.2908,
   "lng": -76.6078,
   "location_precision": "city",
@@ -2414,7 +2416,7 @@
    "token": "workforcenow.adp.com",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:06+00:00"
  },
  {
@@ -2476,7 +2478,7 @@
     "by": "careers_page"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:06+00:00"
  },
  {
@@ -2534,7 +2536,7 @@
   },
   "founded": 1945,
   "description": "Global financial services and real estate services holding group",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "capital-fund-management",
@@ -2586,7 +2588,7 @@
    2.3522
   ],
   "description": "French hedge fund",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "greenhouse",
@@ -2661,7 +2663,7 @@
    -77.1753
   ],
   "description": "bank holding company headquartered in McLean, Virginia",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "capstone-investment-advisors",
@@ -2705,7 +2707,7 @@
   "lat": 40.7164,
   "lng": -74.0208,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "capula-investment-management",
@@ -2748,7 +2750,7 @@
   "lat": 51.4998,
   "lng": -0.133,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "cargill",
@@ -2801,7 +2803,7 @@
   "employees": 155000,
   "employees_as_of": 2022,
   "description": "American-based international food conglomerate",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:06+00:00"
  },
  {
@@ -2856,7 +2858,7 @@
   },
   "wikipedia_found_by": "search+domain",
   "description": "multinational commodity trading company headquartered in Stamford, Connecticut",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "centerview-partners",
@@ -2895,7 +2897,7 @@
   },
   "founded": 2006,
   "description": "American investment banking firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:06+00:00"
  },
  {
@@ -2927,7 +2929,7 @@
    "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:46:42+00:00",
-   "pending_why": "postings carry its name \"Centrica\", but none of its 57 roles is a commodities trading role today"
+   "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -2964,7 +2966,7 @@
   "employees": 40000,
   "employees_as_of": null,
   "description": "business, enterprise and public company in United Kingdom",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "chevron",
@@ -3021,7 +3023,7 @@
   "employees": 48600,
   "employees_as_of": 2018,
   "description": "American multinational energy corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "chicago-trading-company",
@@ -3075,7 +3077,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:04+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "china-citic-bank",
@@ -3125,7 +3127,7 @@
    116.4075
   ],
   "description": "Chinese bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:06+00:00"
  },
  {
@@ -3183,7 +3185,7 @@
   "employees": 369183,
   "employees_as_of": 2015,
   "description": "bank in the People's Republic of China",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:34+00:00"
  },
  {
@@ -3260,7 +3262,7 @@
   },
   "founded": 1961,
   "description": "Canadian banking institution",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "cimb",
@@ -3385,7 +3387,7 @@
     "by": "careers_page"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "citadel",
@@ -3438,7 +3440,7 @@
    -80.1936
   ],
   "description": "American hedge fund and financial services provider",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:34+00:00"
  },
  {
@@ -3497,7 +3499,7 @@
    -80.1936
   ],
   "description": "American capital markets firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:36+00:00"
  },
  {
@@ -3549,7 +3551,7 @@
    116.4075
   ],
   "description": "Chinese state-owned investment company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:36+00:00"
  },
  {
@@ -3616,7 +3618,7 @@
   "employees": 219000,
   "employees_as_of": 2016,
   "description": "American investment bank and financial services corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "cofco-international",
@@ -3650,7 +3652,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:05+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:36+00:00"
  },
  {
@@ -3684,7 +3686,7 @@
   "lat": 43.5008,
   "lng": -100.6898,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:36+00:00"
  },
  {
@@ -3734,7 +3736,7 @@
   "employees": 38565,
   "employees_as_of": 2023,
   "description": "major commercial bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:37:36+00:00"
  },
  {
@@ -3788,7 +3790,7 @@
    2.3211
   ],
   "description": "French investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -3819,7 +3821,7 @@
   "lat": 40.7064,
   "lng": -73.9992,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -3873,7 +3875,7 @@
   "employees": 1300,
   "employees_as_of": null,
   "description": "company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -3905,7 +3907,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:05+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -3935,9 +3937,11 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:davinciderivatives",
-   "found_by": "seed"
+   "found_by": "seed",
+   "accepted_at": "2026-12-14T22:25:15+00:00",
+   "why": "postings carry its name \"Da Vinci\"; 88% of 16 readable roles are about quantitative finance"
   },
-  "careers_status": "ats_pending",
+  "careers_status": "ats",
   "seed_boards": [
    {
     "type": "greenhouse",
@@ -3948,7 +3952,7 @@
   "lat": 52.3792,
   "lng": 4.8945,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "daiwa-securities",
@@ -3995,7 +3999,7 @@
   },
   "founded": 1943,
   "description": "public company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -4046,7 +4050,7 @@
    10.2097
   ],
   "description": "energy trading house",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -4109,7 +4113,7 @@
    "accepted_at": "2026-12-14T21:30:43+00:00",
    "why": "postings carry its name \"DBS\"; 69 of its 200 roles are investment banking roles"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "deloitte",
@@ -4159,7 +4163,7 @@
   "employees": 345374,
   "employees_as_of": 2021,
   "description": "multinational professional services network founded in 1845",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:14+00:00"
  },
  {
@@ -4222,7 +4226,7 @@
    "accepted_at": "2026-12-14T21:29:26+00:00",
    "why": "postings carry its name \"Desjardins Group\"; 8 of its 200 roles are investment banking roles"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "deutsche-bank",
@@ -4290,7 +4294,7 @@
   "employees": 90130,
   "employees_as_of": 2023,
   "description": "German global banking and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "drw",
@@ -4360,7 +4364,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:06+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "ducera-partners",
@@ -4395,7 +4399,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "American investment banking firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "ducerapartners",
@@ -4453,7 +4457,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:06+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "eagle-seven",
@@ -4502,7 +4506,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:07+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "ed-and-f-man",
@@ -4532,7 +4536,7 @@
   "lat": 51.5142,
   "lng": -0.1338,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:15+00:00"
  },
  {
@@ -4571,7 +4575,7 @@
    "accepted_at": "2026-12-14T21:29:52+00:00",
    "why": "postings carry its name \"EDF Trading\"; 100% of 17 readable roles are about commodities trading"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "enel",
@@ -4624,7 +4628,7 @@
   "employees": 61055,
   "employees_as_of": 2023,
   "description": "Italian multinational energy company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:15+00:00"
  },
  {
@@ -4672,7 +4676,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:08+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "approx_city": "London",
   "approx_country": "GBR"
  },
@@ -4733,7 +4737,7 @@
   "employees": 171474,
   "employees_as_of": 2021,
   "description": "French multinational energy company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -4778,7 +4782,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:08+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "eni",
@@ -4833,7 +4837,7 @@
   "employees": 32349,
   "employees_as_of": 2025,
   "description": "multinational oil and gas company based in Italy",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -4862,7 +4866,7 @@
    "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:48:17+00:00",
-   "pending_why": "postings carry its name \"Equinor\", but none of its 3 roles is a commodities trading role today"
+   "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -4900,7 +4904,7 @@
   "employees": 20000,
   "employees_as_of": 2019,
   "description": "Norwegian oil and gas company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "evercore",
@@ -4951,7 +4955,7 @@
    "token": "evercore",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -5000,7 +5004,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:09+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "exxonmobil",
@@ -5055,7 +5059,7 @@
   "employees": 74900,
   "employees_as_of": 2019,
   "description": "American multinational oil and gas corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -5112,7 +5116,7 @@
    "token": "career5.successfactors.eu",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -5150,7 +5154,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "American investment banking firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "financialtechnologypartners",
@@ -5206,7 +5210,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:09+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "flow-traders",
@@ -5279,7 +5283,7 @@
    4.8833
   ],
   "description": "Dutch company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "freepoint-commodities",
@@ -5328,7 +5332,7 @@
     "why": "postings carry its name \"Freepoint Commodities\"; 67% of 3 readable roles are about commodities trading"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "g-research",
@@ -5374,7 +5378,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:10+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "gam-investments",
@@ -5439,7 +5443,7 @@
    8.5411
   ],
   "description": "Swiss investment company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "garda-capital-partners",
@@ -5485,7 +5489,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:11+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "gelber-group",
@@ -5530,7 +5534,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:11+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "geneva-trading",
@@ -5582,7 +5586,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:12+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "glencore",
@@ -5609,9 +5613,11 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:glencoreuk",
-   "found_by": "seed"
+   "found_by": "seed",
+   "accepted_at": "2026-12-14T22:25:16+00:00",
+   "why": "postings carry its name \"Glencore\"; 100% of 2 readable roles are about commodities trading"
   },
-  "careers_status": "ats_pending",
+  "careers_status": "ats",
   "seed_boards": [
    {
     "type": "greenhouse",
@@ -5647,7 +5653,7 @@
   "employees": 156468,
   "employees_as_of": 2015,
   "description": "metals and minerals, and energy products company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "goldman-sachs",
@@ -5712,7 +5718,7 @@
   "employees": 34400,
   "employees_as_of": 2016,
   "description": "American investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "graham-capital-management",
@@ -5778,7 +5784,7 @@
    -73.4364
   ],
   "description": "asset manager based in Rowayton, Connecticut, USA",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "grasshopper",
@@ -5819,7 +5825,7 @@
   "lat": 1.3709,
   "lng": 103.8278,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "graviton-research-capital",
@@ -5862,7 +5868,7 @@
   "lat": 28.4439,
   "lng": 77.0334,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "greenhill-and-co",
@@ -5939,7 +5945,7 @@
   "lat": 41.8933,
   "lng": -87.631,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -5986,7 +5992,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:13+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "gts",
@@ -6017,7 +6023,7 @@
   "lat": 40.7232,
   "lng": -73.998,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -6077,10 +6083,10 @@
     "token": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Partners",
     "found_by": "careers_page",
     "pending_since": "2026-12-14T21:31:36+00:00",
-    "pending_why": "postings carry its domain guggenheimpartners.com, but none of its 4 roles is a investment banking role today"
+    "pending_why": "postings carry its name \"Guggenheim\", but none of its 4 roles is a investment banking role today"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "gunvor",
@@ -6133,7 +6139,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00",
    "untrusted": true
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "workday",
@@ -6142,7 +6148,8 @@
     "at": "2026-12-14T21:48:23+00:00",
     "by": "pipeline"
    }
-  ]
+  ],
+  "probed_at": "2026-12-14T22:11:54+00:00"
  },
  {
   "id": "handelsbanken",
@@ -6191,7 +6198,7 @@
    18.0686
   ],
   "description": "Swedish bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -6234,7 +6241,7 @@
   "lat": 40.7324,
   "lng": -74.0028,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "hard-eight-futures",
@@ -6267,7 +6274,7 @@
   "lat": 33.1797,
   "lng": -99.3344,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -6333,7 +6340,7 @@
    -77.4367
   ],
   "description": "American financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "hartree-partners",
@@ -6366,7 +6373,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:13+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -6416,7 +6423,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:14+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "hehmeyer",
@@ -6449,7 +6456,7 @@
   "lat": 41.8817,
   "lng": -87.6322,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -6532,7 +6539,7 @@
     "why": "postings carry its domain hl.com; 100% of 53 readable roles are about investment banking"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "hsbc",
@@ -6586,7 +6593,7 @@
    "token": "career2.successfactors.eu",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:38:45+00:00"
  },
  {
@@ -6638,7 +6645,7 @@
   },
   "founded": 2002,
   "description": "Single dealer platform",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:09+00:00"
  },
  {
@@ -6665,7 +6672,7 @@
    "tradinginterview-energy-commodity-firms"
   ],
   "ats": null,
-  "careers_status": null,
+  "careers_status": "site_http_403",
   "seed_boards": [
    {
     "type": "workday",
@@ -6701,7 +6708,7 @@
   "employees": 40721,
   "employees_as_of": 2022,
   "description": "Spanish multinational electric utility company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "workday",
@@ -6710,7 +6717,8 @@
     "at": "2026-12-14T21:48:23+00:00",
     "by": "pipeline"
    }
-  ]
+  ],
+  "probed_at": "2026-12-14T22:11:54+00:00"
  },
  {
   "id": "icbc",
@@ -6766,7 +6774,7 @@
   "employees": 439787,
   "employees_as_of": 2020,
   "description": "Chinese multinational banking company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "greenhouse",
@@ -6822,7 +6830,7 @@
   },
   "founded": 1994,
   "description": "Indian multinational Bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:16+00:00"
  },
  {
@@ -6863,7 +6871,7 @@
   "lat": 52.3752,
   "lng": 4.8889,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "imc",
@@ -6871,7 +6879,16 @@
    "accepted_at": "2026-12-14T21:38:38+00:00",
    "why": "postings carry its domain imc.com; 88% of 60 readable roles are about quantitative finance"
   },
-  "probed_at": "2026-12-14T21:39:16+00:00"
+  "probed_at": "2026-12-14T21:39:16+00:00",
+  "ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "eu:imc",
+    "found_by": "careers_page",
+    "accepted_at": "2026-12-14T22:08:19+00:00",
+    "why": "postings carry its domain imc.com; 88% of 60 readable roles are about quantitative finance"
+   }
+  ]
  },
  {
   "id": "incommodities",
@@ -6905,7 +6922,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:14+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:16+00:00"
  },
  {
@@ -6974,7 +6991,7 @@
   "employees": 64298,
   "employees_as_of": 2025,
   "description": "Dutch multinational banking and financial services corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "intesa-sanpaolo",
@@ -7026,7 +7043,7 @@
    7.6761
   ],
   "description": "Italian banking group",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:27+00:00"
  },
  {
@@ -7084,7 +7101,7 @@
   "employees": 96219,
   "employees_as_of": 2024,
   "description": "Brazilian banking institution",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:27+00:00"
  },
  {
@@ -7118,7 +7135,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:14+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:27+00:00"
  },
  {
@@ -7176,7 +7193,7 @@
   "employees": 24887,
   "employees_as_of": 2011,
   "description": "Turkish private joint-stock commercial bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:37+00:00"
  },
  {
@@ -7210,7 +7227,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:15+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:37+00:00"
  },
  {
@@ -7277,7 +7294,7 @@
   },
   "founded": 2000,
   "description": "wholesaling platform",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "jefferies",
@@ -7338,7 +7355,7 @@
   },
   "founded": 1962,
   "description": "company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "jera-global-markets",
@@ -7371,7 +7388,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:15+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:37+00:00"
  },
  {
@@ -7440,7 +7457,7 @@
   "employees": 271025,
   "employees_as_of": 2021,
   "description": "American multinational banking and financial services holding company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "jump-trading",
@@ -7501,7 +7518,7 @@
    "accepted_at": "2026-12-14T21:30:21+00:00",
    "why": "postings carry its domain jumptrading.com; 100% of 60 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "kbc-group",
@@ -7557,7 +7574,7 @@
   "employees": 36030,
   "employees_as_of": 2016,
   "description": "Belgian financial company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:39:38+00:00"
  },
  {
@@ -7623,7 +7640,7 @@
    -81.6947
   ],
   "description": "American regional bank headquartered in Cleveland, Ohio",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "keyrock",
@@ -7667,7 +7684,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:16+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "koch-supply-and-trading",
@@ -7706,7 +7723,7 @@
    "token": "koch",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "greenhouse",
@@ -7744,7 +7761,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:16+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:03+00:00"
  },
  {
@@ -7812,7 +7829,7 @@
     "pending_why": "no postings on the Oracle Recruiting board yet"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "kpmg",
@@ -7866,7 +7883,7 @@
   "employees": 236000,
   "employees_as_of": 2021,
   "description": "provider of audit, legal, tax advisory, financial, and business advisory services",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:03+00:00"
  },
  {
@@ -7916,7 +7933,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "Duff & Phelps decided to rebrand itself as Kroll",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "laurentian-bank",
@@ -7968,7 +7985,7 @@
    -73.5868
   ],
   "description": "bank in the Canadian province of Quebec",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:03+00:00"
  },
  {
@@ -8041,7 +8058,7 @@
     "why": "postings carry its name \"Lazard\"; 79% of 48 readable roles are about investment banking"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "leerink-partners",
@@ -8097,7 +8114,7 @@
    "accepted_at": "2026-12-14T21:52:40+00:00",
    "why": "postings carry its name \"Leerink Partners\"; 100% of 9 readable roles are about investment banking"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "liger-investments",
@@ -8130,7 +8147,7 @@
   "lat": null,
   "lng": null,
   "location_precision": null,
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:03+00:00"
  },
  {
@@ -8181,7 +8198,7 @@
    -87.6278
   ],
   "description": "multinational financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "lincolninternational",
@@ -8224,7 +8241,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "American investment and merchant banking firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "liontree",
@@ -8294,7 +8311,16 @@
    "accepted_at": "2026-12-14T21:31:16+00:00",
    "why": "postings carry its name \"Lloyds Banking Group\"; 12 of its 121 roles are investment banking roles"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "lbg.wd3.myworkdayjobs.com|lbg|LBG_Careers",
+    "found_by": "careers_page",
+    "accepted_at": "2026-12-14T22:09:56+00:00",
+    "why": "postings carry its name \"Lloyds Banking Group\"; 12 of its 121 roles are investment banking roles"
+   }
+  ]
  },
  {
   "id": "louis-dreyfus-company",
@@ -8346,7 +8372,7 @@
    4.48
   ],
   "description": "French-Dutch merchant firm that is involved in agriculture, food processing, international shipping, and finance",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:12+00:00"
  },
  {
@@ -8383,8 +8409,8 @@
     "type": "workday",
     "token": "mtb.wd5.myworkdayjobs.com|mtb|Campus",
     "found_by": "seed",
-    "pending_since": "2026-12-14T21:53:10+00:00",
-    "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
+    "accepted_at": "2026-12-14T22:27:58+00:00",
+    "why": "postings carry its name \"M&T Bank\"; 1 of its 98 roles are investment banking roles"
    }
   ],
   "seed_boards": [
@@ -8423,7 +8449,7 @@
    -78.8781
   ],
   "description": "American bank holding company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "macquarie-group",
@@ -8481,7 +8507,7 @@
    "token": "mgl",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:12+00:00"
  },
  {
@@ -8528,7 +8554,7 @@
    "accepted_at": "2026-12-14T21:30:48+00:00",
    "why": "postings carry its domain mako.com; 100% of 3 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "man-group",
@@ -8560,9 +8586,11 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:mangroup",
-   "found_by": "seed"
+   "found_by": "seed",
+   "accepted_at": "2026-12-14T22:27:58+00:00",
+   "why": "postings carry its domain man.com; 100% of 54 readable roles are about quantitative finance"
   },
-  "careers_status": "ats_pending",
+  "careers_status": "ats",
   "seed_boards": [
    {
     "type": "greenhouse",
@@ -8594,7 +8622,7 @@
    -0.1275
   ],
   "description": "British alternative investment management business",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "marex",
@@ -8635,7 +8663,7 @@
    "accepted_at": "2026-12-14T21:30:53+00:00",
    "why": "postings carry its domain marex.com; 100% of 19 readable roles are about commodities trading"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "marquette-partners",
@@ -8670,7 +8698,7 @@
   "lat": 41.8669,
   "lng": -87.6294,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:12+00:00"
  },
  {
@@ -8760,7 +8788,7 @@
    -0.1275
   ],
   "description": "UK hedge fund company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "maven-securities",
@@ -8813,7 +8841,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:18+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "maybank",
@@ -8857,7 +8885,7 @@
   },
   "founded": 1960,
   "description": "Malaysian universal bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:12+00:00"
  },
  {
@@ -8907,7 +8935,7 @@
    9.19
   ],
   "description": "Italian investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:12+00:00"
  },
  {
@@ -8960,7 +8988,7 @@
    6.15
   ],
   "description": "company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:18+00:00"
  },
  {
@@ -8992,7 +9020,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:19+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:18+00:00"
  },
  {
@@ -9024,7 +9052,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:19+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:18+00:00"
  },
  {
@@ -9097,7 +9125,7 @@
     "why": "postings carry its name \"Millennium\"; 96% of 25 readable roles are about quantitative finance"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "mind-energy",
@@ -9128,7 +9156,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:20+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:18+00:00"
  },
  {
@@ -9183,7 +9211,7 @@
    "accepted_at": "2026-12-14T21:32:00+00:00",
    "why": "postings carry its name \"Mizuho\"; 26 of its 109 roles are investment banking roles"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "moelis-and-company",
@@ -9241,7 +9269,7 @@
    "accepted_at": "2026-12-14T21:32:05+00:00",
    "why": "postings carry its name \"Moelis & Company\"; 100% of 16 readable roles are about investment banking"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "morgan-stanley",
@@ -9306,7 +9334,7 @@
   "employees": 80006,
   "employees_as_of": 2023,
   "description": "U.S. investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "mufg",
@@ -9384,7 +9412,7 @@
   "employees": 104900,
   "employees_as_of": 2016,
   "description": "Japanese bank holding and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "national-bank-of-canada",
@@ -9432,7 +9460,7 @@
   },
   "founded": 1979,
   "description": "commercial bank in Canada",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:45+00:00"
  },
  {
@@ -9480,7 +9508,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00",
    "untrusted": true
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:45+00:00"
  },
  {
@@ -9535,7 +9563,7 @@
    114.1586
   ],
   "description": "company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:53+00:00"
  },
  {
@@ -9587,7 +9615,7 @@
    139.6917
   ],
   "description": "financial holding company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:53+00:00"
  },
  {
@@ -9641,7 +9669,7 @@
   "employees": 28989,
   "employees_as_of": 2025,
   "description": "Nordic financial institution",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:53+00:00"
  },
  {
@@ -9695,7 +9723,7 @@
    "token": "398280.webcruiter.no",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:53+00:00"
  },
  {
@@ -9729,7 +9757,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:21+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:53+00:00"
  },
  {
@@ -9788,7 +9816,7 @@
    "token": "career10.successfactors.com",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:53+00:00"
  },
  {
@@ -9837,7 +9865,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:21+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "optiver",
@@ -9899,7 +9927,7 @@
   "employees": 997,
   "employees_as_of": null,
   "description": "corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:56+00:00"
  },
  {
@@ -9928,7 +9956,7 @@
   "lat": null,
   "lng": null,
   "location_precision": null,
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:40:56+00:00"
  },
  {
@@ -9977,7 +10005,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:21+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "panthera-investment",
@@ -10010,7 +10038,7 @@
   "lat": 51.2516,
   "lng": 10.158,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:03+00:00"
  },
  {
@@ -10074,7 +10102,7 @@
   "wikipedia_found_by": "search+domain",
   "founded": 2010,
   "description": "Quantitative hedge fund",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "peak6",
@@ -10141,7 +10169,7 @@
    -87.6278
   ],
   "description": "American financial Services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "perella-weinberg-partners",
@@ -10187,7 +10215,7 @@
   },
   "founded": 2006,
   "description": "an independent, privately owned, global financial services firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:09+00:00"
  },
  {
@@ -10256,7 +10284,7 @@
   "employees": 2462,
   "employees_as_of": null,
   "description": "investment management firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "piper-sandler",
@@ -10322,7 +10350,7 @@
    -93.2692
   ],
   "description": "American financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "pjt-partners",
@@ -10390,7 +10418,7 @@
     "why": "postings carry its domain pjtpartners.com; 100% of 27 readable roles are about investment banking"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "point72",
@@ -10414,8 +10442,8 @@
   "note": null,
   "sources": [
    "kadoa-quant-jobs",
-   "quantt-directory",
-   "nu-fintech-quant-internships"
+   "nu-fintech-quant-internships",
+   "quantt-directory"
   ],
   "ats": {
    "type": "greenhouse",
@@ -10455,7 +10483,7 @@
    -73.5522
   ],
   "description": "Hedge fund",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "priogen",
@@ -10486,7 +10514,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:23+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:09+00:00"
  },
  {
@@ -10532,7 +10560,7 @@
    -122.4194
   ],
   "description": "independent global advisory firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:09+00:00"
  },
  {
@@ -10588,7 +10616,7 @@
   "employees": 295371,
   "employees_as_of": 2021,
   "description": "multinational professional services brand",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:10+00:00"
  },
  {
@@ -10637,7 +10665,7 @@
    -122.4194
   ],
   "description": "American investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:10+00:00"
  },
  {
@@ -10691,7 +10719,7 @@
     "why": "postings carry its name \"Quadrature\"; 67% of 3 readable roles are about quantitative finance"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "quantbot-technologies",
@@ -10731,7 +10759,7 @@
    "accepted_at": "2026-12-14T21:31:36+00:00",
    "why": "postings carry its domain quantbot.com; 100% of 2 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "quantbox-research",
@@ -10759,9 +10787,11 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:quantboxresearchpte",
-   "found_by": "seed"
+   "found_by": "seed",
+   "accepted_at": "2026-12-14T22:27:59+00:00",
+   "why": "postings carry its name \"Quantbox\"; 100% of 7 readable roles are about quantitative finance"
   },
-  "careers_status": "ats_pending",
+  "careers_status": "ats",
   "seed_boards": [
    {
     "type": "greenhouse",
@@ -10772,7 +10802,7 @@
   "lat": 1.3589,
   "lng": 103.839,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "quantlab-financial",
@@ -10825,7 +10855,7 @@
    "token": "__assets__",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:18+00:00"
  },
  {
@@ -10875,7 +10905,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:24+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "rabobank",
@@ -10936,7 +10966,7 @@
    5.1217
   ],
   "description": "Dutch banking and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "radix-trading",
@@ -10987,7 +11017,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:25+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats_rejected": [
    {
     "type": "greenhouse",
@@ -11047,7 +11077,7 @@
    -82.64
   ],
   "description": "American Investment Bank and Financial Services Firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:24+00:00"
  },
  {
@@ -11121,7 +11151,7 @@
   },
   "founded": 1864,
   "description": "global investment bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "rede-partners",
@@ -11165,7 +11195,7 @@
    -0.1275
   ],
   "description": "British independent private equity fundraising advisory firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:24+00:00"
  },
  {
@@ -11215,7 +11245,7 @@
   },
   "founded": 1982,
   "description": "American hedge fund firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:25+00:00"
  },
  {
@@ -11280,7 +11310,7 @@
   "employees": 23810,
   "employees_as_of": 2022,
   "description": "Spanish multinational energy and petrochemical company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "rhb-bank",
@@ -11329,7 +11359,7 @@
    101.6953
   ],
   "description": "Malaysian Banking Company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:25+00:00"
  },
  {
@@ -11390,7 +11420,7 @@
   },
   "founded": 1919,
   "description": "American investment firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "roth-capital-partners",
@@ -11446,7 +11476,7 @@
    "token": "rothcapitalpartners",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:38+00:00"
  },
  {
@@ -11514,7 +11544,7 @@
     "why": "postings carry its name \"Rothschild & Co\"; 100% of 27 readable roles are about investment banking"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "rsj-securities",
@@ -11548,7 +11578,7 @@
   "lat": 50.0947,
   "lng": 14.4278,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:40+00:00"
  },
  {
@@ -11612,7 +11642,7 @@
    "token": "career5.successfactors.eu",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:41+00:00"
  },
  {
@@ -11661,7 +11691,7 @@
    18.4239
   ],
   "description": "company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:41+00:00"
  },
  {
@@ -11717,7 +11747,7 @@
   "employees": 281000,
   "employees_as_of": 2019,
   "description": "Russian banking and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:41+00:00"
  },
  {
@@ -11774,7 +11804,7 @@
   "employees": 209567,
   "employees_as_of": 2017,
   "description": "Indian public sector bank and financial services organization",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:56+00:00"
  },
  {
@@ -11823,7 +11853,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:26+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "scotiabank",
@@ -11875,7 +11905,7 @@
   "employees": 89000,
   "employees_as_of": 2015,
   "description": "Canadian bank based in Toronto",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:57+00:00"
  },
  {
@@ -11911,7 +11941,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "American investment and merchant banking firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:41:57+00:00"
  },
  {
@@ -11964,7 +11994,7 @@
    18.0686
   ],
   "description": "Swedish financial institution",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "lever",
    "token": "eu:seb",
@@ -12005,7 +12035,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:26+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:12+00:00"
  },
  {
@@ -12044,7 +12074,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:26+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "shell-trading",
@@ -12115,7 +12145,7 @@
   "employees": 90000,
   "employees_as_of": 2023,
   "description": "British multinational oil and gas company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "societe-generale",
@@ -12176,7 +12206,7 @@
    "token": "socgen",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:17+00:00"
  },
  {
@@ -12210,7 +12240,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:27+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:17+00:00"
  },
  {
@@ -12247,7 +12277,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:28+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "greenhouse",
    "token": "squarepointcapital",
@@ -12289,7 +12319,7 @@
   "lat": 50.5449,
   "lng": 11.7509,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:17+00:00"
  },
  {
@@ -12343,7 +12373,7 @@
   "employees": 69000,
   "employees_as_of": 2015,
   "description": "one of South Africa's largest financial services groups",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:17+00:00"
  },
  {
@@ -12399,7 +12429,7 @@
   "employees": 85000,
   "employees_as_of": 2022,
   "description": "British financial company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:26+00:00"
  },
  {
@@ -12452,7 +12482,7 @@
   "employees": 7000,
   "employees_as_of": 2025,
   "description": "Norwegian renewable energy company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:26+00:00"
  },
  {
@@ -12496,7 +12526,7 @@
   "lat": 40.041,
   "lng": -75.3547,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "stifel",
@@ -12559,7 +12589,7 @@
    "token": "careers-stifel",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12593,7 +12623,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:28+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12625,7 +12655,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:27:39+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12675,7 +12705,7 @@
   },
   "founded": 2002,
   "description": "Japanese bank",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12735,7 +12765,7 @@
    -75.2342
   ],
   "description": "Trading firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12775,7 +12805,7 @@
    "token": "systematica",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12847,7 +12877,7 @@
     "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 27 roles is a quantitative finance role today"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "targray",
@@ -12883,7 +12913,7 @@
    "token": "targray",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:54+00:00"
  },
  {
@@ -12948,7 +12978,7 @@
    -79.3867
   ],
   "description": "Canadian investment bank and financial services provider",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "teza-technologies",
@@ -12995,7 +13025,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:01+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "tgs-management",
@@ -13035,7 +13065,7 @@
    "pending_since": "2026-12-14T21:32:11+00:00",
    "pending_why": "no postings on the Lever board yet"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "the-raine-group",
@@ -13073,7 +13103,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "American investment and merchant banking firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "ats": {
    "type": "lever",
    "token": "raine",
@@ -13126,7 +13156,7 @@
    "pending_since": "2026-12-14T21:32:10+00:00",
    "pending_why": "no postings on the Workable board yet"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "totalenergies-trading-and-shipping",
@@ -13180,7 +13210,7 @@
   "employees": 101513,
   "employees_as_of": 2025,
   "description": "French multinational energy and petroleum company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:55+00:00"
  },
  {
@@ -13241,7 +13271,7 @@
    "accepted_at": "2026-12-14T21:32:12+00:00",
    "why": "postings carry its domain tower-research.com; 100% of 60 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "trafigura",
@@ -13301,7 +13331,7 @@
    "accepted_at": "2026-12-14T21:33:35+00:00",
    "why": "postings carry its name \"Trafigura\"; 100% of 28 readable roles are about commodities trading"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "transmarket-group",
@@ -13365,7 +13395,7 @@
    -87.6278
   ],
   "description": "American financial trading firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "transtrend",
@@ -13396,7 +13426,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:03+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:42:55+00:00"
  },
  {
@@ -13439,7 +13469,7 @@
    "accepted_at": "2026-12-14T21:32:17+00:00",
    "why": "postings carry its name \"Trexquant\"; 97% of 60 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "truist-securities",
@@ -13497,7 +13527,7 @@
   "employees": 30000,
   "employees_as_of": null,
   "description": "American bank holding company, formerly known as BB&T Corporation",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -13564,7 +13594,7 @@
    -73.5522
   ],
   "description": "American hedge fund firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "two-sigma",
@@ -13612,7 +13642,7 @@
   },
   "founded": 2001,
   "description": "investment firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -13696,7 +13726,7 @@
    8.5411
   ],
   "description": "Swiss multinational investment bank and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -13745,7 +13775,7 @@
   },
   "founded": 1998,
   "description": "Italian global banking and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -13800,7 +13830,7 @@
   "employees": 11484,
   "employees_as_of": 2021,
   "description": "German energy company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -13849,7 +13879,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:04+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "vatic-labs",
@@ -13897,7 +13927,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:04+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "vattenfall-energy-trading",
@@ -13949,7 +13979,7 @@
   "employees": 20000,
   "employees_as_of": 2023,
   "description": "Swedish power company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14006,7 +14036,7 @@
   "employees": 2923,
   "employees_as_of": null,
   "description": "Austrian energy company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14048,7 +14078,7 @@
    "accepted_at": "2026-12-14T21:32:27+00:00",
    "why": "postings carry its domain verition.com; 100% of 12 readable roles are about quantitative finance"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "virtu-financial",
@@ -14115,7 +14145,7 @@
   },
   "founded": 2008,
   "description": "financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "vitol",
@@ -14183,7 +14213,7 @@
   "employees": 1800,
   "employees_as_of": 2025,
   "description": "Dutch petroleum company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "voleon-group",
@@ -14251,7 +14281,7 @@
    -122.2681
   ],
   "description": "Quantitative asset management firm based in Berkeley, California",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "voloridge-investment-management",
@@ -14298,7 +14328,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:06+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "vtb-bank",
@@ -14354,7 +14384,7 @@
   "employees": 96167,
   "employees_as_of": null,
   "description": "Russian banking and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14414,7 +14444,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:07+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "webb-traders",
@@ -14447,7 +14477,7 @@
   "lat": 52.0567,
   "lng": 4.7209,
   "location_precision": "country",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14511,7 +14541,7 @@
    -71.0578
   ],
   "description": "American investment management firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "wells-fargo",
@@ -14576,7 +14606,7 @@
   "employees": 150500,
   "employees_as_of": null,
   "description": "American multinational banking and financial services company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "wh-trading",
@@ -14607,7 +14637,7 @@
   "lat": 41.8893,
   "lng": -87.6282,
   "location_precision": "city",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14665,7 +14695,7 @@
    "accepted_at": "2026-12-14T21:32:31+00:00",
    "why": "postings carry its domain williamblair.com; 91% of 56 readable roles are about investment banking"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "wilmar-international",
@@ -14716,7 +14746,7 @@
    103.8
   ],
   "description": "Singaporean food processing and investment holding company",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14762,7 +14792,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:07+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "winton-group",
@@ -14813,10 +14843,12 @@
    {
     "type": "greenhouse",
     "token": "eu:winton",
-    "found_by": "seed"
+    "found_by": "seed",
+    "accepted_at": "2026-12-14T22:29:34+00:00",
+    "why": "postings carry its name \"Winton\"; 100% of 9 readable roles are about quantitative finance"
    }
   ],
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "wmc",
@@ -14849,7 +14881,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:08+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14890,7 +14922,7 @@
    "token": "wolve",
    "found_by": "careers_page"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:42+00:00"
  },
  {
@@ -14944,7 +14976,7 @@
   },
   "founded": 2007,
   "description": "American international hedge fund and quantitative investment management firm",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "xantium",
@@ -14985,7 +15017,7 @@
   "lat": 51.4898,
   "lng": -0.113,
   "location_precision": "approx",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "approx_city": "London",
   "approx_country": "GBR"
  },
@@ -15027,7 +15059,7 @@
   "wikidata": {
    "searched_at": "2026-12-14T21:28:09+00:00"
   },
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:43+00:00"
  },
  {
@@ -15091,7 +15123,7 @@
    -0.1275
   ],
   "description": "Equity, FX, Fixed Income and Commodity Products",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00"
+  "careers_checked_at": "2026-12-14T22:10:25+00:00"
  },
  {
   "id": "zaoui-and-co",
@@ -15128,7 +15160,7 @@
    "fetched_at": "2026-12-14T21:28:26+00:00"
   },
   "description": "Investment bank based in London",
-  "careers_checked_at": "2026-12-14T21:34:02+00:00",
+  "careers_checked_at": "2026-12-14T22:10:25+00:00",
   "probed_at": "2026-12-14T21:43:43+00:00"
  }
 ]

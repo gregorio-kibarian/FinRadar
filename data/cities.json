@@ -1,4 +1,10 @@
 {
+ "ALLENTOWN, PA|USA": {
+  "city": "ALLENTOWN, PA",
+  "country": "USA",
+  "lat": 40.6023,
+  "lng": -75.4716
+ },
  "ANCHORAGE, AK|USA": {
   "city": "ANCHORAGE, AK",
   "country": "USA",
@@ -95,11 +101,23 @@
   "lat": 38.9786,
   "lng": -76.4928
  },
+ "Antofagasta|CHL": {
+  "city": "Antofagasta",
+  "country": "CHL",
+  "lat": -23.6464,
+  "lng": -70.398
+ },
  "Athens|GRC": {
   "city": "Athens",
   "country": "GRC",
   "lat": 37.9838,
   "lng": 23.7275
+ },
+ "Atlanta|GEO": {
+  "city": "Atlanta",
+  "country": "GEO",
+  "lat": 33.7545,
+  "lng": -84.3898
  },
  "Atlanta|USA": {
   "city": "Atlanta",
@@ -113,6 +131,18 @@
   "lat": 30.2672,
   "lng": -97.7431
  },
+ "Ayacucho|PER": {
+  "city": "Ayacucho",
+  "country": "PER",
+  "lat": -14.0,
+  "lng": -74.0
+ },
+ "BRADENTON, FL|USA": {
+  "city": "BRADENTON, FL",
+  "country": "USA",
+  "lat": 27.4989,
+  "lng": -82.5748
+ },
  "BRANTFORD|CAN": {
   "city": "BRANTFORD",
   "country": "CAN",
@@ -124,6 +154,12 @@
   "country": "CAN",
   "lat": 43.3249,
   "lng": -79.7967
+ },
+ "Bahia Blanca|ARG": {
+  "city": "Bahia Blanca",
+  "country": "ARG",
+  "lat": -38.7177,
+  "lng": -62.2655
  },
  "Bala Cynwyd|USA": {
   "city": "Bala Cynwyd",
@@ -142,6 +178,12 @@
   "country": "USA",
   "lat": 41.85,
   "lng": -88.3126
+ },
+ "Bathurst|CAN": {
+  "city": "Bathurst",
+  "country": "CAN",
+  "lat": 47.6209,
+  "lng": -65.6538
  },
  "Baton Rouge, LA|USA": {
   "city": "Baton Rouge, LA",
@@ -257,6 +299,12 @@
   "lat": 41.7003,
   "lng": -88.0718
  },
+ "Bonnyville|CAN": {
+  "city": "Bonnyville",
+  "country": "CAN",
+  "lat": 54.2679,
+  "lng": -110.7415
+ },
  "Boston|USA": {
   "city": "Boston",
   "country": "USA",
@@ -341,6 +389,12 @@
   "lat": 44.4762,
   "lng": -73.2129
  },
+ "Burlington|USA": {
+  "city": "Burlington",
+  "country": "USA",
+  "lat": 44.4762,
+  "lng": -73.2129
+ },
  "Butler, PA|USA": {
   "city": "Butler, PA",
   "country": "USA",
@@ -353,11 +407,29 @@
   "lat": 46.0137,
   "lng": -60.214
  },
+ "CEDAR FALLS, IA|USA": {
+  "city": "CEDAR FALLS, IA",
+  "country": "USA",
+  "lat": 42.5362,
+  "lng": -92.4478
+ },
+ "CHULA VISTA, CA|USA": {
+  "city": "CHULA VISTA, CA",
+  "country": "USA",
+  "lat": 32.6401,
+  "lng": -117.0842
+ },
  "Calgary|CAN": {
   "city": "Calgary",
   "country": "CAN",
   "lat": 51.0447,
   "lng": -114.0719
+ },
+ "Campana|ARG": {
+  "city": "Campana",
+  "country": "ARG",
+  "lat": -34.1637,
+  "lng": -58.9587
  },
  "Campinas|BRA": {
   "city": "Campinas",
@@ -419,6 +491,12 @@
   "lat": 41.8781,
   "lng": -87.6298
  },
+ "Chicoutimi|CAN": {
+  "city": "Chicoutimi",
+  "country": "CAN",
+  "lat": 48.4286,
+  "lng": -71.0637
+ },
  "Cincinnati|USA": {
   "city": "Cincinnati",
   "country": "USA",
@@ -455,6 +533,12 @@
   "lat": 55.6761,
   "lng": 12.5683
  },
+ "Copiapo|CHL": {
+  "city": "Copiapo",
+  "country": "CHL",
+  "lat": -27.3665,
+  "lng": -70.3323
+ },
  "Corvallis, OR|USA": {
   "city": "Corvallis, OR",
   "country": "USA",
@@ -472,6 +556,12 @@
   "country": "USA",
   "lat": 29.9691,
   "lng": -95.6972
+ },
+ "DES MOINES, IA|USA": {
+  "city": "DES MOINES, IA",
+  "country": "USA",
+  "lat": 41.5869,
+  "lng": -93.6249
  },
  "DORSET|GBR": {
   "city": "DORSET",
@@ -514,6 +604,12 @@
   "country": "IRL",
   "lat": 53.3498,
   "lng": -6.2603
+ },
+ "Dunnville|CAN": {
+  "city": "Dunnville",
+  "country": "CAN",
+  "lat": 42.9059,
+  "lng": -79.6188
  },
  "Durango, CO|USA": {
   "city": "Durango, CO",
@@ -641,6 +737,12 @@
   "lat": 36.7394,
   "lng": -119.7848
  },
+ "GREELEY, CO|USA": {
+  "city": "GREELEY, CO",
+  "country": "USA",
+  "lat": 40.4233,
+  "lng": -104.7091
+ },
  "Gandhidham|IND": {
   "city": "Gandhidham",
   "country": "IND",
@@ -683,6 +785,12 @@
   "lat": 55.8642,
   "lng": -4.2518
  },
+ "Granby|CAN": {
+  "city": "Granby",
+  "country": "CAN",
+  "lat": 45.399,
+  "lng": -72.7218
+ },
  "Grand Rapids, MI|USA": {
   "city": "Grand Rapids, MI",
   "country": "USA",
@@ -718,6 +826,12 @@
   "country": "IND",
   "lat": 25.6906,
   "lng": 85.209
+ },
+ "Halifax|CAN": {
+  "city": "Halifax",
+  "country": "CAN",
+  "lat": 44.6486,
+  "lng": -63.5859
  },
  "Hamburg|DEU": {
   "city": "Hamburg",
@@ -875,6 +989,18 @@
   "lat": -26.2041,
   "lng": 28.0473
  },
+ "Johor Bahru|MYS": {
+  "city": "Johor Bahru",
+  "country": "MYS",
+  "lat": 1.4582,
+  "lng": 103.7649
+ },
+ "Jonesboro|USA": {
+  "city": "Jonesboro",
+  "country": "USA",
+  "lat": 35.8348,
+  "lng": -90.7045
+ },
  "Jupiter|USA": {
   "city": "Jupiter",
   "country": "USA",
@@ -899,6 +1025,12 @@
   "lat": 49.8879,
   "lng": -119.4959
  },
+ "Kemptville|CAN": {
+  "city": "Kemptville",
+  "country": "CAN",
+  "lat": 44.0462,
+  "lng": -65.835
+ },
  "Kenora|CAN": {
   "city": "Kenora",
   "country": "CAN",
@@ -910,6 +1042,12 @@
   "country": "USA",
   "lat": 47.3827,
   "lng": -122.227
+ },
+ "Kingston|CAN": {
+  "city": "Kingston",
+  "country": "CAN",
+  "lat": 44.3054,
+  "lng": -76.4284
  },
  "Kirkland|CAN": {
   "city": "Kirkland",
@@ -947,17 +1085,53 @@
   "lat": 11.2451,
   "lng": 75.7755
  },
+ "Kukup|MYS": {
+  "city": "Kukup",
+  "country": "MYS",
+  "lat": 1.3258,
+  "lng": 103.4442
+ },
+ "L'Assomption|CAN": {
+  "city": "L'Assomption",
+  "country": "CAN",
+  "lat": 45.8307,
+  "lng": -73.4222
+ },
+ "LA HABRA, CA|USA": {
+  "city": "LA HABRA, CA",
+  "country": "USA",
+  "lat": 33.9316,
+  "lng": -117.9455
+ },
  "LAS VEGAS, NV|USA": {
   "city": "LAS VEGAS, NV",
   "country": "USA",
   "lat": 36.1674,
   "lng": -115.1484
  },
+ "LEVITTOWN, PA|USA": {
+  "city": "LEVITTOWN, PA",
+  "country": "USA",
+  "lat": 40.1548,
+  "lng": -74.838
+ },
+ "LITITZ, PA|USA": {
+  "city": "LITITZ, PA",
+  "country": "USA",
+  "lat": 40.1571,
+  "lng": -76.3072
+ },
  "LONG BEACH, CA|USA": {
   "city": "LONG BEACH, CA",
   "country": "USA",
   "lat": 33.769,
   "lng": -118.1916
+ },
+ "Lacombe|CAN": {
+  "city": "Lacombe",
+  "country": "CAN",
+  "lat": 52.4728,
+  "lng": -113.7332
  },
  "Lake Oswego, OR|USA": {
   "city": "Lake Oswego, OR",
@@ -1013,6 +1187,12 @@
   "lat": 34.7465,
   "lng": -92.2896
  },
+ "London|CAN": {
+  "city": "London",
+  "country": "CAN",
+  "lat": 42.9837,
+  "lng": -81.2496
+ },
  "London|FRA": {
   "city": "London",
   "country": "FRA",
@@ -1043,11 +1223,23 @@
   "lat": 38.2542,
   "lng": -85.7594
  },
+ "Lubumbashi|COG": {
+  "city": "Lubumbashi",
+  "country": "COG",
+  "lat": -11.6642,
+  "lng": 27.4826
+ },
  "Lucknow|IND": {
   "city": "Lucknow",
   "country": "IND",
   "lat": 26.8381,
   "lng": 80.9346
+ },
+ "Lufkin|USA": {
+  "city": "Lufkin",
+  "country": "USA",
+  "lat": 31.3386,
+  "lng": -94.7289
  },
  "Luxembourg|LUX": {
   "city": "Luxembourg",
@@ -1060,6 +1252,12 @@
   "country": "CAN",
   "lat": 46.8033,
   "lng": -71.1779
+ },
+ "MASON CITY, IA|USA": {
+  "city": "MASON CITY, IA",
+  "country": "USA",
+  "lat": 43.1525,
+  "lng": -93.2018
  },
  "Madhya Pradesh|IND": {
   "city": "Madhya Pradesh",
@@ -1078,6 +1276,12 @@
   "country": "ESP",
   "lat": 40.4168,
   "lng": -3.7038
+ },
+ "Madrid|USA": {
+  "city": "Madrid",
+  "country": "USA",
+  "lat": 41.8767,
+  "lng": -93.8233
  },
  "Manchester, NH|USA": {
   "city": "Manchester, NH",
@@ -1108,6 +1312,12 @@
   "country": "PHL",
   "lat": 14.5995,
   "lng": 120.9842
+ },
+ "Manzanillo|MEX": {
+  "city": "Manzanillo",
+  "country": "MEX",
+  "lat": 19.0506,
+  "lng": -104.316
  },
  "Maple Valley, WA|USA": {
   "city": "Maple Valley, WA",
@@ -1223,6 +1433,12 @@
   "lat": 45.5017,
   "lng": -73.5673
  },
+ "Montrouge|FRA": {
+  "city": "Montrouge",
+  "country": "FRA",
+  "lat": 48.8163,
+  "lng": 2.3163
+ },
  "Mumbai|IND": {
   "city": "Mumbai",
   "country": "IND",
@@ -1259,11 +1475,23 @@
   "lat": 36.1627,
   "lng": -86.7816
  },
+ "Ndola|ZMB": {
+  "city": "Ndola",
+  "country": "ZMB",
+  "lat": -12.9693,
+  "lng": 28.6366
+ },
  "New Delhi|IND": {
   "city": "New Delhi",
   "country": "IND",
   "lat": 28.6139,
   "lng": 77.209
+ },
+ "New Haven|USA": {
+  "city": "New Haven",
+  "country": "USA",
+  "lat": 41.3082,
+  "lng": -72.9251
  },
  "New York|USA": {
   "city": "New York",
@@ -1343,6 +1571,12 @@
   "lat": 28.5421,
   "lng": -81.379
  },
+ "Oruro|BOL": {
+  "city": "Oruro",
+  "country": "BOL",
+  "lat": -18.6667,
+  "lng": -67.6667
+ },
  "Osasco|BRA": {
   "city": "Osasco",
   "country": "BRA",
@@ -1379,6 +1613,12 @@
   "lat": 37.7742,
   "lng": -87.1133
  },
+ "POMONA, CA|USA": {
+  "city": "POMONA, CA",
+  "country": "USA",
+  "lat": 34.0554,
+  "lng": -117.7517
+ },
  "Paducah, KY|USA": {
   "city": "Paducah, KY",
   "country": "USA",
@@ -1402,6 +1642,12 @@
   "country": "FRA",
   "lat": 48.8566,
   "lng": 2.3522
+ },
+ "Passaic|USA": {
+  "city": "Passaic",
+  "country": "USA",
+  "lat": 41.0462,
+  "lng": -74.3178
  },
  "Passo Fundo|BRA": {
   "city": "Passo Fundo",
@@ -1427,6 +1673,12 @@
   "lat": 10.8776,
   "lng": 78.708
  },
+ "Picton|CAN": {
+  "city": "Picton",
+  "country": "CAN",
+  "lat": 44.0077,
+  "lng": -77.1412
+ },
  "Pittsburgh|USA": {
   "city": "Pittsburgh",
   "country": "USA",
@@ -1438,6 +1690,18 @@
   "country": "USA",
   "lat": 33.0137,
   "lng": -96.6925
+ },
+ "Port Hawkesbury|CAN": {
+  "city": "Port Hawkesbury",
+  "country": "CAN",
+  "lat": 45.6181,
+  "lng": -61.3575
+ },
+ "Portland, ME|USA": {
+  "city": "Portland, ME",
+  "country": "USA",
+  "lat": 43.6574,
+  "lng": -70.2587
  },
  "Portland, OR|USA": {
   "city": "Portland, OR",
@@ -1493,11 +1757,29 @@
   "lat": 35.7804,
   "lng": -78.6391
  },
+ "RED BANK, NJ|USA": {
+  "city": "RED BANK, NJ",
+  "country": "USA",
+  "lat": 40.3471,
+  "lng": -74.0643
+ },
  "RED DEER|CAN": {
   "city": "RED DEER",
   "country": "CAN",
   "lat": 52.2691,
   "lng": -113.8141
+ },
+ "RICHMOND HILL|CAN": {
+  "city": "RICHMOND HILL",
+  "country": "CAN",
+  "lat": 43.8801,
+  "lng": -79.4393
+ },
+ "ROLLING HILLS, CA|USA": {
+  "city": "ROLLING HILLS, CA",
+  "country": "USA",
+  "lat": 33.7668,
+  "lng": -118.3497
  },
  "Racine, WI|USA": {
   "city": "Racine, WI",
@@ -1607,6 +1889,18 @@
   "lat": 41.0662,
   "lng": -73.4459
  },
+ "SAINT CLOUD, MN|USA": {
+  "city": "SAINT CLOUD, MN",
+  "country": "USA",
+  "lat": 45.5616,
+  "lng": -94.1642
+ },
+ "SALINAS, CA|USA": {
+  "city": "SALINAS, CA",
+  "country": "USA",
+  "lat": 36.6744,
+  "lng": -121.655
+ },
  "SAN JOSE, CA|USA": {
   "city": "SAN JOSE, CA",
   "country": "USA",
@@ -1631,11 +1925,29 @@
   "lat": 29.9857,
   "lng": 77.5041
  },
+ "Saint-Jérôme|CAN": {
+  "city": "Saint-Jérôme",
+  "country": "CAN",
+  "lat": 45.778,
+  "lng": -74.0033
+ },
+ "Saint-Léonard|CAN": {
+  "city": "Saint-Léonard",
+  "country": "CAN",
+  "lat": 47.1652,
+  "lng": -67.9245
+ },
  "Saint-Sauveur|CAN": {
   "city": "Saint-Sauveur",
   "country": "CAN",
   "lat": 45.8943,
   "lng": -74.1581
+ },
+ "Salmon Arm|CAN": {
+  "city": "Salmon Arm",
+  "country": "CAN",
+  "lat": 50.7005,
+  "lng": -119.2791
  },
  "Salt Lake City|USA": {
   "city": "Salt Lake City",
@@ -1726,6 +2038,12 @@
   "country": "CHN",
   "lat": 22.5431,
   "lng": 114.0579
+ },
+ "Sherbrooke|CAN": {
+  "city": "Sherbrooke",
+  "country": "CAN",
+  "lat": 45.4033,
+  "lng": -71.889
  },
  "Silverdale, WA|USA": {
   "city": "Silverdale, WA",
@@ -1883,6 +2201,12 @@
   "lat": 52.0705,
   "lng": 4.3007
  },
+ "The Pas|CAN": {
+  "city": "The Pas",
+  "country": "CAN",
+  "lat": 53.8224,
+  "lng": -101.2405
+ },
  "Thiruvananthapuram|IND": {
   "city": "Thiruvananthapuram",
   "country": "IND",
@@ -1894,6 +2218,12 @@
   "country": "USA",
   "lat": 34.1706,
   "lng": -118.8376
+ },
+ "Thunder Bay|CAN": {
+  "city": "Thunder Bay",
+  "country": "CAN",
+  "lat": 48.4064,
+  "lng": -89.2598
  },
  "Tiruppur|IND": {
   "city": "Tiruppur",
@@ -1925,6 +2255,12 @@
   "lat": 43.6532,
   "lng": -79.3832
  },
+ "Tracy|CAN": {
+  "city": "Tracy",
+  "country": "CAN",
+  "lat": 45.6735,
+  "lng": -66.6845
+ },
  "Troy, MI|USA": {
   "city": "Troy, MI",
   "country": "USA",
@@ -1948,6 +2284,12 @@
   "country": "IND",
   "lat": 30.0417,
   "lng": 79.0897
+ },
+ "VIRGINIA BEACH, VA|USA": {
+  "city": "VIRGINIA BEACH, VA",
+  "country": "USA",
+  "lat": 36.8497,
+  "lng": -75.9761
  },
  "Vadodara|IND": {
   "city": "Vadodara",
@@ -1991,6 +2333,12 @@
   "lat": 48.2082,
   "lng": 16.3738
  },
+ "WEST DES MOINES, IA|USA": {
+  "city": "WEST DES MOINES, IA",
+  "country": "USA",
+  "lat": 41.5644,
+  "lng": -93.7594
+ },
  "WEYBURN|CAN": {
   "city": "WEYBURN",
   "country": "CAN",
@@ -2002,6 +2350,12 @@
   "country": "CAN",
   "lat": 49.8955,
   "lng": -97.1385
+ },
+ "WOODBRIDGE, VA|USA": {
+  "city": "WOODBRIDGE, VA",
+  "country": "USA",
+  "lat": 38.6627,
+  "lng": -77.2531
  },
  "Warangal|IND": {
   "city": "Warangal",
@@ -2039,6 +2393,12 @@
   "lat": 41.1415,
   "lng": -73.3579
  },
+ "White Rock|CAN": {
+  "city": "White Rock",
+  "country": "CAN",
+  "lat": 49.0235,
+  "lng": -122.7979
+ },
  "Wilmington, DE|USA": {
   "city": "Wilmington, DE",
   "country": "USA",
@@ -2068,6 +2428,12 @@
   "country": "CAN",
   "lat": 49.8955,
   "lng": -97.1385
+ },
+ "Woodstock|CAN": {
+  "city": "Woodstock",
+  "country": "CAN",
+  "lat": 46.1503,
+  "lng": -67.5735
  },
  "Worcester, MA|USA": {
   "city": "Worcester, MA",
