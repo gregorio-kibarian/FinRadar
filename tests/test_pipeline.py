@@ -823,11 +823,30 @@ class SeedAndConfigTest(unittest.TestCase):
                     if u:
                         self.assertRegex(u, r"^https://")
 
-    def test_map_countries_have_names(self):
+    def test_world_shapes(self):
         geo = json.loads((ROOT / "config" / "geo.json").read_text())
-        shapes = json.loads((ROOT / "data" / "countries.geojson").read_text())
-        for f in shapes["features"]:
-            self.assertIn(f["properties"]["a3"], geo["countries"])
+        world = json.loads((ROOT / "data" / "world.json").read_text())
+        codes = [c["a3"] for c in world["countries"]]
+        self.assertEqual(len(codes), len(set(codes)))
+        self.assertLess(len(codes), 256)                 # the globe keeps one byte per country
+        scale = world["scale"]
+        for c in world["countries"]:
+            self.assertRegex(c["a3"], r"^[A-Z]{3}$")
+            self.assertTrue(c["name"])
+            for poly in c["polys"]:
+                for ring in poly:
+                    self.assertEqual(len(ring) % 2, 0)
+                    self.assertGreaterEqual(len(ring), 6)
+                    x = y = 0
+                    for i in range(0, len(ring), 2):
+                        x += ring[i]
+                        y += ring[i + 1]
+                        self.assertLessEqual(abs(x), 180 * scale)
+                        self.assertLessEqual(abs(y), 90 * scale)
+        # every country a role can be placed in has a shape, except Gibraltar (too small at 1:50m)
+        self.assertEqual(set(geo["countries"]) - set(codes), {"GIB"})
+        for hub in ("USA", "GBR", "SGP", "HKG", "CHE", "LUX", "ARE", "JPN", "CYM", "BMU"):
+            self.assertIn(hub, codes)
 
     def test_sources_and_categories(self):
         cfg = json.loads((ROOT / "config" / "sectors.json").read_text())

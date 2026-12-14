@@ -8,7 +8,7 @@ A live map of the employers in three corners of finance, and of the roles they h
 
 Three views for each sector:
 
-- **Globe**: a holographic 3D globe with one stick per city, as tall as its number of open roles. Amber rings mark cities with roles first seen in the last 72 hours, and arcs link companies to the cities where they hire. Click a stick to lock on a city (its desks, the companies hiring there, the latest roles), or pick a company to see its hiring footprint. The readout on the left filters by role, company or city and by desk; a live feed of the newest roles runs along the bottom.
+- **Globe**: a 3D Earth with accurate country shapes and one stick per city, as tall as its number of open roles. Countries are tinted by their open roles, amber rings mark cities with roles first seen in the last 72 hours, arcs link companies to the cities where they hire, and a radar sweep circles the globe. Drag to turn it, scroll or pinch to zoom, click a stick to lock on a city (its desks, the companies hiring there, the latest roles), or pick a company to see its hiring footprint. The readout on the left filters by role, company or city and by desk; a live feed of the newest roles runs along the bottom.
 - **Companies**: a sortable directory with each company's job-board status.
 - **Jobs**: every open role, plus the roles closed and the roles rejected in the last 60 days.
 
@@ -67,6 +67,18 @@ The workflow runs on its own every day. To run it now: Actions > FinRadar daily 
 - **Reject a board by hand**: add it to the company's `ats_rejected` in the seed, for example `{"type": "ashby", "token": "acme", "reason": "namesake, checked by hand"}`. It is dropped at the next run and never accepted again. Boards rejected by the pipeline are listed in `data/companies.json` with their reason, and in each company's dossier on the site.
 - **Never add a company from a list**: put its name under the source in `config/ignore.json`.
 
+## The globe
+
+`globe.js` draws the globe with [three.js](https://threejs.org) in about ten draw calls, whatever the number of cities: the land is one mesh, coastlines and borders are one set of lines, the sticks are instanced. Country shapes are Natural Earth's 1:50m countries with the large lakes cut out, in `data/world.json` (190 KB compressed). They do not change; to rebuild the file:
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse https://github.com/nvkelso/natural-earth-vector ne
+git -C ne sparse-checkout set --no-cone /geojson/ne_50m_admin_0_countries_lakes.geojson
+python3 scripts/make_world.py ne/geojson/ne_50m_admin_0_countries_lakes.geojson
+```
+
+The globe stops drawing while the Companies or Jobs board or a dialog covers it, and when the browser asks for reduced motion it holds still (no sweep, pulses or flights). If WebGL is not available the boards still work.
+
 ## Run locally
 
 ```sh
@@ -82,5 +94,5 @@ The scripts use only the Python standard library; Playwright is optional (`pip i
 
 - Company lists: Wikipedia (names and links only), Kadoa quant-jobs (MIT), Northwestern FinTech, FIA, TradingInterview, quantt.co.uk.
 - Facts: [Wikidata](https://www.wikidata.org) (CC0). Geocoding: [Nominatim](https://nominatim.openstreetmap.org), © OpenStreetMap contributors (ODbL).
-- Country shapes: [Natural Earth](https://www.naturalearthdata.com) (public domain). Globe: [globe.gl](https://github.com/vasturiano/globe.gl) (MIT). Type: Archivo (SIL Open Font Licence).
+- Country shapes: [Natural Earth](https://www.naturalearthdata.com) 1:50m (public domain). Globe rendering: [three.js](https://threejs.org) (MIT). Type: Chakra Petch and JetBrains Mono (SIL Open Font Licence), served by [Fontsource](https://fontsource.org).
 - Roles belong to the companies that post them; every role links to the original posting.

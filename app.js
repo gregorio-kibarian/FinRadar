@@ -6,7 +6,7 @@
 const NEW_H = 72;            // a role is "new" for 72 hours after it is first seen
 const PAGE = 150;            // rows rendered per "show more"
 const IDLE_MS = 35000;       // idle time before the globe starts scanning its densest cities
-const MAX_STICKS = 220;      // cities drawn as sticks (the long tail of one-role towns adds nothing)
+const MAX_STICKS = 400;      // cities drawn as sticks
 const MAX_ARCS = 40;
 const MAX_RINGS = 16;
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -28,8 +28,8 @@ const S = {
   comp: { q: "", category: "", country: "", board: "", sort: "roles" },
   jb: { status: "open", q: "", desk: "", level: "", city: "", mode: "", onlyNew: false, core: false, company: "", shown: PAGE },
 };
-let globe = null;
-let countries = [];
+let globe = null;           // the WebGL globe (globe.js), null until it has loaded
+let wantPov = null;         // a flight asked for before the globe was ready
 let idleTimer = null, scanTimer = null, scanIndex = 0;
 
 /* ================================================================== loading */
@@ -45,17 +45,16 @@ async function getJSON(url, fallback) {
 }
 
 async function init() {
-  const [cfg, geo, sources, companies, jobs, closed, runs, cities, shapes] = await Promise.all([
+  const [cfg, geo, sources, companies, jobs, closed, runs, cities] = await Promise.all([
     getJSON("config/sectors.json"), getJSON("config/geo.json"), getJSON("config/sources.json", { sources: {} }),
     getJSON("data/companies.json"), getJSON("data/jobs.json", []), getJSON("data/jobs_closed.json", []),
-    getJSON("data/runs.json", []), getJSON("data/cities.json", {}), getJSON("data/countries.geojson", { features: [] }),
+    getJSON("data/runs.json", []), getJSON("data/cities.json", {}),
   ]);
   Object.assign(S, { cfg, geo, sources: sources.sources || {}, runs, cityTable: cities });
   S.companies = companies.filter((c) => c.sectors && Object.keys(c.sectors).length);
   S.companies.forEach((c) => S.byId.set(c.id, c));
   S.jobs = jobs.filter((j) => S.byId.has(j.company_id));
   S.closed = closed.filter((j) => S.byId.has(j.company_id));
-  countries = shapes.features || [];
   indexJobs();
 
   const h = parseHash();
@@ -201,11 +200,10 @@ function setSector(sector, { fly = true, push = true } = {}) {
   Object.assign(S.comp, { category: "", country: "" });
   Object.assign(S.jb, { desk: "", company: "", city: "", shown: PAGE });
   $("target").hidden = true;
+  if (globe) globe.setAccent(sc().accent);
   refresh();
-  if (globe) {
-    globe.atmosphereColor(sc().accent);
-    if (fly) flyTo(sc().pov, 1600);
-  }
+  updateInsets();
+  if (fly) flyTo(sc().pov, 1600);
   if (push) writeHash();
 }
 
@@ -230,16 +228,16 @@ function setView(view, push = true) {
   if (view === "companies") renderCompanies();
   if (view === "jobs") renderJobs();
   renderLoop();
+  updateInsets();
   calloutsDirty = true;
   if (push) writeHash();
 }
 
-/* the globe stops drawing while a board or a dialog covers it, and starts again on return */
+/* the globe stops drawing while the boot screen, a board or a dialog covers it */
 function renderLoop() {
-  if (!globe || typeof globe.pauseAnimation !== "function") return;
-  const covered = S.view !== "globe" || !!document.querySelector("dialog[open]");
-  if (covered && !renderLoop.paused) { globe.pauseAnimation(); renderLoop.paused = true; }
-  if (!covered && renderLoop.paused) { globe.resumeAnimation(); renderLoop.paused = false; }
+  if (!globe) return;
+  if (S.view !== "globe" || document.body.classList.contains("booting") || document.querySelector("dialog[open]")) globe.pause();
+  else globe.resume();
 }
 
 function parseHash() {
@@ -321,92 +319,69 @@ function renderReadout() {
 }
 
 /* ================================================================== globe */
-function buildGlobe() {
-  if (typeof Globe !== "function") {
+async function buildGlobe() {
+  try {
+    const { createGlobe } = await import("./globe.js");
+    globe = createGlobe($("globe"), {
+      accent: sc().accent,
+      reduceMotion,
+      onCityClick: (key) => targetCity(key, true),
+      tooltip: cityTip,
+      onFrame: overlay,
+    });
+  } catch (err) {
+    console.error(err);
+    globe = null;
     $("globe").innerHTML = `<p class="globe-missing">The 3D globe could not load. The Companies and Jobs views still work.</p>`;
     return;
   }
-  globe = Globe({ animateIn: false, rendererConfig: { antialias: true, alpha: true, powerPreference: "high-performance" } })($("globe"))
-    .backgroundColor("rgba(0,0,0,0)")
-    .showAtmosphere(true)
-    .atmosphereColor(sc().accent)
-    .atmosphereAltitude(0.16)
-    .showGraticules(true)
-    .hexPolygonsData(countries)
-    .hexPolygonResolution(3)
-    .hexPolygonMargin(0.42)
-    .hexPolygonAltitude(0.003)
-    .hexPolygonColor(hexColor)
-    .pointLat("lat").pointLng("lng")
-    .pointAltitude((a) => stickAlt(a))
-    .pointRadius((a) => 0.14 + 0.18 * Math.sqrt(a.n / S.agg.max) + (isTarget(a) ? 0.08 : 0))
-    .pointColor((a) => (isTarget(a) ? "#ffffff" : mix(sc().accent, "#ffffff", Math.min(0.75, Math.sqrt(a.n / S.agg.max) * 0.8))))
-    .pointResolution(6)
-    .pointsMerge(false)
-    .pointsTransitionDuration(reduceMotion ? 0 : 600)
-    .pointLabel((a) => {
-      const top = [...a.comps.entries()].sort((x, y) => y[1] - x[1]).slice(0, 3)
-        .map(([id, n]) => `${esc(S.byId.get(id)?.name || id)} ${n}`).join(", ");
-      return `<div class="tt"><b>${esc(a.city)}, ${esc(countryName(a.country))}</b>
-        <span class="hot">${plural(a.n, "open role")}${a.fresh ? `, ${a.fresh} new` : ""}</span><span>${top}</span></div>`;
-    })
-    .onPointClick((a) => targetCity(a.key, true))
-    .ringLat("lat").ringLng("lng")
-    .ringColor((r) => (t) => hexA(r.color || (r.alert ? "#ffb02e" : sc().accent), 1 - t))
-    .ringMaxRadius((r) => r.r || 2.2)
-    .ringPropagationSpeed(1.6)
-    .ringRepeatPeriod((r) => r.period || 1600)
-    .arcStartLat((d) => d.from[0]).arcStartLng((d) => d.from[1])
-    .arcEndLat((d) => d.to[0]).arcEndLng((d) => d.to[1])
-    .arcColor((d) => [hexA(d.color, 0.05), hexA(d.color, 0.9)])
-    .arcStroke((d) => d.stroke || 0.32)
-    .arcDashLength(0.4).arcDashGap(1.2)
-    .arcDashInitialGap(() => Math.random() * 1.6)
-    .arcDashAnimateTime(reduceMotion ? 0 : 2400)
-    .arcAltitudeAutoScale(0.38)
-    .arcsTransitionDuration(0);
-
-  // optional knobs, depending on the globe.gl build: hexagonal dots, no colour tweening
-  if (typeof globe.hexPolygonUseDots === "function") globe.hexPolygonUseDots(true);
-  if (typeof globe.hexPolygonDotResolution === "function") globe.hexPolygonDotResolution(6);
-  if (typeof globe.hexPolygonsTransitionDuration === "function") globe.hexPolygonsTransitionDuration(0);
-  // a retina screen would draw four times the pixels for no visible gain on a dark globe
-  const renderer = globe.renderer && globe.renderer();
-  if (renderer && renderer.setPixelRatio) renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-  const mat = globe.globeMaterial && globe.globeMaterial();
-  if (mat && mat.color) {
-    mat.color.set("#051428");
-    if (mat.emissive) mat.emissive.set("#020a16");
-    if ("shininess" in mat) mat.shininess = 8;
-  }
-  const controls = globe.controls();
-  controls.autoRotate = false;
-  controls.autoRotateSpeed = 0.35;
-  controls.enableDamping = true;
-  controls.minDistance = 130;
-  controls.maxDistance = 900;
-  globe.pointOfView({ ...sc().pov, altitude: 3.4 }, 0);
-  const resize = () => { globe.width(window.innerWidth).height(window.innerHeight); calloutsDirty = true; };
-  window.addEventListener("resize", resize);
-  resize();
-  requestAnimationFrame(frame);
+  globe.view({ ...sc().pov, altitude: 3.4 });
+  renderGlobeLayers();
+  renderLoop();
+  updateInsets();
+  window.addEventListener("resize", updateInsets);
+  if (wantPov) { globe.flyTo(wantPov.pov, wantPov.ms); wantPov = null; }
+  const world = await getJSON("data/world.json", null);
+  if (world) await globe.setWorld(world);
 }
 
-function hexColor(f) {
-  const n = S.agg ? S.agg.byCountry.get(f.properties.a3) || 0 : 0;
-  if (!n) return "rgba(125,232,255,0.13)";
-  const t = Math.min(1, Math.log(1 + n) / Math.log(1 + S.agg.max * 2));
-  return hexA(sc().accent, 0.28 + 0.6 * t);
+function cityTip(key) {
+  const a = S.agg.byKey.get(key);
+  if (!a) return "";
+  const top = [...a.comps.entries()].sort((x, y) => y[1] - x[1]).slice(0, 3)
+    .map(([id, n]) => `${esc(S.byId.get(id)?.name || id)} ${n}`).join(", ");
+  return `<div class="tt"><b>${esc(a.city)}, ${esc(countryName(a.country))}</b>
+    <span class="hot">${plural(a.n, "open role")}${a.fresh ? `, ${a.fresh} new` : ""}</span><span>${top}</span></div>`;
 }
 
-const isTarget = (a) => S.target && S.target.type === "city" && S.target.key === a.key;
-const stickAlt = (a) => 0.012 + 0.45 * Math.sqrt(a.n / S.agg.max);
+/* the HUD panels cover the sides of the screen: the globe centres itself in the space between them,
+   and city labels stay out from under them */
+let panelBoxes = [];
+function updateInsets() {
+  if (!globe) return;
+  const W = window.innerWidth;
+  panelBoxes = [];
+  if (W <= 860 || S.view !== "globe") { globe.setInsets(0, 0); calloutsDirty = true; return; }
+  // layout boxes, not getBoundingClientRect(): a panel may still be sliding in
+  const box = (el) => (!el || el.hidden || !el.offsetWidth ? null
+    : { x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight });
+  const l = box($("readout")), t = box($("target"));
+  for (const r of [l, t]) if (r) panelBoxes.push(r);
+  globe.setInsets(l ? l.x + l.w : 0, t ? W - t.x : 0);
+  calloutsDirty = true;
+}
+
+/* the country lit up with the target: the locked city's, or the locked company's headquarters' */
+function targetCountry() {
+  if (S.target?.type === "city") return (S.agg.byKey.get(S.target.key) || S.cityTable[S.target.key] || {}).country || null;
+  if (S.target?.type === "company") return (S.byId.get(S.target.id) || {}).country || null;
+  return null;
+}
 
 function renderGlobeLayers() {
   if (!globe) return;
   const a = S.agg;
-  globe.hexPolygonColor((f) => hexColor(f));
-  globe.pointsData(a.cities.slice(0, MAX_STICKS));      // a new array: colours and sizes are recomputed
+  globe.setSticks(a.cities.slice(0, MAX_STICKS), { max: a.max, target: S.target?.type === "city" ? S.target.key : null });
   // rings: new roles pulse in amber, the locked city in the sector colour, a locked company's HQ in white
   const rings = a.cities.filter((c) => c.fresh).sort((x, y) => y.fresh - x.fresh).slice(0, MAX_RINGS)
     .map((c) => ({ lat: c.lat, lng: c.lng, alert: true, r: 1.6 + Math.min(2.4, c.fresh / 4) }));
@@ -418,8 +393,13 @@ function renderGlobeLayers() {
     const c = S.byId.get(S.target.id);
     if (c && typeof c.lat === "number") rings.push({ lat: c.lat, lng: c.lng, r: 3, period: 1000, color: "#ffffff" });
   }
-  globe.ringsData(rings);
-  globe.arcsData(arcs());
+  globe.setRings(rings);
+  globe.setArcs(arcs());
+  // countries are tinted by their open roles in the sector
+  const maxC = Math.max(1, ...a.byCountry.values());
+  const levels = new Map();
+  for (const [cc, n] of a.byCountry) if (n) levels.set(cc, 0.25 + 0.75 * Math.log(1 + n) / Math.log(1 + maxC));
+  globe.setCountries(levels, targetCountry());
   calloutsDirty = true;
 }
 
@@ -455,13 +435,13 @@ function arcs() {
 }
 
 function flyTo(pov, ms = 1200) {
-  if (!globe) return;
-  globe.pointOfView(pov, reduceMotion ? 0 : ms);
+  if (!globe) { wantPov = { pov, ms }; return; }
+  globe.flyTo(pov, reduceMotion ? 0 : ms);
 }
 
 /* HUD callouts on the densest cities, and the targeting reticle: DOM layers that follow the globe */
 let calloutEls = [];
-let calloutsDirty = true, lastCam = "";
+let calloutsDirty = true;
 function renderCallouts(rebuild) {
   if (!rebuild) return;
   const top = S.agg.cities.slice(0, 8);
@@ -470,30 +450,20 @@ function renderCallouts(rebuild) {
   calloutsDirty = true;
 }
 
-function facing(lat, lng, alt) {
-  const cam = globe.camera().position;
-  const p = globe.getCoords(lat, lng, alt);
-  const dot = (p.x * cam.x + p.y * cam.y + p.z * cam.z) / (Math.hypot(p.x, p.y, p.z) * Math.hypot(cam.x, cam.y, cam.z) || 1);
-  return dot > 0.2;
-}
-
-function frame() {
-  requestAnimationFrame(frame);
-  if (!globe || S.view !== "globe" || document.hidden) return;
-  const cam = globe.camera().position;
-  const key = `${cam.x.toFixed(2)},${cam.y.toFixed(2)},${cam.z.toFixed(2)}`;
-  if (key === lastCam && !calloutsDirty) return;          // nothing moved: no DOM work this frame
-  lastCam = key;
+/* called by the globe after each frame: labels and reticle follow the camera and the sticks */
+function overlay(changed) {
+  if (S.view !== "globe" || (!changed && !calloutsDirty)) return;
   calloutsDirty = false;
-  const placed = [];
+  const placed = [...panelBoxes];
+  const hit = (b) => placed.some((o) => b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h);
   for (const { el, c } of calloutEls) {             // densest first: a label never covers a denser city's
     if (!c) continue;
-    const alt = stickAlt(c);
-    let vis = facing(c.lat, c.lng, alt);
+    const alt = globe.heightOf(c.key);
+    let vis = alt > 0 && globe.visible(c.lat, c.lng, alt);
     if (vis) {
-      const p = globe.getScreenCoords(c.lat, c.lng, alt);
+      const p = globe.screen(c.lat, c.lng, alt);
       const box = { x: p.x + 20, y: p.y - 38, w: 18 + 8.5 * (c.city.length + String(c.n).length), h: 22 };
-      vis = !placed.some((b) => box.x < b.x + b.w && b.x < box.x + box.w && box.y < b.y + b.h && b.y < box.y + box.h);
+      vis = !hit(box) && !hit({ x: p.x - 3, y: p.y - 3, w: 6, h: 6 });
       if (vis) {
         placed.push(box);
         el.style.transform = `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`;
@@ -503,8 +473,8 @@ function frame() {
   }
   const t = targetPoint();
   const r = $("reticle");
-  if (t && facing(t.lat, t.lng, t.alt)) {
-    const p = globe.getScreenCoords(t.lat, t.lng, t.alt);
+  if (t && globe.visible(t.lat, t.lng, t.alt)) {
+    const p = globe.screen(t.lat, t.lng, t.alt);
     r.style.transform = `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`;
     r.hidden = false;
   } else {
@@ -512,11 +482,24 @@ function frame() {
   }
 }
 
+/* where the camera goes for the locked target, or null */
+function targetPov() {
+  if (S.target?.type === "city") {
+    const a = S.agg.byKey.get(S.target.key);
+    if (a) return { lat: a.lat, lng: a.lng, altitude: 1.35 };
+  }
+  if (S.target?.type === "company") {
+    const c = S.byId.get(S.target.id);
+    if (c && typeof c.lat === "number") return { lat: c.lat, lng: c.lng, altitude: 1.6 };
+  }
+  return null;
+}
+
 function targetPoint() {
   if (!S.target) return null;
   if (S.target.type === "city") {
     const a = S.agg.byKey.get(S.target.key);
-    return a ? { lat: a.lat, lng: a.lng, alt: stickAlt(a) } : null;
+    return a ? { lat: a.lat, lng: a.lng, alt: globe.heightOf(a.key) } : null;
   }
   const c = S.byId.get(S.target.id);
   return c && typeof c.lat === "number" ? { lat: c.lat, lng: c.lng, alt: 0.01 } : null;
@@ -537,7 +520,7 @@ function targetCity(key, fly) {
   S.target = { type: "city", key };
   relock();
   renderGlobeLayers();
-  if (fly) flyTo({ lat: a.lat, lng: a.lng, altitude: 1.35 }, 1300);
+  if (fly) flyTo(targetPov(), 1300);
   const comps = [...a.comps.entries()].sort((x, y) => y[1] - x[1]);
   const fams = [...a.fams.entries()].sort((x, y) => y[1] - x[1]);
   const fmax = fams[0]?.[1] || 1;
@@ -559,6 +542,7 @@ function targetCity(key, fly) {
       <em class="${j._new ? "new" : ""}">${esc(j._c?.name || "")}</em></li>`).join("")}</ul>
     <div class="actions"><button class="primary" data-city-jobs="${esc(key)}">All ${fmt(a.n)} roles in ${esc(a.city)}</button></div>`;
   el.hidden = false;
+  updateInsets();
   writeHash();
 }
 
@@ -567,7 +551,7 @@ function targetCompany(c, fly) {
   S.target = { type: "company", id: c.id };
   relock();
   renderGlobeLayers();
-  if (fly && typeof c.lat === "number") flyTo({ lat: c.lat, lng: c.lng, altitude: 1.6 }, 1300);
+  if (fly && targetPov()) flyTo(targetPov(), 1300);
   const jobs = jobsOf(c);
   const fresh = jobs.filter((j) => j._new).length;
   const per = new Map();
@@ -592,6 +576,7 @@ function targetCompany(c, fly) {
       ${safeUrl(c.careers_url) ? `<a class="ghost" href="${esc(c.careers_url)}" target="_blank" rel="noopener">Careers page</a>` : ""}
     </div>`;
   el.hidden = false;
+  updateInsets();
   writeHash();
 }
 
@@ -601,6 +586,7 @@ function untarget() {
   $("reticle").hidden = true;
   calloutsDirty = true;
   renderGlobeLayers();
+  updateInsets();
   writeHash();
 }
 
@@ -645,7 +631,7 @@ function startScan() {
     flyTo({ lat: c.lat, lng: c.lng, altitude: 1.9 }, 2600);
     S.target = { type: "city", key: c.key, scan: true };
     relock();
-    globe && globe.pointsData(S.agg.cities.slice(0, MAX_STICKS));
+    renderGlobeLayers();
   };
   step();
   scanTimer = setInterval(step, 6500);
@@ -657,7 +643,7 @@ function stopScan() {
     if (S.target?.scan) {
       S.target = null;
       $("reticle").hidden = true;
-      globe && globe.pointsData(S.agg.cities.slice(0, MAX_STICKS));
+      renderGlobeLayers();
     }
   }
 }
@@ -879,7 +865,7 @@ function openAbout() {
   const src = Object.values(S.sources).filter((s) => s.url);
   $("aboutBody").innerHTML = `
     <h2 id="aboutTitle">How FinRadar works</h2>
-    <p>Each stick on the globe is a city; its height is the number of open roles there in the selected sector. Amber rings mark cities with roles first seen in the last 72 hours, and the moving arcs link companies to the cities where they hire.</p>
+    <p>Each stick on the globe is a city; its height is the number of open roles there in the selected sector. Countries are tinted by their open roles, amber rings mark cities with roles first seen in the last 72 hours, and the moving arcs link companies to the cities where they hire. Drag to turn the globe, scroll or pinch to zoom, click a stick to lock on a city.</p>
     <h3>Companies</h3>
     <p>The companies come from public lists: Wikipedia's lists of investment banks and boutique banks, the Kadoa and Northwestern FinTech lists of quant firms, the FIA principal-trader associations and a directory of energy and commodity traders, plus well-known employers added by hand. The lists are read again every week and companies that are new on them are added and tagged New for 30 days.</p>
     <h3>Job boards</h3>
@@ -902,7 +888,7 @@ function boot() {
   const body = document.body;
   let seen = false;
   try { seen = sessionStorage.getItem("finradar.booted") === "1"; sessionStorage.setItem("finradar.booted", "1"); } catch { /* storage blocked */ }
-  if (reduceMotion || seen) { body.classList.remove("booting"); flyTo(sc().pov, reduceMotion ? 0 : 1200); resetIdle(); return; }
+  if (reduceMotion || seen) { body.classList.remove("booting"); renderLoop(); flyTo(targetPov() || sc().pov, reduceMotion ? 0 : 1200); resetIdle(); return; }
   const read = S.companies.filter((c) => accepted(c).length).length;
   const lines = [
     "FINRADAR // live hiring radar",
@@ -914,7 +900,7 @@ function boot() {
   ];
   const log = $("bootLog");
   let i = 0;
-  const done = () => { body.classList.remove("booting"); flyTo(sc().pov, 1600); resetIdle(); };
+  const done = () => { body.classList.remove("booting"); renderLoop(); flyTo(targetPov() || sc().pov, 1600); resetIdle(); };
   const next = () => {
     if (i >= lines.length) { setTimeout(done, 160); return; }
     log.innerHTML += (i ? "\n" : "") + lines[i++];
@@ -959,6 +945,7 @@ function bindEvents() {
     const el = $("readout");
     el.classList.toggle("collapsed");
     $("toggleReadout").setAttribute("aria-expanded", String(!el.classList.contains("collapsed")));
+    updateInsets();
   });
 
   // shared actions on buttons rendered inside panels, boards and the dossier

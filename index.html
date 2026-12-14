@@ -14,6 +14,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/500.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="modulepreload" href="globe.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js">
 </head>
 <body data-sector="ib" data-view="globe" class="booting">
   <div id="globe" aria-label="3D globe: one stick per city, as tall as its number of open roles"></div>
@@ -151,7 +153,6 @@
 
   <div id="boot" class="boot" aria-hidden="true"><pre id="bootLog"></pre></div>
 
-  <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

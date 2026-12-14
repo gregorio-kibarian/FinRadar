@@ -354,6 +354,7 @@ select option { background: #061424; color: var(--ink); }
 .about td:first-child { font-family: var(--sans); }
 
 /* tooltips on the globe */
+.globe-tip { position: absolute; left: 0; top: 0; z-index: 3; pointer-events: none; will-change: transform; }
 .tt { padding: 8px 11px; min-width: 170px; font: 13px/1.4 var(--sans); color: var(--ink);
   background: rgba(3, 12, 24, 0.92); border: 1px solid var(--line-2); border-left: 2px solid var(--accent); }
 .tt b { display: block; font-weight: 700; letter-spacing: 0.04em; }
