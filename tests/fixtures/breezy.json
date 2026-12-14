@@ -1,0 +1,22 @@
+[
+ {
+  "id": "b1",
+  "friendly_id": "crude-trader",
+  "name": "Crude Trader",
+  "url": "https://acme.breezy.hr/p/b1-crude-trader",
+  "published_date": "2026-12-01T00:00:00.000Z",
+  "type": {
+   "id": "fullTime",
+   "name": "Full-Time"
+  },
+  "location": {
+   "country": {
+    "name": "Switzerland",
+    "id": "CH"
+   },
+   "name": "Geneva, CH",
+   "is_remote": false
+  },
+  "department": "Trading"
+ }
+]

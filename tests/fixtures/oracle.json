@@ -1,0 +1,45 @@
+{
+ "items": [
+  {
+   "SearchId": 1,
+   "Keyword": null,
+   "TotalJobsCount": 2,
+   "Limit": 25,
+   "Offset": 0,
+   "SiteNumber": "CX_1001",
+   "requisitionList": [
+    {
+     "Id": "210774038",
+     "Title": "Equity Derivatives Trader",
+     "PostedDate": "2026-12-10",
+     "PrimaryLocation": "New York, NY, United States",
+     "PrimaryLocationCountry": "US",
+     "ShortDescriptionStr": "Trade equity derivatives.",
+     "WorkplaceType": "On-site",
+     "JobSchedule": "Full time",
+     "Department": "Corporate & Investment Bank",
+     "secondaryLocations": [
+      {
+       "Name": "London, United Kingdom",
+       "CountryCode": "GB"
+      }
+     ]
+    },
+    {
+     "Id": "210770593",
+     "Title": "Investment Banking Analyst",
+     "PostedDate": "2026-12-09",
+     "PrimaryLocation": "London, United Kingdom",
+     "PrimaryLocationCountry": "GB",
+     "WorkplaceType": "Hybrid",
+     "secondaryLocations": []
+    }
+   ]
+  }
+ ],
+ "count": 1,
+ "hasMore": false,
+ "limit": 25,
+ "offset": 0,
+ "links": []
+}

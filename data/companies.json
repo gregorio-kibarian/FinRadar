@@ -1,0 +1,9402 @@
+[
+ {
+  "id": "abn-amro",
+  "name": "ABN AMRO",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": "https://www.abnamro.com",
+  "wikipedia": "ABN_AMRO",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 52.3508,
+  "lng": 4.9069,
+  "location_precision": "city"
+ },
+ {
+  "id": "acadian-asset-management",
+  "name": "Acadian Asset Management",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Boston",
+  "country": "USA",
+  "website": "https://www.acadian-asset.com",
+  "wikipedia": null,
+  "aliases": [
+   "Acadian"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.acadian-asset.com/careers/open-positions",
+  "style": "Quantitative Asset Manager",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 42.3669,
+  "lng": -71.0701,
+  "location_precision": "city"
+ },
+ {
+  "id": "act-group",
+  "name": "ACT Group",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": "https://www.actgroup.com",
+  "wikipedia": null,
+  "aliases": [
+   "ACT Commodities"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 52.3636,
+  "lng": 4.9085,
+  "location_precision": "city"
+ },
+ {
+  "id": "akuna-capital",
+  "name": "Akuna Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://akunacapital.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://akunacapital.com/careers",
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8745,
+  "lng": -87.6458,
+  "location_precision": "city"
+ },
+ {
+  "id": "all-options",
+  "name": "All Options",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "NLD",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "All Options International B.V."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta"
+  ],
+  "careers_status": null,
+  "lat": 51.816,
+  "lng": 4.9613,
+  "location_precision": "country"
+ },
+ {
+  "id": "allen-and-company",
+  "name": "Allen & Company",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": null,
+  "wikipedia": "Allen_&_Company",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7108,
+  "lng": -74.0208,
+  "location_precision": "city"
+ },
+ {
+  "id": "allston-trading",
+  "name": "Allston Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.allstontrading.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "fia-ptg",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8685,
+  "lng": -87.627,
+  "location_precision": "city"
+ },
+ {
+  "id": "alphagrep",
+  "name": "AlphaGrep",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.alpha-grep.com",
+  "wikipedia": null,
+  "aliases": [
+   "AlphaGrep Securities"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "alpiq",
+  "name": "Alpiq",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Lausanne",
+  "country": "CHE",
+  "website": "https://www.alpiq.com",
+  "wikipedia": "Alpiq",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 46.5061,
+  "lng": 6.6235,
+  "location_precision": "city"
+ },
+ {
+  "id": "aqr-capital-management",
+  "name": "AQR Capital Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Greenwich",
+  "country": "USA",
+  "website": "https://www.aqr.com",
+  "wikipedia": null,
+  "aliases": [
+   "AQR",
+   "AQR Capital"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.aqr.com/",
+  "style": "Quantitative Asset Manager",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.0306,
+  "lng": -73.6302,
+  "location_precision": "city"
+ },
+ {
+  "id": "aquatic-capital-management",
+  "name": "Aquatic Capital Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Aquatic",
+   "Aquatic Capital"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "aquaticcapitalmanagement",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "aquaticcapitalmanagement",
+   "found_by": "evidence"
+  },
+  "lat": 41.8721,
+  "lng": -87.649,
+  "location_precision": "city"
+ },
+ {
+  "id": "arb-trading-group",
+  "name": "ARB Trading Group",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "fia-ptg"
+  ],
+  "careers_status": null,
+  "lat": 42.3619,
+  "lng": -92.4969,
+  "location_precision": "country"
+ },
+ {
+  "id": "archer-daniels-midland",
+  "name": "Archer Daniels Midland",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.adm.com",
+  "wikipedia": "Archer_Daniels_Midland",
+  "aliases": [
+   "ADM"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 41.8925,
+  "lng": -87.6442,
+  "location_precision": "city"
+ },
+ {
+  "id": "archimed",
+  "name": "Archimed",
+  "sectors": {
+   "quant": "other"
+  },
+  "city": "Lyon",
+  "country": "FRA",
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "workable",
+   "token": "archimed",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workable",
+   "token": "archimed",
+   "found_by": "evidence"
+  },
+  "lat": 45.7748,
+  "lng": 4.8493,
+  "location_precision": "city"
+ },
+ {
+  "id": "arrowstreet-capital",
+  "name": "Arrowstreet Capital",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Boston",
+  "country": "USA",
+  "website": "https://www.arrowstreetcapital.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Asset Manager",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Arrowstreet",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Arrowstreet",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "workday",
+    "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 42.3453,
+  "lng": -71.0561,
+  "location_precision": "city"
+ },
+ {
+  "id": "aspect-capital",
+  "name": "Aspect Capital",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.aspectcapital.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 51.491,
+  "lng": -0.1114,
+  "location_precision": "city"
+ },
+ {
+  "id": "axpo",
+  "name": "Axpo",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Baden",
+  "country": "CHE",
+  "website": "https://www.axpo.com",
+  "wikipedia": null,
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 47.4561,
+  "lng": 8.2967,
+  "location_precision": "city"
+ },
+ {
+  "id": "b2c2",
+  "name": "B2C2",
+  "sectors": {
+   "quant": "crypto"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.b2c2.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "eu:b2c2",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "eu:b2c2",
+   "found_by": "evidence"
+  },
+  "lat": 51.5126,
+  "lng": -0.1386,
+  "location_precision": "city"
+ },
+ {
+  "id": "balyasny-asset-management",
+  "name": "Balyasny Asset Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.bamfunds.com",
+  "wikipedia": "Balyasny_Asset_Management",
+  "aliases": [
+   "Balyasny",
+   "Balyasny Asset Management L.P."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8645,
+  "lng": -87.623,
+  "location_precision": "city"
+ },
+ {
+  "id": "banca-monte-dei-paschi-di-siena",
+  "name": "Banca Monte dei Paschi di Siena",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Siena",
+  "country": "ITA",
+  "website": "https://www.mps.it",
+  "wikipedia": "Banca_Monte_dei_Paschi_di_Siena",
+  "aliases": [
+   "MPS Capital Services",
+   "Monte dei Paschi"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 43.3248,
+  "lng": 11.3348,
+  "location_precision": "city"
+ },
+ {
+  "id": "banco-bradesco",
+  "name": "Banco Bradesco",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Osasco",
+  "country": "BRA",
+  "website": "https://www.bradesco.com.br",
+  "wikipedia": "Banco_Bradesco",
+  "aliases": [
+   "Bradesco BBI"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": -23.5421,
+  "lng": -46.8045,
+  "location_precision": "city"
+ },
+ {
+  "id": "banco-santander",
+  "name": "Banco Santander",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Madrid",
+  "country": "ESP",
+  "website": "https://www.santander.com",
+  "wikipedia": "Banco_Santander",
+  "aliases": [
+   "Santander",
+   "Santander Corporate & Investment Banking",
+   "Santander CIB"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
+   "found_by": "evidence"
+  },
+  "lat": 40.4352,
+  "lng": -3.693,
+  "location_precision": "city"
+ },
+ {
+  "id": "bank-of-america",
+  "name": "Bank of America",
+  "sectors": {
+   "ib": "bulge"
+  },
+  "city": "Charlotte",
+  "country": "USA",
+  "website": "https://www.bankofamerica.com",
+  "wikipedia": "Bank_of_America",
+  "aliases": [
+   "BofA Securities"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.bankofamerica.com/",
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "ghr.wd1.myworkdayjobs.com|ghr|us-emplsv",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "ghr.wd1.myworkdayjobs.com|ghr|us-emplsv",
+   "found_by": "evidence"
+  },
+  "lat": 35.2363,
+  "lng": -80.8359,
+  "location_precision": "city"
+ },
+ {
+  "id": "bank-of-china",
+  "name": "Bank of China",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Beijing",
+  "country": "CHN",
+  "website": "https://www.boc.cn",
+  "wikipedia": "Bank_of_China",
+  "aliases": [
+   "BOC International Holdings",
+   "BOCI"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 39.9154,
+  "lng": 116.4014,
+  "location_precision": "city"
+ },
+ {
+  "id": "bank-of-communications",
+  "name": "Bank of Communications",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Shanghai",
+  "country": "CHN",
+  "website": "https://www.bankcomm.com",
+  "wikipedia": "Bank_of_Communications",
+  "aliases": [
+   "BOCOM International Holdings",
+   "BOCOM"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 31.2112,
+  "lng": 121.4557,
+  "location_precision": "city"
+ },
+ {
+  "id": "barclays",
+  "name": "Barclays",
+  "sectors": {
+   "ib": "bulge"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://home.barclays",
+  "wikipedia": "Barclays",
+  "aliases": [
+   "Barclays (Quantitative Analytics)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
+   "found_by": "evidence"
+  },
+  "lat": 51.5166,
+  "lng": -0.1094,
+  "location_precision": "city"
+ },
+ {
+  "id": "bb-energy",
+  "name": "BB Energy",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.bbenergy.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "bbva",
+  "name": "BBVA",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Bilbao",
+  "country": "ESP",
+  "website": "https://www.bbva.com",
+  "wikipedia": "BBVA",
+  "aliases": [
+   "Banco Bilbao Vizcaya Argentaria"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 43.2818,
+  "lng": -2.9406,
+  "location_precision": "city"
+ },
+ {
+  "id": "bdo-international",
+  "name": "BDO International",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "Brussels",
+  "country": "BEL",
+  "website": "https://www.bdo.global",
+  "wikipedia": "BDO_International",
+  "aliases": [
+   "BDO",
+   "BDO Capital Advisors"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 50.8391,
+  "lng": 4.3589,
+  "location_precision": "city"
+ },
+ {
+  "id": "belvedere-trading",
+  "name": "Belvedere Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.belvederetrading.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "lever",
+   "token": "belvederetrading",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "lever",
+   "token": "belvederetrading",
+   "found_by": "evidence"
+  },
+  "lat": 41.8773,
+  "lng": -87.6446,
+  "location_precision": "city"
+ },
+ {
+  "id": "berenberg",
+  "name": "Berenberg",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Hamburg",
+  "country": "DEU",
+  "website": "https://www.berenberg.de",
+  "wikipedia": "Berenberg_Bank",
+  "aliases": [
+   "Berenberg Bank",
+   "Joh. Berenberg, Gossler & Co."
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 53.5323,
+  "lng": 9.9917,
+  "location_precision": "city"
+ },
+ {
+  "id": "berkery-noyes",
+  "name": "Berkery Noyes",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.berkerynoyes.com",
+  "wikipedia": "Berkery,_Noyes_&_Co",
+  "aliases": [
+   "Berkery, Noyes & Co"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 40.7144,
+  "lng": -74.0204,
+  "location_precision": "city"
+ },
+ {
+  "id": "blackedge-capital",
+  "name": "Blackedge Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "nu-fintech-quant-internships"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "blackedgecapital",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "blackedgecapital",
+   "found_by": "evidence"
+  },
+  "lat": 41.8605,
+  "lng": -87.6382,
+  "location_precision": "city"
+ },
+ {
+  "id": "blackrock",
+  "name": "BlackRock",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.blackrock.com",
+  "wikipedia": "BlackRock",
+  "aliases": [
+   "BlackRock (Systematic Active Equity)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Asset Manager",
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional",
+   "found_by": "evidence"
+  },
+  "lat": 40.7004,
+  "lng": -74.0036,
+  "location_precision": "city"
+ },
+ {
+  "id": "blocktech",
+  "name": "BlockTech",
+  "sectors": {
+   "quant": "crypto"
+  },
+  "city": null,
+  "country": null,
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "ashby",
+   "token": "blocktech",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "ashby",
+   "token": "blocktech",
+   "found_by": "evidence"
+  },
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "bmo-capital-markets",
+  "name": "BMO Capital Markets",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Toronto",
+  "country": "CAN",
+  "website": "https://capitalmarkets.bmo.com",
+  "wikipedia": "BMO_Capital_Markets",
+  "aliases": [
+   "BMO"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "Bank of Montreal",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 43.642,
+  "lng": -79.3936,
+  "location_precision": "city"
+ },
+ {
+  "id": "bnp-paribas",
+  "name": "BNP Paribas",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Paris",
+  "country": "FRA",
+  "website": "https://group.bnpparibas",
+  "wikipedia": "BNP_Paribas",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 48.855,
+  "lng": 2.3558,
+  "location_precision": "city"
+ },
+ {
+  "id": "bp-trading-and-shipping",
+  "name": "BP Trading & Shipping",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.bp.com",
+  "wikipedia": null,
+  "aliases": [
+   "BP Trading (BP plc)",
+   "BP",
+   "BP IST"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "BP",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpEarlyCareers",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "workday",
+    "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpEarlyCareers",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 51.5098,
+  "lng": -0.125,
+  "location_precision": "city"
+ },
+ {
+  "id": "brevan-howard",
+  "name": "Brevan Howard",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "St Helier",
+  "country": "JEY",
+  "website": "https://www.brevanhoward.com",
+  "wikipedia": "Brevan_Howard",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "wd3.myworkdaysite.com|brevanhoward|BH_ExternalCareers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "wd3.myworkdaysite.com|brevanhoward|BH_ExternalCareers",
+   "found_by": "evidence"
+  },
+  "lat": 49.1822,
+  "lng": -2.12,
+  "location_precision": "city"
+ },
+ {
+  "id": "brewin-dolphin",
+  "name": "Brewin Dolphin",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.brewin.co.uk",
+  "wikipedia": "Brewin_Dolphin",
+  "aliases": [
+   "RBC Brewin Dolphin"
+  ],
+  "role_filter": "all",
+  "status": "acquired",
+  "parent": "Royal Bank of Canada",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": "Acquired by RBC in 2022",
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5202,
+  "lng": -0.1382,
+  "location_precision": "city"
+ },
+ {
+  "id": "bridgewater-associates",
+  "name": "Bridgewater Associates",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Westport",
+  "country": "USA",
+  "website": "https://www.bridgewater.com",
+  "wikipedia": "Bridgewater_Associates",
+  "aliases": [
+   "Bridgewater"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "bridgewater89",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "bridgewater89",
+   "found_by": "evidence"
+  },
+  "lat": 41.1303,
+  "lng": -73.3763,
+  "location_precision": "city"
+ },
+ {
+  "id": "brookfield-asset-management",
+  "name": "Brookfield Asset Management",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.brookfield.com",
+  "wikipedia": "Brookfield_Asset_Management",
+  "aliases": [
+   "Brookfield"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
+   "found_by": "evidence"
+  },
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "btg-pactual",
+  "name": "BTG Pactual",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": null,
+  "country": "BRA",
+  "website": "https://www.btgpactual.com",
+  "wikipedia": "BTG_Pactual",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": -15.7504,
+  "lng": -47.9763,
+  "location_precision": "country"
+ },
+ {
+  "id": "bunge",
+  "name": "Bunge",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "St. Louis",
+  "country": "USA",
+  "website": "https://www.bunge.com",
+  "wikipedia": "Bunge_Global",
+  "aliases": [
+   "Bunge Global",
+   "Bunge Limited"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 38.6298,
+  "lng": -90.1998,
+  "location_precision": "city"
+ },
+ {
+  "id": "campbell-and-company",
+  "name": "Campbell & Company",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Baltimore",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Campbell and Company"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 39.2908,
+  "lng": -76.6078,
+  "location_precision": "city"
+ },
+ {
+  "id": "cantor-fitzgerald",
+  "name": "Cantor Fitzgerald",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.cantor.com",
+  "wikipedia": "Cantor_Fitzgerald",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "oracle",
+   "token": "hdow.fa.us6.oraclecloud.com|CX_1003",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "oracle",
+   "token": "hdow.fa.us6.oraclecloud.com|CX_1003",
+   "found_by": "evidence"
+  },
+  "lat": 40.7272,
+  "lng": -74.0104,
+  "location_precision": "city"
+ },
+ {
+  "id": "capital-fund-management",
+  "name": "Capital Fund Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Paris",
+  "country": "FRA",
+  "website": "https://www.cfm.com",
+  "wikipedia": "Capital_Fund_Management",
+  "aliases": [
+   "CFM",
+   "Capital Fund Management (CFM)"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://jobs.cfm.com/",
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 48.849,
+  "lng": 2.3386,
+  "location_precision": "city"
+ },
+ {
+  "id": "capital-one",
+  "name": "Capital One",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "McLean",
+  "country": "USA",
+  "website": "https://www.capitalone.com",
+  "wikipedia": "Capital_One",
+  "aliases": [
+   "Capital One Securities"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
+   "found_by": "evidence"
+  },
+  "lat": 38.9299,
+  "lng": -77.1713,
+  "location_precision": "city"
+ },
+ {
+  "id": "capstone-investment-advisors",
+  "name": "Capstone Investment Advisors",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Capstone"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "capstoneinvestmentadvisors",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "capstoneinvestmentadvisors",
+   "found_by": "evidence"
+  },
+  "lat": 40.7164,
+  "lng": -74.0208,
+  "location_precision": "city"
+ },
+ {
+  "id": "capula-investment-management",
+  "name": "Capula Investment Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Capula"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workable",
+   "token": "capula-investment-management-ltd",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workable",
+   "token": "capula-investment-management-ltd",
+   "found_by": "evidence"
+  },
+  "lat": 51.4998,
+  "lng": -0.133,
+  "location_precision": "city"
+ },
+ {
+  "id": "cargill",
+  "name": "Cargill",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Minnetonka",
+  "country": "USA",
+  "website": "https://www.cargill.com",
+  "wikipedia": "Cargill",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 44.9359,
+  "lng": -93.4683,
+  "location_precision": "city"
+ },
+ {
+  "id": "castleton-commodities-international",
+  "name": "Castleton Commodities International",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Stamford",
+  "country": "USA",
+  "website": "https://www.cci.com",
+  "wikipedia": null,
+  "aliases": [
+   "CCI",
+   "Castleton Commodities International (CCI)",
+   "Castleton"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers",
+   "found_by": "evidence"
+  },
+  "lat": 41.057,
+  "lng": -73.5427,
+  "location_precision": "city"
+ },
+ {
+  "id": "centerview-partners",
+  "name": "Centerview Partners",
+  "sectors": {
+   "ib": "elite"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.centerviewpartners.com",
+  "wikipedia": "Centerview_Partners",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank",
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 40.7216,
+  "lng": -74.0172,
+  "location_precision": "city"
+ },
+ {
+  "id": "centrica",
+  "name": "Centrica",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Windsor",
+  "country": "GBR",
+  "website": "https://www.centrica.com",
+  "wikipedia": "Centrica",
+  "aliases": [
+   "Centrica Energy Trading",
+   "Centrica Energy"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
+   "found_by": "evidence"
+  },
+  "lat": 51.4661,
+  "lng": -0.5952,
+  "location_precision": "city"
+ },
+ {
+  "id": "chevron",
+  "name": "Chevron",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "Houston",
+  "country": "USA",
+  "website": "https://www.chevron.com",
+  "wikipedia": "Chevron_Corporation",
+  "aliases": [
+   "Chevron Supply & Trading"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": "Workday site = university recruiting",
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "chevron.wd5.myworkdayjobs.com|chevron|University",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "chevron.wd5.myworkdayjobs.com|chevron|University",
+   "found_by": "evidence"
+  },
+  "lat": 29.744,
+  "lng": -95.371,
+  "location_precision": "city"
+ },
+ {
+  "id": "chicago-trading-company",
+  "name": "Chicago Trading Company",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.chicagotrading.com",
+  "wikipedia": null,
+  "aliases": [
+   "Chicago Trading",
+   "CTC",
+   "CTC Group London Limited"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "chicagotrading",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "chicagotrading",
+   "found_by": "evidence"
+  },
+  "lat": 41.8657,
+  "lng": -87.6378,
+  "location_precision": "city"
+ },
+ {
+  "id": "china-citic-bank",
+  "name": "China CITIC Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Beijing",
+  "country": "CHN",
+  "website": "https://www.citicbank.com",
+  "wikipedia": "China_CITIC_Bank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 39.8894,
+  "lng": 116.3902,
+  "location_precision": "city"
+ },
+ {
+  "id": "china-construction-bank",
+  "name": "China Construction Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Beijing",
+  "country": "CHN",
+  "website": "https://www.ccb.com",
+  "wikipedia": "China_Construction_Bank",
+  "aliases": [
+   "CCB International Holdings",
+   "CCBI"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 39.8846,
+  "lng": 116.3998,
+  "location_precision": "city"
+ },
+ {
+  "id": "cibc-capital-markets",
+  "name": "CIBC Capital Markets",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Toronto",
+  "country": "CAN",
+  "website": "https://www.cibc.com",
+  "wikipedia": "Canadian_Imperial_Bank_of_Commerce",
+  "aliases": [
+   "CIBC",
+   "CIBC World Markets",
+   "Canadian Imperial Bank of Commerce"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "cibc.wd3.myworkdayjobs.com|cibc|search",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "cibc.wd3.myworkdayjobs.com|cibc|search",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "cibc.wd3.myworkdayjobs.com|cibc|campus",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "workday",
+    "token": "cibc.wd3.myworkdayjobs.com|cibc|campus",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 43.6692,
+  "lng": -79.3656,
+  "location_precision": "city"
+ },
+ {
+  "id": "cimb",
+  "name": "CIMB",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Kuala Lumpur",
+  "country": "MYS",
+  "website": "https://www.cimb.com",
+  "wikipedia": "CIMB",
+  "aliases": [
+   "CIMB Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 3.1314,
+  "lng": 101.6973,
+  "location_precision": "city"
+ },
+ {
+  "id": "citadel",
+  "name": "Citadel",
+  "sectors": {
+   "quant": "hedge_fund",
+   "commodities": "fund"
+  },
+  "city": "Miami",
+  "country": "USA",
+  "website": "https://www.citadel.com",
+  "wikipedia": "Citadel_LLC",
+  "aliases": [
+   "Citadel LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.citadel.com/careers/",
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 25.7709,
+  "lng": -80.1886,
+  "location_precision": "city"
+ },
+ {
+  "id": "citadel-securities",
+  "name": "Citadel Securities",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Miami",
+  "country": "USA",
+  "website": "https://www.citadelsecurities.com",
+  "wikipedia": "Citadel_Securities",
+  "aliases": [
+   "Citadel Securities, LLC",
+   "Citadel Securities Europe Ltd"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.citadelsecurities.com/careers/",
+  "style": "Market Maker",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 25.7625,
+  "lng": -80.181,
+  "location_precision": "city"
+ },
+ {
+  "id": "citic-group",
+  "name": "CITIC Group",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Beijing",
+  "country": "CHN",
+  "website": "https://www.group.citic",
+  "wikipedia": "CITIC_Group",
+  "aliases": [
+   "CITIC"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 39.8894,
+  "lng": 116.4058,
+  "location_precision": "city"
+ },
+ {
+  "id": "citigroup",
+  "name": "Citigroup",
+  "sectors": {
+   "ib": "bulge",
+   "commodities": "broker_bank"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.citigroup.com",
+  "wikipedia": "Citigroup",
+  "aliases": [
+   "Citi",
+   "Citi Bank"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "citi.wd5.myworkdayjobs.com|citi|2",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "citi.wd5.myworkdayjobs.com|citi|2",
+   "found_by": "evidence"
+  },
+  "lat": 40.7208,
+  "lng": -74.0176,
+  "location_precision": "city"
+ },
+ {
+  "id": "cofco-international",
+  "name": "COFCO International",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Geneva",
+  "country": "CHE",
+  "website": "https://www.cofcointernational.com",
+  "wikipedia": null,
+  "aliases": [
+   "COFCO"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 46.1944,
+  "lng": 6.1332,
+  "location_precision": "city"
+ },
+ {
+  "id": "cognitive-capital",
+  "name": "Cognitive Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Cognitive Capital, LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg"
+  ],
+  "careers_status": null,
+  "lat": 43.5008,
+  "lng": -100.6898,
+  "location_precision": "country"
+ },
+ {
+  "id": "commerzbank",
+  "name": "Commerzbank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Frankfurt",
+  "country": "DEU",
+  "website": "https://www.commerzbank.com",
+  "wikipedia": "Commerzbank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 50.1097,
+  "lng": 8.6769,
+  "location_precision": "city"
+ },
+ {
+  "id": "credit-agricole-cib",
+  "name": "Crédit Agricole CIB",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Montrouge",
+  "country": "FRA",
+  "website": "https://www.ca-cib.com",
+  "wikipedia": "Crédit_Agricole_Corporate_and_Investment_Bank",
+  "aliases": [
+   "Crédit Agricole Corporate and Investment Bank",
+   "Crédit Agricole",
+   "Credit Agricole CIB"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "Crédit Agricole",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 48.8035,
+  "lng": 2.3271,
+  "location_precision": "city"
+ },
+ {
+  "id": "cubist-systematic-strategies",
+  "name": "Cubist Systematic Strategies",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Cubist"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": "Point72",
+  "careers_url": "https://careers.point72.com/",
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "nu-fintech-quant-internships"
+  ],
+  "careers_status": null,
+  "lat": 40.7064,
+  "lng": -73.9992,
+  "location_precision": "city"
+ },
+ {
+  "id": "d-e-shaw-and-co",
+  "name": "D. E. Shaw & Co.",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.deshaw.com",
+  "wikipedia": "D._E._Shaw_&_Co.",
+  "aliases": [
+   "D. E. Shaw",
+   "DE Shaw",
+   "D.E. Shaw"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.deshaw.com/careers",
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.704,
+  "lng": -73.9892,
+  "location_precision": "city"
+ },
+ {
+  "id": "d-trading",
+  "name": "D.Trading",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://d.trading",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "da-vinci-trading",
+  "name": "Da Vinci Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Da Vinci",
+   "Da Vinci Derivatives"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "eu:davinciderivatives",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "eu:davinciderivatives",
+   "found_by": "evidence"
+  },
+  "lat": 52.3792,
+  "lng": 4.8945,
+  "location_precision": "city"
+ },
+ {
+  "id": "daiwa-securities",
+  "name": "Daiwa Securities",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Tokyo",
+  "country": "JPN",
+  "website": "https://www.daiwa-grp.jp",
+  "wikipedia": "Daiwa_Securities",
+  "aliases": [
+   "Daiwa"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 35.691,
+  "lng": 139.6419,
+  "location_precision": "city"
+ },
+ {
+  "id": "danske-commodities",
+  "name": "Danske Commodities",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Aarhus",
+  "country": "DNK",
+  "website": "https://www.danskecommodities.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": "Equinor",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 56.1521,
+  "lng": 10.2063,
+  "location_precision": "city"
+ },
+ {
+  "id": "dbs-bank",
+  "name": "DBS Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": "https://www.dbs.com",
+  "wikipedia": "DBS_Bank",
+  "aliases": [
+   "DBS"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 1.3321,
+  "lng": 103.827,
+  "location_precision": "city"
+ },
+ {
+  "id": "deloitte",
+  "name": "Deloitte",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.deloitte.com",
+  "wikipedia": "Deloitte",
+  "aliases": [
+   "Deloitte Corporate Finance"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5046,
+  "lng": -0.1138,
+  "location_precision": "city"
+ },
+ {
+  "id": "desjardins-group",
+  "name": "Desjardins Group",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Lévis",
+  "country": "CAN",
+  "website": "https://www.desjardins.com",
+  "wikipedia": "Desjardins_Group",
+  "aliases": [
+   "Desjardins Capital Markets",
+   "Desjardins"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 46.8125,
+  "lng": -71.1631,
+  "location_precision": "city"
+ },
+ {
+  "id": "deutsche-bank",
+  "name": "Deutsche Bank",
+  "sectors": {
+   "ib": "bulge"
+  },
+  "city": "Frankfurt",
+  "country": "DEU",
+  "website": "https://www.db.com",
+  "wikipedia": "Deutsche_Bank",
+  "aliases": [
+   "Deutsche Bank (Quant Research)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "db.wd3.myworkdayjobs.com|db|DBWebsite",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "db.wd3.myworkdayjobs.com|db|DBWebsite",
+   "found_by": "evidence"
+  },
+  "lat": 50.1045,
+  "lng": 8.6833,
+  "location_precision": "city"
+ },
+ {
+  "id": "drw",
+  "name": "DRW",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://drw.com",
+  "wikipedia": null,
+  "aliases": [
+   "DRW Holdings, LLC",
+   "DRW Investments (UK) Ltd",
+   "DRW Holdings"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://drw.com/work-at-drw/",
+  "style": "Proprietary Trading",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "drweng",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "drweng",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "drwuniversityjobs",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "drwuniversityjobs",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 41.8769,
+  "lng": -87.6474,
+  "location_precision": "city"
+ },
+ {
+  "id": "ducera-partners",
+  "name": "Ducera Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": null,
+  "wikipedia": "Ducera_Partners",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7224,
+  "lng": -74.0216,
+  "location_precision": "city"
+ },
+ {
+  "id": "dv-trading",
+  "name": "DV Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.dvtrading.co",
+  "wikipedia": null,
+  "aliases": [
+   "DV Trading, LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "dvtrading",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "dvtrading",
+   "found_by": "evidence"
+  },
+  "lat": 41.8845,
+  "lng": -87.6374,
+  "location_precision": "city"
+ },
+ {
+  "id": "eagle-seven",
+  "name": "Eagle Seven",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.eagleseven.com",
+  "wikipedia": null,
+  "aliases": [
+   "Eagle Seven LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg"
+  ],
+  "ats": {
+   "type": "workable",
+   "token": "eagle-seven",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workable",
+   "token": "eagle-seven",
+   "found_by": "evidence"
+  },
+  "lat": 41.8617,
+  "lng": -87.6374,
+  "location_precision": "city"
+ },
+ {
+  "id": "ed-and-f-man",
+  "name": "ED&F Man",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.edfman.com",
+  "wikipedia": "ED&F_Man",
+  "aliases": [
+   "ED&F Man Commodities"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 51.5142,
+  "lng": -0.1338,
+  "location_precision": "city"
+ },
+ {
+  "id": "edf-trading",
+  "name": "EDF Trading",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.edftrading.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": "EDF",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 51.5026,
+  "lng": -0.111,
+  "location_precision": "city"
+ },
+ {
+  "id": "enel",
+  "name": "Enel",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Rome",
+  "country": "ITA",
+  "website": "https://www.enel.com",
+  "wikipedia": "Enel",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 41.8996,
+  "lng": 12.506,
+  "location_precision": "city"
+ },
+ {
+  "id": "engelhart-commodity-trading-partners",
+  "name": "Engelhart Commodity Trading Partners",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.ectp.com",
+  "wikipedia": null,
+  "aliases": [
+   "Engelhart",
+   "ECTP"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "engelhart",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "engelhart",
+   "found_by": "evidence"
+  },
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "engie-global-energy-management-and-sales",
+  "name": "ENGIE Global Energy Management & Sales",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.engie.com",
+  "wikipedia": null,
+  "aliases": [
+   "Engie Global Markets (GEMS)",
+   "ENGIE GEMS",
+   "Engie"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "ENGIE",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "engineers-gate",
+  "name": "Engineers Gate",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.engineersgate.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "engineersgate",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "engineersgate",
+   "found_by": "evidence"
+  },
+  "lat": 40.7244,
+  "lng": -73.9872,
+  "location_precision": "city"
+ },
+ {
+  "id": "eni",
+  "name": "Eni",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "Rome",
+  "country": "ITA",
+  "website": "https://www.eni.com",
+  "wikipedia": "Eni",
+  "aliases": [
+   "Eni Trading & Shipping"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 41.9076,
+  "lng": 12.492,
+  "location_precision": "city"
+ },
+ {
+  "id": "equinor",
+  "name": "Equinor",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "Stavanger",
+  "country": "NOR",
+  "website": "https://www.equinor.com",
+  "wikipedia": "Equinor",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
+   "found_by": "evidence"
+  },
+  "lat": 58.9786,
+  "lng": 5.7339,
+  "location_precision": "city"
+ },
+ {
+  "id": "evercore",
+  "name": "Evercore",
+  "sectors": {
+   "ib": "elite"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.evercore.com",
+  "wikipedia": "Evercore",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank",
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 40.7212,
+  "lng": -73.9944,
+  "location_precision": "city"
+ },
+ {
+  "id": "exoduspoint-capital-management",
+  "name": "ExodusPoint Capital Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.exoduspoint.com",
+  "wikipedia": null,
+  "aliases": [
+   "ExodusPoint",
+   "Exodus Point"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "exoduspoint",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "exoduspoint",
+   "found_by": "evidence"
+  },
+  "lat": 40.71,
+  "lng": -74.0052,
+  "location_precision": "city"
+ },
+ {
+  "id": "exxonmobil",
+  "name": "ExxonMobil",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "Spring",
+  "country": "USA",
+  "website": "https://corporate.exxonmobil.com",
+  "wikipedia": "ExxonMobil",
+  "aliases": [
+   "Exxon Mobil"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 30.0975,
+  "lng": -95.4116,
+  "location_precision": "city"
+ },
+ {
+  "id": "ey",
+  "name": "EY",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.ey.com",
+  "wikipedia": "Ernst_&_Young",
+  "aliases": [
+   "Ernst & Young",
+   "Ernst & Young Capital Advisors"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5114,
+  "lng": -0.1382,
+  "location_precision": "city"
+ },
+ {
+  "id": "financial-technology-partners",
+  "name": "Financial Technology Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "San Francisco",
+  "country": "USA",
+  "website": "https://www.ftpartners.com",
+  "wikipedia": "Financial_Technology_Partners",
+  "aliases": [
+   "FT Partners"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 37.7869,
+  "lng": -122.4058,
+  "location_precision": "city"
+ },
+ {
+  "id": "five-rings",
+  "name": "Five Rings",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://fiverings.com",
+  "wikipedia": null,
+  "aliases": [
+   "Five Rings Capital",
+   "Five Rings LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "fiveringsllc",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "fiveringsllc",
+   "found_by": "evidence"
+  },
+  "lat": 40.7124,
+  "lng": -73.9952,
+  "location_precision": "city"
+ },
+ {
+  "id": "flow-traders",
+  "name": "Flow Traders",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": "https://www.flowtraders.com",
+  "wikipedia": "Flow_Traders",
+  "aliases": [
+   "Flow Traders US, LLC",
+   "Flow Traders B.V."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "flowtraders",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "flowtraders",
+   "found_by": "evidence"
+  },
+  "lat": 52.3736,
+  "lng": 4.9117,
+  "location_precision": "city"
+ },
+ {
+  "id": "freepoint-commodities",
+  "name": "Freepoint Commodities",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Stamford",
+  "country": "USA",
+  "website": "https://www.freepoint.com",
+  "wikipedia": null,
+  "aliases": [
+   "Freepoint"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 41.0522,
+  "lng": -73.5479,
+  "location_precision": "city"
+ },
+ {
+  "id": "g-research",
+  "name": "G-Research",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.gresearch.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.gresearch.com/join-us/",
+  "style": "Quantitative Research",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "gresearch.wd103.myworkdayjobs.com|gresearch|G-Research",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "gresearch.wd103.myworkdayjobs.com|gresearch|G-Research",
+   "found_by": "evidence"
+  },
+  "lat": 51.4898,
+  "lng": -0.1218,
+  "location_precision": "city"
+ },
+ {
+  "id": "gam-investments",
+  "name": "GAM Investments",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Zurich",
+  "country": "CHE",
+  "website": "https://www.gam.com",
+  "wikipedia": null,
+  "aliases": [
+   "GAM"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "gam.wd3.myworkdayjobs.com|gam|GAM",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "gam.wd3.myworkdayjobs.com|gam|GAM",
+   "found_by": "evidence"
+  },
+  "lat": 47.3813,
+  "lng": 8.5245,
+  "location_precision": "city"
+ },
+ {
+  "id": "garda-capital-partners",
+  "name": "Garda Capital Partners",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Wayzata",
+  "country": "USA",
+  "website": "https://www.gardacp.com",
+  "wikipedia": null,
+  "aliases": [
+   "Garda"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "gardacp",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "gardacp",
+   "found_by": "evidence"
+  },
+  "lat": 44.9649,
+  "lng": -93.5238,
+  "location_precision": "city"
+ },
+ {
+  "id": "gelber-group",
+  "name": "Gelber Group",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.gelbergroup.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Proprietary Trading",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "gelbergroup",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "gelbergroup",
+   "found_by": "evidence"
+  },
+  "lat": 41.8649,
+  "lng": -87.635,
+  "location_precision": "city"
+ },
+ {
+  "id": "geneva-trading",
+  "name": "Geneva Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.genevatrading.com",
+  "wikipedia": null,
+  "aliases": [
+   "Geneva Trading USA, LLC",
+   "Geneva Ireland Financial Trading Ltd"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "genevatrading",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "genevatrading",
+   "found_by": "evidence"
+  },
+  "lat": 41.8829,
+  "lng": -87.6414,
+  "location_precision": "city"
+ },
+ {
+  "id": "glencore",
+  "name": "Glencore",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Baar",
+  "country": "CHE",
+  "website": "https://www.glencore.com",
+  "wikipedia": "Glencore",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": "Greenhouse board = London trading office",
+  "aliases": [],
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "eu:glencoreuk",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "eu:glencoreuk",
+   "found_by": "evidence"
+  },
+  "lat": 47.2143,
+  "lng": 8.5231,
+  "location_precision": "city"
+ },
+ {
+  "id": "goldman-sachs",
+  "name": "Goldman Sachs",
+  "sectors": {
+   "ib": "bulge",
+   "commodities": "broker_bank"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.goldmansachs.com",
+  "wikipedia": "Goldman_Sachs",
+  "aliases": [
+   "Goldman Sachs (Strats & QIS)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://higher.gs.com/",
+  "style": null,
+  "ownership": "Public",
+  "note": "Oracle board = experienced hires; campus roles live on higher.gs.com",
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "oracle",
+   "token": "hdpc.fa.us2.oraclecloud.com|LateralHiring",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "oracle",
+   "token": "hdpc.fa.us2.oraclecloud.com|LateralHiring",
+   "found_by": "evidence"
+  },
+  "lat": 40.7216,
+  "lng": -74.0204,
+  "location_precision": "city"
+ },
+ {
+  "id": "graham-capital-management",
+  "name": "Graham Capital Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Rowayton",
+  "country": "USA",
+  "website": "https://www.grahamcapital.com",
+  "wikipedia": null,
+  "aliases": [
+   "Graham Capital"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "grahamcapitalmanagement",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "grahamcapitalmanagement",
+   "found_by": "evidence"
+  },
+  "lat": 41.0526,
+  "lng": -73.4311,
+  "location_precision": "city"
+ },
+ {
+  "id": "grasshopper",
+  "name": "Grasshopper",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "grasshopperasia",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "grasshopperasia",
+   "found_by": "evidence"
+  },
+  "lat": 1.3709,
+  "lng": 103.8278,
+  "location_precision": "city"
+ },
+ {
+  "id": "graviton-research-capital",
+  "name": "Graviton Research Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Gurugram",
+  "country": "IND",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Graviton"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "gravitonresearchcapital",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "gravitonresearchcapital",
+   "found_by": "evidence"
+  },
+  "lat": 28.4439,
+  "lng": 77.0334,
+  "location_precision": "city"
+ },
+ {
+  "id": "greenhill-and-co",
+  "name": "Greenhill & Co.",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.greenhill.com",
+  "wikipedia": "Greenhill_&_Co.",
+  "aliases": [
+   "Greenhill"
+  ],
+  "role_filter": "all",
+  "status": "acquired",
+  "parent": "Mizuho Financial Group",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": "Acquired by Mizuho in 2023",
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7196,
+  "lng": -74.0248,
+  "location_precision": "city"
+ },
+ {
+  "id": "group-one-trading",
+  "name": "Group One Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Group One"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8933,
+  "lng": -87.631,
+  "location_precision": "city"
+ },
+ {
+  "id": "gsa-capital",
+  "name": "GSA Capital",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.gsacapital.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "gsacapital",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "gsacapital",
+   "found_by": "evidence"
+  },
+  "lat": 51.5178,
+  "lng": -0.133,
+  "location_precision": "city"
+ },
+ {
+  "id": "gts",
+  "name": "GTS",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "GTS Securities"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading / Market Maker",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.7232,
+  "lng": -73.998,
+  "location_precision": "city"
+ },
+ {
+  "id": "guggenheim-partners",
+  "name": "Guggenheim Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.guggenheimpartners.com",
+  "wikipedia": "Guggenheim_Partners",
+  "aliases": [
+   "Guggenheim"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7052,
+  "lng": -73.9952,
+  "location_precision": "city"
+ },
+ {
+  "id": "gunvor",
+  "name": "Gunvor",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Geneva",
+  "country": "CHE",
+  "website": "https://gunvorgroup.com",
+  "wikipedia": "Gunvor_(company)",
+  "aliases": [
+   "Gunvor Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
+   "found_by": "evidence"
+  },
+  "lat": 46.214,
+  "lng": 6.1416,
+  "location_precision": "city"
+ },
+ {
+  "id": "handelsbanken",
+  "name": "Handelsbanken",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Stockholm",
+  "country": "SWE",
+  "website": "https://www.handelsbanken.com",
+  "wikipedia": "Handelsbanken",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 59.3473,
+  "lng": 18.0618,
+  "location_precision": "city"
+ },
+ {
+  "id": "hap-capital",
+  "name": "HAP Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "HAP Trading"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "lever",
+   "token": "hap-capital",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "lever",
+   "token": "hap-capital",
+   "found_by": "evidence"
+  },
+  "lat": 40.7324,
+  "lng": -74.0028,
+  "location_precision": "city"
+ },
+ {
+  "id": "hard-eight-futures",
+  "name": "Hard Eight Futures",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Hard Eight Futures, LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg"
+  ],
+  "careers_status": null,
+  "lat": 33.1797,
+  "lng": -99.3344,
+  "location_precision": "country"
+ },
+ {
+  "id": "harris-williams",
+  "name": "Harris Williams",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Richmond",
+  "country": "USA",
+  "website": "https://www.harriswilliams.com",
+  "wikipedia": "Harris_Williams_&_Company",
+  "aliases": [
+   "Harris Williams & Company",
+   "Harris Williams & Co.",
+   "PNC Financial Services"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": "PNC Financial Services",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "pnc.wd5.myworkdayjobs.com|pnc|HarrisWilliams",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "pnc.wd5.myworkdayjobs.com|pnc|HarrisWilliams",
+   "found_by": "evidence"
+  },
+  "lat": 37.5475,
+  "lng": -77.4308,
+  "location_precision": "city"
+ },
+ {
+  "id": "hartree-partners",
+  "name": "Hartree Partners",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.hartreepartners.com",
+  "wikipedia": null,
+  "aliases": [
+   "Hartree"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 40.7032,
+  "lng": -73.9876,
+  "location_precision": "city"
+ },
+ {
+  "id": "headlands-technologies",
+  "name": "Headlands Technologies",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.headlandstech.com",
+  "wikipedia": null,
+  "aliases": [
+   "Headlands Tech",
+   "Headlands Tech Holdings"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "headlandstechnologiesllc",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "headlandstechnologiesllc",
+   "found_by": "evidence"
+  },
+  "lat": 41.8721,
+  "lng": -87.6234,
+  "location_precision": "city"
+ },
+ {
+  "id": "hehmeyer",
+  "name": "Hehmeyer",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Hehmeyer LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg"
+  ],
+  "careers_status": null,
+  "lat": 41.8817,
+  "lng": -87.6322,
+  "location_precision": "city"
+ },
+ {
+  "id": "houlihan-lokey",
+  "name": "Houlihan Lokey",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Los Angeles",
+  "country": "USA",
+  "website": "https://hl.com",
+  "wikipedia": "Houlihan_Lokey",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "hl.wd1.myworkdayjobs.com|hl|Campus",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "hl.wd1.myworkdayjobs.com|hl|Campus",
+   "found_by": "evidence"
+  },
+  "lat": 34.0686,
+  "lng": -118.2597,
+  "location_precision": "city"
+ },
+ {
+  "id": "hsbc",
+  "name": "HSBC",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.hsbc.com",
+  "wikipedia": "HSBC",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5106,
+  "lng": -0.1278,
+  "location_precision": "city"
+ },
+ {
+  "id": "hudson-river-trading",
+  "name": "Hudson River Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.hudsonrivertrading.com",
+  "wikipedia": "Hudson_River_Trading",
+  "aliases": [
+   "HRT",
+   "Hudson River Trading LLC",
+   "Hudson River Trading Europe Ltd"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.hudsonrivertrading.com/careers/",
+  "style": "High-Frequency Trading",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.7032,
+  "lng": -74.024,
+  "location_precision": "city"
+ },
+ {
+  "id": "iberdrola",
+  "name": "Iberdrola",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Bilbao",
+  "country": "ESP",
+  "website": "https://www.iberdrola.com",
+  "wikipedia": "Iberdrola",
+  "aliases": [
+   "Iberdrola Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "iberdrola.wd3.myworkdayjobs.com|iberdrola|iberdrola",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "iberdrola.wd3.myworkdayjobs.com|iberdrola|iberdrola",
+   "found_by": "evidence"
+  },
+  "lat": 43.267,
+  "lng": -2.9294,
+  "location_precision": "city"
+ },
+ {
+  "id": "icbc",
+  "name": "ICBC",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Beijing",
+  "country": "CHN",
+  "website": "https://www.icbc-ltd.com",
+  "wikipedia": "Industrial_and_Commercial_Bank_of_China",
+  "aliases": [
+   "Industrial and Commercial Bank of China",
+   "ICBC International Holdings"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 39.9206,
+  "lng": 116.3934,
+  "location_precision": "city"
+ },
+ {
+  "id": "icici-bank",
+  "name": "ICICI Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Mumbai",
+  "country": "IND",
+  "website": "https://www.icicibank.com",
+  "wikipedia": "ICICI_Bank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 19.0608,
+  "lng": 72.8589,
+  "location_precision": "city"
+ },
+ {
+  "id": "imc-trading",
+  "name": "IMC Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": "https://www.imc.com",
+  "wikipedia": "IMC_Trading",
+  "aliases": [
+   "IMC",
+   "IMC Financial Markets",
+   "IMC Trading B.V."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.imc.com/eu/careers",
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 52.3752,
+  "lng": 4.8889,
+  "location_precision": "city"
+ },
+ {
+  "id": "incommodities",
+  "name": "InCommodities",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Aarhus",
+  "country": "DNK",
+  "website": "https://incommodities.com",
+  "wikipedia": null,
+  "aliases": [
+   "InCommodities (InCom)",
+   "InCom"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 56.1713,
+  "lng": 10.1871,
+  "location_precision": "city"
+ },
+ {
+  "id": "ing-group",
+  "name": "ING Group",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": "https://www.ing.com",
+  "wikipedia": "ING_Group",
+  "aliases": [
+   "ING"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "ing.wd3.myworkdayjobs.com|ing|icsgblcor",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "ing.wd3.myworkdayjobs.com|ing|icsgblcor",
+   "found_by": "evidence"
+  },
+  "lat": 52.3748,
+  "lng": 4.8909,
+  "location_precision": "city"
+ },
+ {
+  "id": "intesa-sanpaolo",
+  "name": "Intesa Sanpaolo",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Turin",
+  "country": "ITA",
+  "website": "https://group.intesasanpaolo.com",
+  "wikipedia": "Intesa_Sanpaolo",
+  "aliases": [
+   "Banca IMI",
+   "IMI CIB"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 45.0535,
+  "lng": 7.6765,
+  "location_precision": "city"
+ },
+ {
+  "id": "itau-unibanco",
+  "name": "Itaú Unibanco",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "São Paulo",
+  "country": "BRA",
+  "website": "https://www.itau.com.br",
+  "wikipedia": "Itaú_Unibanco",
+  "aliases": [
+   "Itaú BBA",
+   "Itau BBA"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": -23.5497,
+  "lng": -46.6201,
+  "location_precision": "city"
+ },
+ {
+  "id": "ixm",
+  "name": "IXM",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Geneva",
+  "country": "CHE",
+  "website": "https://www.ixmetals.com",
+  "wikipedia": null,
+  "aliases": [
+   "IXM SA"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 46.222,
+  "lng": 6.1468,
+  "location_precision": "city"
+ },
+ {
+  "id": "is-bankas",
+  "name": "İş Bankası",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Istanbul",
+  "country": "TUR",
+  "website": "https://www.isbank.com.tr",
+  "wikipedia": "İş_Bankası",
+  "aliases": [
+   "Is Investment",
+   "Türkiye İş Bankası",
+   "Isbank"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 41.0246,
+  "lng": 28.9648,
+  "location_precision": "city"
+ },
+ {
+  "id": "jacobs-levy-equity-management",
+  "name": "Jacobs Levy Equity Management",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Florham Park",
+  "country": "USA",
+  "website": "https://www.jlem.com",
+  "wikipedia": null,
+  "aliases": [
+   "Jacobs Levy"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.jlem.com/careers",
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "careers_status": null,
+  "lat": 40.7723,
+  "lng": -74.379,
+  "location_precision": "city"
+ },
+ {
+  "id": "jane-street",
+  "name": "Jane Street",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.janestreet.com",
+  "wikipedia": "Jane_Street_Capital",
+  "aliases": [
+   "Jane Street Capital",
+   "Jane Street Financial Ltd"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "janestreet",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "janestreet",
+   "found_by": "evidence"
+  },
+  "lat": 40.7296,
+  "lng": -73.9928,
+  "location_precision": "city"
+ },
+ {
+  "id": "jefferies",
+  "name": "Jefferies",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.jefferies.com",
+  "wikipedia": "Jefferies_Group",
+  "aliases": [
+   "Jefferies Group",
+   "Jefferies Financial Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "oracle",
+   "token": "hdid.fa.us2.oraclecloud.com|CX_1",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "oracle",
+   "token": "hdid.fa.us2.oraclecloud.com|CX_1",
+   "found_by": "evidence"
+  },
+  "lat": 40.7144,
+  "lng": -74.0172,
+  "location_precision": "city"
+ },
+ {
+  "id": "jera-global-markets",
+  "name": "JERA Global Markets",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": "https://www.jeragm.com",
+  "wikipedia": null,
+  "aliases": [
+   "JERAGM"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 1.3461,
+  "lng": 103.805,
+  "location_precision": "city"
+ },
+ {
+  "id": "jpmorgan-chase",
+  "name": "JPMorgan Chase",
+  "sectors": {
+   "ib": "bulge",
+   "commodities": "broker_bank"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.jpmorganchase.com",
+  "wikipedia": "JPMorgan_Chase",
+  "aliases": [
+   "J.P. Morgan",
+   "JP Morgan Chase",
+   "JPMorgan",
+   "J.P. Morgan (QR & AI Research)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "oracle",
+   "token": "jpmc.fa.oraclecloud.com|CX_1001",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "oracle",
+   "token": "jpmc.fa.oraclecloud.com|CX_1001",
+   "found_by": "evidence"
+  },
+  "lat": 40.7112,
+  "lng": -73.992,
+  "location_precision": "city"
+ },
+ {
+  "id": "jump-trading",
+  "name": "Jump Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.jumptrading.com",
+  "wikipedia": "Jump_Trading",
+  "aliases": [
+   "Jump Trading LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.jumptrading.com/careers/",
+  "style": "High-Frequency Trading",
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8657,
+  "lng": -87.6434,
+  "location_precision": "city"
+ },
+ {
+  "id": "kbc-group",
+  "name": "KBC Group",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Brussels",
+  "country": "BEL",
+  "website": "https://www.kbc.com",
+  "wikipedia": "KBC_Bank",
+  "aliases": [
+   "KBC Bank",
+   "KBC"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 50.8443,
+  "lng": 4.3413,
+  "location_precision": "city"
+ },
+ {
+  "id": "keybanc-capital-markets",
+  "name": "KeyBanc Capital Markets",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Cleveland",
+  "country": "USA",
+  "website": "https://www.key.com",
+  "wikipedia": "KeyCorp",
+  "aliases": [
+   "KeyCorp",
+   "KeyBank"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
+   "found_by": "evidence"
+  },
+  "lat": 41.4885,
+  "lng": -81.7,
+  "location_precision": "city"
+ },
+ {
+  "id": "keyrock",
+  "name": "Keyrock",
+  "sectors": {
+   "quant": "crypto"
+  },
+  "city": "Brussels",
+  "country": "BEL",
+  "website": "https://keyrock.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "ashby",
+   "token": "keyrock",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "ashby",
+   "token": "keyrock",
+   "found_by": "evidence"
+  },
+  "lat": 50.8627,
+  "lng": 4.3469,
+  "location_precision": "city"
+ },
+ {
+  "id": "koch-supply-and-trading",
+  "name": "Koch Supply & Trading",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": null,
+  "country": "USA",
+  "website": "https://www.ksandt.com",
+  "wikipedia": null,
+  "aliases": [
+   "KS&T",
+   "Koch Supply and Trading"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": "Koch Industries",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 33.1888,
+  "lng": -98.1442,
+  "location_precision": "country"
+ },
+ {
+  "id": "kotak-mahindra-bank",
+  "name": "Kotak Mahindra Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Mumbai",
+  "country": "IND",
+  "website": "https://www.kotak.com",
+  "wikipedia": "Kotak_Mahindra_Bank",
+  "aliases": [
+   "Kotak"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 19.0824,
+  "lng": 72.8661,
+  "location_precision": "city"
+ },
+ {
+  "id": "kpmg",
+  "name": "KPMG",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://kpmg.com",
+  "wikipedia": "KPMG",
+  "aliases": [
+   "KPMG Corporate Finance"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5046,
+  "lng": -0.147,
+  "location_precision": "city"
+ },
+ {
+  "id": "kroll",
+  "name": "Kroll",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.kroll.com",
+  "wikipedia": "Duff_&_Phelps",
+  "aliases": [
+   "Duff & Phelps"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "oracle",
+   "token": "hcxs.fa.us2.oraclecloud.com|CX_1",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "oracle",
+   "token": "hcxs.fa.us2.oraclecloud.com|CX_1",
+   "found_by": "evidence"
+  },
+  "lat": 40.7056,
+  "lng": -73.9912,
+  "location_precision": "city"
+ },
+ {
+  "id": "laurentian-bank",
+  "name": "Laurentian Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Montreal",
+  "country": "CAN",
+  "website": "https://www.laurentianbank.ca",
+  "wikipedia": "Laurentian_Bank_of_Canada",
+  "aliases": [
+   "Laurentian Bank of Canada",
+   "Laurentian Bank Securities"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 45.4833,
+  "lng": -73.5509,
+  "location_precision": "city"
+ },
+ {
+  "id": "lazard",
+  "name": "Lazard",
+  "sectors": {
+   "ib": "elite"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.lazard.com",
+  "wikipedia": "Lazard",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank",
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "oracle",
+   "token": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "oracle",
+   "token": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
+   "found_by": "evidence"
+  },
+  "lat": 40.7176,
+  "lng": -74.0008,
+  "location_precision": "city"
+ },
+ {
+  "id": "leerink-partners",
+  "name": "Leerink Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Boston",
+  "country": "USA",
+  "website": "https://www.leerink.com",
+  "wikipedia": "Leerink_Partners",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 42.3549,
+  "lng": -71.0533,
+  "location_precision": "city"
+ },
+ {
+  "id": "liger-investments",
+  "name": "Liger Investments",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": null,
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Liger Investments Limited"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "lincoln-international",
+  "name": "Lincoln International",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.lincolninternational.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 41.8797,
+  "lng": -87.6242,
+  "location_precision": "city"
+ },
+ {
+  "id": "liontree",
+  "name": "LionTree",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.liontree.com",
+  "wikipedia": "LionTree",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.73,
+  "lng": -74.0116,
+  "location_precision": "city"
+ },
+ {
+  "id": "lloyds-banking-group",
+  "name": "Lloyds Banking Group",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.lloydsbankinggroup.com",
+  "wikipedia": "Lloyds_Banking_Group",
+  "aliases": [
+   "Lloyds Bank Wholesale Banking & Markets",
+   "Lloyds"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5002,
+  "lng": -0.1094,
+  "location_precision": "city"
+ },
+ {
+  "id": "louis-dreyfus-company",
+  "name": "Louis Dreyfus Company",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Rotterdam",
+  "country": "NLD",
+  "website": "https://www.ldc.com",
+  "wikipedia": "Louis_Dreyfus_Company",
+  "aliases": [
+   "LDC",
+   "Louis Dreyfus Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 51.9408,
+  "lng": 4.4625,
+  "location_precision": "city"
+ },
+ {
+  "id": "m-and-t-bank",
+  "name": "M&T Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Buffalo",
+  "country": "USA",
+  "website": "https://www.mtb.com",
+  "wikipedia": "M&T_Bank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "mtb.wd5.myworkdayjobs.com|mtb|Campus",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "workday",
+    "token": "mtb.wd5.myworkdayjobs.com|mtb|Campus",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 42.8884,
+  "lng": -78.8684,
+  "location_precision": "city"
+ },
+ {
+  "id": "macquarie-group",
+  "name": "Macquarie Group",
+  "sectors": {
+   "ib": "regional",
+   "commodities": "broker_bank"
+  },
+  "city": "Sydney",
+  "country": "AUS",
+  "website": "https://www.macquarie.com",
+  "wikipedia": "Macquarie_Group",
+  "aliases": [
+   "Macquarie"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated",
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": -33.8776,
+  "lng": 151.1973,
+  "location_precision": "city"
+ },
+ {
+  "id": "mako",
+  "name": "Mako",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.mako.com",
+  "wikipedia": null,
+  "aliases": [
+   "Mako Trading",
+   "Mako Global Derivatives Partnership LLP",
+   "Mako Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.mako.com/opportunities",
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "nu-fintech-quant-internships"
+  ],
+  "careers_status": null,
+  "lat": 51.5266,
+  "lng": -0.1418,
+  "location_precision": "city"
+ },
+ {
+  "id": "man-group",
+  "name": "Man Group",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.man.com",
+  "wikipedia": "Man_Group",
+  "aliases": [
+   "Man AHL",
+   "Man GLG",
+   "Man Numeric",
+   "Numeric Investors (Man Numeric)"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "eu:mangroup",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "eu:mangroup",
+   "found_by": "evidence"
+  },
+  "lat": 51.4898,
+  "lng": -0.133,
+  "location_precision": "city"
+ },
+ {
+  "id": "marex",
+  "name": "Marex",
+  "sectors": {
+   "commodities": "broker_bank"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.marex.com",
+  "wikipedia": null,
+  "aliases": [
+   "Marex Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "quantt-directory",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 51.4954,
+  "lng": -0.1386,
+  "location_precision": "city"
+ },
+ {
+  "id": "marquette-partners",
+  "name": "Marquette Partners",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Marquette",
+   "Marquette Partners, LP"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg",
+   "kadoa-quant-jobs"
+  ],
+  "careers_status": null,
+  "lat": 41.8669,
+  "lng": -87.6294,
+  "location_precision": "city"
+ },
+ {
+  "id": "marshall-wace",
+  "name": "Marshall Wace",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.mwam.com",
+  "wikipedia": "Marshall_Wace",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "marshallwace",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "marshallwace",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "mwinternshipprogram",
+    "found_by": "evidence"
+   },
+   {
+    "type": "greenhouse",
+    "token": "mw-tech-grad",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "mwinternshipprogram",
+    "found_by": "evidence"
+   },
+   {
+    "type": "greenhouse",
+    "token": "mw-tech-grad",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 51.5022,
+  "lng": -0.1182,
+  "location_precision": "city"
+ },
+ {
+  "id": "maven-securities",
+  "name": "Maven Securities",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.mavensecurities.com",
+  "wikipedia": null,
+  "aliases": [
+   "Maven Europe Ltd",
+   "Maven"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "mavensecuritiesholdingltd",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "mavensecuritiesholdingltd",
+   "found_by": "evidence"
+  },
+  "lat": 51.5066,
+  "lng": -0.1106,
+  "location_precision": "city"
+ },
+ {
+  "id": "maybank",
+  "name": "Maybank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Kuala Lumpur",
+  "country": "MYS",
+  "website": "https://www.maybank.com",
+  "wikipedia": "Maybank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 3.1478,
+  "lng": 101.6829,
+  "location_precision": "city"
+ },
+ {
+  "id": "mediobanca",
+  "name": "Mediobanca",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Milan",
+  "country": "ITA",
+  "website": "https://www.mediobanca.com",
+  "wikipedia": "Mediobanca",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 45.4606,
+  "lng": 9.1836,
+  "location_precision": "city"
+ },
+ {
+  "id": "mercuria",
+  "name": "Mercuria",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Geneva",
+  "country": "CHE",
+  "website": "https://www.mercuria.com",
+  "wikipedia": "Mercuria",
+  "aliases": [
+   "Mercuria Energy Group",
+   "Mercuria Energy Trading"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 46.1888,
+  "lng": 6.1496,
+  "location_precision": "city"
+ },
+ {
+  "id": "met-group",
+  "name": "MET Group",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Baar",
+  "country": "CHE",
+  "website": "https://group.met.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 47.2119,
+  "lng": 8.5107,
+  "location_precision": "city"
+ },
+ {
+  "id": "mft-energy",
+  "name": "MFT Energy",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Aarhus",
+  "country": "DNK",
+  "website": "https://mft-energy.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 56.1533,
+  "lng": 10.2079,
+  "location_precision": "city"
+ },
+ {
+  "id": "millennium-management",
+  "name": "Millennium Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.mlp.com",
+  "wikipedia": "Millennium_Management",
+  "aliases": [
+   "Millennium",
+   "Millenium",
+   "Millennium International"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.mlp.com/job-listings/",
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "eightfold",
+   "token": "mlp|mlp.com",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "eightfold",
+   "token": "mlp|mlp.com",
+   "found_by": "evidence"
+  },
+  "lat": 40.7,
+  "lng": -74.0024,
+  "location_precision": "city"
+ },
+ {
+  "id": "mind-energy",
+  "name": "Mind Energy",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": null,
+  "country": "DNK",
+  "website": "https://mindenergy.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 56.1961,
+  "lng": 9.5408,
+  "location_precision": "country"
+ },
+ {
+  "id": "mizuho-financial-group",
+  "name": "Mizuho Financial Group",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Tokyo",
+  "country": "JPN",
+  "website": "https://www.mizuhogroup.com",
+  "wikipedia": "Mizuho_Financial_Group",
+  "aliases": [
+   "Mizuho"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 35.6578,
+  "lng": 139.6387,
+  "location_precision": "city"
+ },
+ {
+  "id": "moelis-and-company",
+  "name": "Moelis & Company",
+  "sectors": {
+   "ib": "elite"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.moelis.com",
+  "wikipedia": "Moelis_&_Company",
+  "aliases": [
+   "Moelis"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7284,
+  "lng": -73.9984,
+  "location_precision": "city"
+ },
+ {
+  "id": "morgan-stanley",
+  "name": "Morgan Stanley",
+  "sectors": {
+   "ib": "bulge",
+   "commodities": "broker_bank"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.morganstanley.com",
+  "wikipedia": "Morgan_Stanley",
+  "aliases": [
+   "Morgan Stanley (QDS & PDT)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "ms.wd5.myworkdayjobs.com|ms|External",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "ms.wd5.myworkdayjobs.com|ms|External",
+   "found_by": "evidence"
+  },
+  "lat": 40.7112,
+  "lng": -74.0228,
+  "location_precision": "city"
+ },
+ {
+  "id": "mufg",
+  "name": "MUFG",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Tokyo",
+  "country": "JPN",
+  "website": "https://www.mufg.jp",
+  "wikipedia": "Mitsubishi_UFJ_Financial_Group",
+  "aliases": [
+   "Mitsubishi UFJ Financial Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-careers",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-earlycareers",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "workday",
+    "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-earlycareers",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 35.6826,
+  "lng": 139.6311,
+  "location_precision": "city"
+ },
+ {
+  "id": "national-bank-of-canada",
+  "name": "National Bank of Canada",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Montreal",
+  "country": "CAN",
+  "website": "https://www.nbc.ca",
+  "wikipedia": "National_Bank_of_Canada",
+  "aliases": [
+   "National Bank Financial Markets",
+   "National Bank Financial"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 45.5073,
+  "lng": -73.5797,
+  "location_precision": "city"
+ },
+ {
+  "id": "natixis",
+  "name": "Natixis",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Paris",
+  "country": "FRA",
+  "website": "https://www.natixis.com",
+  "wikipedia": "Natixis",
+  "aliases": [
+   "Natixis CIB",
+   "Natixis Corporate & Investment Banking"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "Groupe BPCE",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 48.873,
+  "lng": 2.3714,
+  "location_precision": "city"
+ },
+ {
+  "id": "noble-resources",
+  "name": "Noble Resources",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.thisisnoble.com",
+  "wikipedia": null,
+  "aliases": [
+   "Noble Group",
+   "Noble Resources International"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "nomura",
+  "name": "Nomura",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Tokyo",
+  "country": "JPN",
+  "website": "https://www.nomura.com",
+  "wikipedia": "Nomura_Holdings",
+  "aliases": [
+   "Nomura Holdings"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 35.6874,
+  "lng": 139.6499,
+  "location_precision": "city"
+ },
+ {
+  "id": "nordea",
+  "name": "Nordea",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Helsinki",
+  "country": "FIN",
+  "website": "https://www.nordea.com",
+  "wikipedia": "Nordea",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 60.1611,
+  "lng": 24.9472,
+  "location_precision": "city"
+ },
+ {
+  "id": "norges-bank-investment-management",
+  "name": "Norges Bank Investment Management",
+  "sectors": {
+   "quant": "other"
+  },
+  "city": "Oslo",
+  "country": "NOR",
+  "website": "https://www.nbim.no",
+  "wikipedia": "Norges_Bank_Investment_Management",
+  "aliases": [
+   "NBIM"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "careers_status": null,
+  "lat": 59.9195,
+  "lng": 10.7602,
+  "location_precision": "city"
+ },
+ {
+  "id": "northpool",
+  "name": "Northpool",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": null,
+  "country": "NLD",
+  "website": "https://www.northpool.nl",
+  "wikipedia": null,
+  "aliases": [
+   "Nord Pool (Northpool)"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 51.9677,
+  "lng": 4.7692,
+  "location_precision": "country"
+ },
+ {
+  "id": "olam",
+  "name": "Olam",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": "https://www.olamgroup.com",
+  "wikipedia": "Olam_International",
+  "aliases": [
+   "Olam International",
+   "Olam Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 1.3525,
+  "lng": 103.8178,
+  "location_precision": "city"
+ },
+ {
+  "id": "old-mission-capital",
+  "name": "Old Mission Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.oldmissioncapital.com",
+  "wikipedia": null,
+  "aliases": [
+   "Old Mission"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "ashby",
+   "token": "old-mission-capital",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "ashby",
+   "token": "old-mission-capital",
+   "found_by": "evidence"
+  },
+  "lat": 41.8897,
+  "lng": -87.6182,
+  "location_precision": "city"
+ },
+ {
+  "id": "optiver",
+  "name": "Optiver",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Amsterdam",
+  "country": "NLD",
+  "website": "https://optiver.com",
+  "wikipedia": "Optiver",
+  "aliases": [
+   "Optiver US LLC",
+   "Optiver VOF"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://optiver.com/working-at-optiver/career-opportunities/",
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 52.3528,
+  "lng": 4.9121,
+  "location_precision": "city"
+ },
+ {
+  "id": "otc-flow",
+  "name": "OTC Flow",
+  "sectors": {
+   "commodities": "broker_bank"
+  },
+  "city": null,
+  "country": null,
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "panagora-asset-management",
+  "name": "PanAgora Asset Management",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Boston",
+  "country": "USA",
+  "website": "https://www.panagora.com",
+  "wikipedia": null,
+  "aliases": [
+   "PanAgora",
+   "Panagora Asset Management"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Asset Manager",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "empower.wd12.myworkdayjobs.com|empower|PanAgora",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "empower.wd12.myworkdayjobs.com|empower|PanAgora",
+   "found_by": "evidence"
+  },
+  "lat": 42.3585,
+  "lng": -71.0781,
+  "location_precision": "city"
+ },
+ {
+  "id": "panthera-investment",
+  "name": "Panthera Investment",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "DEU",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Panthera Investment GmbH"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta"
+  ],
+  "careers_status": null,
+  "lat": 51.2516,
+  "lng": 10.158,
+  "location_precision": "country"
+ },
+ {
+  "id": "pdt-partners",
+  "name": "PDT Partners",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://pdtpartners.com",
+  "wikipedia": null,
+  "aliases": [
+   "PDT"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "pdtpartners",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "pdtpartners",
+   "found_by": "evidence"
+  },
+  "lat": 40.7076,
+  "lng": -73.9872,
+  "location_precision": "city"
+ },
+ {
+  "id": "peak6",
+  "name": "PEAK6",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://peak6.com",
+  "wikipedia": null,
+  "aliases": [
+   "Peak6"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.peak6.com/",
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan",
+   "found_by": "evidence"
+  },
+  "lat": 41.8621,
+  "lng": -87.6258,
+  "location_precision": "city"
+ },
+ {
+  "id": "perella-weinberg-partners",
+  "name": "Perella Weinberg Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://pwpartners.com",
+  "wikipedia": "Perella_Weinberg_Partners",
+  "aliases": [
+   "PWP"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7252,
+  "lng": -73.9928,
+  "location_precision": "city"
+ },
+ {
+  "id": "pimco",
+  "name": "PIMCO",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Newport Beach",
+  "country": "USA",
+  "website": "https://www.pimco.com",
+  "wikipedia": "PIMCO",
+  "aliases": [
+   "Pimco"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Asset Manager",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "pimco.wd1.myworkdayjobs.com|pimco|pimco-careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "pimco.wd1.myworkdayjobs.com|pimco|pimco-careers",
+   "found_by": "evidence"
+  },
+  "lat": 33.6117,
+  "lng": -117.9262,
+  "location_precision": "city"
+ },
+ {
+  "id": "piper-sandler",
+  "name": "Piper Sandler",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Minneapolis",
+  "country": "USA",
+  "website": "https://www.pipersandler.com",
+  "wikipedia": null,
+  "aliases": [
+   "Piper Sandler Companies"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "pipersandler.wd501.myworkdayjobs.com|pipersandler|Piper_Sandler_Careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "pipersandler.wd501.myworkdayjobs.com|pipersandler|Piper_Sandler_Careers",
+   "found_by": "evidence"
+  },
+  "lat": 44.977,
+  "lng": -93.2698,
+  "location_precision": "city"
+ },
+ {
+  "id": "pjt-partners",
+  "name": "PJT Partners",
+  "sectors": {
+   "ib": "elite"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.pjtpartners.com",
+  "wikipedia": "PJT_Partners",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Careers",
+   "found_by": "evidence"
+  },
+  "lat": 40.732,
+  "lng": -74.0124,
+  "location_precision": "city"
+ },
+ {
+  "id": "point72",
+  "name": "Point72",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Stamford",
+  "country": "USA",
+  "website": "https://www.point72.com",
+  "wikipedia": "Point72_Asset_Management",
+  "aliases": [
+   "Point72 Asset Management"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.point72.com/",
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "point72",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "point72",
+   "found_by": "evidence"
+  },
+  "lat": 41.0402,
+  "lng": -73.5551,
+  "location_precision": "city"
+ },
+ {
+  "id": "priogen",
+  "name": "Priogen",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": null,
+  "country": "NLD",
+  "website": "https://priogen.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 52.2155,
+  "lng": 5.1587,
+  "location_precision": "country"
+ },
+ {
+  "id": "pwc",
+  "name": "PwC",
+  "sectors": {
+   "ib": "advisory"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.pwc.com",
+  "wikipedia": "PwC",
+  "aliases": [
+   "PwC Corporate Finance",
+   "PricewaterhouseCoopers"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.5262,
+  "lng": -0.1458,
+  "location_precision": "city"
+ },
+ {
+  "id": "qatalyst-partners",
+  "name": "Qatalyst Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "San Francisco",
+  "country": "USA",
+  "website": "https://www.qatalyst.com",
+  "wikipedia": "Qatalyst_Partners",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 37.7573,
+  "lng": -122.4038,
+  "location_precision": "city"
+ },
+ {
+  "id": "quadrature-capital",
+  "name": "Quadrature Capital",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Quadrature"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Quantitative Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "quadraturecapital",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "quadraturecapital",
+   "found_by": "evidence"
+  },
+  "lat": 51.4978,
+  "lng": -0.1346,
+  "location_precision": "city"
+ },
+ {
+  "id": "quantbot-technologies",
+  "name": "Quantbot Technologies",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.quantbot.com",
+  "wikipedia": null,
+  "aliases": [
+   "Quantbot"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "careers_status": null,
+  "lat": 40.732,
+  "lng": -74.0012,
+  "location_precision": "city"
+ },
+ {
+  "id": "quantbox-research",
+  "name": "Quantbox Research",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Quantbox"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "eu:quantboxresearchpte",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "eu:quantboxresearchpte",
+   "found_by": "evidence"
+  },
+  "lat": 1.3589,
+  "lng": 103.839,
+  "location_precision": "city"
+ },
+ {
+  "id": "quantlab-financial",
+  "name": "Quantlab Financial",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Houston",
+  "country": "USA",
+  "website": "https://www.quantlab.com",
+  "wikipedia": null,
+  "aliases": [
+   "Quantlab",
+   "QuantLab",
+   "Quantlab Financial, LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-ptg",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 29.7548,
+  "lng": -95.3626,
+  "location_precision": "city"
+ },
+ {
+  "id": "qube-research-and-technologies",
+  "name": "Qube Research & Technologies",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.qube-rt.com",
+  "wikipedia": null,
+  "aliases": [
+   "Qube RT (QRT)",
+   "QRT",
+   "Qube RT"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "quberesearchandtechnologies",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "quberesearchandtechnologies",
+   "found_by": "evidence"
+  },
+  "lat": 51.5018,
+  "lng": -0.1106,
+  "location_precision": "city"
+ },
+ {
+  "id": "rabobank",
+  "name": "Rabobank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Utrecht",
+  "country": "NLD",
+  "website": "https://www.rabobank.com",
+  "wikipedia": "Rabobank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "wd3.myworkdaysite.com|rabobank|jobs",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "wd3.myworkdaysite.com|rabobank|jobs",
+   "found_by": "evidence"
+  },
+  "lat": 52.0811,
+  "lng": 5.111,
+  "location_precision": "city"
+ },
+ {
+  "id": "radix-trading",
+  "name": "Radix Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://radixtrading.co",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "radixexperienced",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "radixexperienced",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "radixuniversity",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "radixuniversity",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 41.8929,
+  "lng": -87.635,
+  "location_precision": "city"
+ },
+ {
+  "id": "raymond-james",
+  "name": "Raymond James",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "St. Petersburg",
+  "country": "USA",
+  "website": "https://www.raymondjames.com",
+  "wikipedia": "Raymond_James_Financial",
+  "aliases": [
+   "Raymond James Financial"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 27.7692,
+  "lng": -82.6575,
+  "location_precision": "city"
+ },
+ {
+  "id": "rbc-capital-markets",
+  "name": "RBC Capital Markets",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Toronto",
+  "country": "CAN",
+  "website": "https://www.rbccm.com",
+  "wikipedia": "RBC_Capital_Markets",
+  "aliases": [
+   "RBC",
+   "Royal Bank of Canada"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "Royal Bank of Canada",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "rbc.wd3.myworkdayjobs.com|rbc|rbcglobal1",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "rbc.wd3.myworkdayjobs.com|rbc|rbcglobal1",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "workday",
+    "token": "rbc.wd3.myworkdayjobs.com|rbc|RBCEARLYTALENT1",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "workday",
+    "token": "rbc.wd3.myworkdayjobs.com|rbc|RBCEARLYTALENT1",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 43.6552,
+  "lng": -79.388,
+  "location_precision": "city"
+ },
+ {
+  "id": "renaissance-technologies",
+  "name": "Renaissance Technologies",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "East Setauket",
+  "country": "USA",
+  "website": "https://www.rentec.com",
+  "wikipedia": "Renaissance_Technologies",
+  "aliases": [
+   "Renaissance",
+   "RenTec"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.rentec.com/Careers.action",
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.9491,
+  "lng": -73.1071,
+  "location_precision": "city"
+ },
+ {
+  "id": "repsol",
+  "name": "Repsol",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "Madrid",
+  "country": "ESP",
+  "website": "https://www.repsol.com",
+  "wikipedia": "Repsol",
+  "aliases": [
+   "Repsol Trading"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
+   "found_by": "evidence"
+  },
+  "lat": 40.4076,
+  "lng": -3.7098,
+  "location_precision": "city"
+ },
+ {
+  "id": "rhb-bank",
+  "name": "RHB Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Kuala Lumpur",
+  "country": "MYS",
+  "website": "https://www.rhbgroup.com",
+  "wikipedia": "RHB_Bank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 3.141,
+  "lng": 101.6989,
+  "location_precision": "city"
+ },
+ {
+  "id": "robert-w-baird",
+  "name": "Robert W. Baird",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Milwaukee",
+  "country": "USA",
+  "website": "https://www.rwbaird.com",
+  "wikipedia": "Robert_W._Baird_&_Co.",
+  "aliases": [
+   "Baird",
+   "Robert W. Baird & Co."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "baird.wd1.myworkdayjobs.com|baird|careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "baird.wd1.myworkdayjobs.com|baird|careers",
+   "found_by": "evidence"
+  },
+  "lat": 43.0229,
+  "lng": -87.9145,
+  "location_precision": "city"
+ },
+ {
+  "id": "roth-capital-partners",
+  "name": "Roth Capital Partners",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Newport Beach",
+  "country": "USA",
+  "website": "https://www.roth.com",
+  "wikipedia": "Roth_Capital_Partners",
+  "aliases": [
+   "Roth MKM",
+   "Roth"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 33.6157,
+  "lng": -117.9162,
+  "location_precision": "city"
+ },
+ {
+  "id": "rothschild-and-co",
+  "name": "Rothschild & Co",
+  "sectors": {
+   "ib": "elite"
+  },
+  "city": "Paris",
+  "country": "FRA",
+  "website": "https://www.rothschildandco.com",
+  "wikipedia": "Rothschild_&_Co",
+  "aliases": [
+   "Rothschild"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank",
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 48.8706,
+  "lng": 2.3482,
+  "location_precision": "city"
+ },
+ {
+  "id": "rsj-securities",
+  "name": "RSJ Securities",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Prague",
+  "country": "CZE",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "RSJ Securities a.s.",
+   "RSJ"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta"
+  ],
+  "careers_status": null,
+  "lat": 50.0947,
+  "lng": 14.4278,
+  "location_precision": "city"
+ },
+ {
+  "id": "rwe-supply-and-trading",
+  "name": "RWE Supply & Trading",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Essen",
+  "country": "DEU",
+  "website": "https://www.rwe.com",
+  "wikipedia": null,
+  "aliases": [
+   "RWE"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "RWE",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 51.4472,
+  "lng": 6.9992,
+  "location_precision": "city"
+ },
+ {
+  "id": "sanlam",
+  "name": "Sanlam",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Cape Town",
+  "country": "ZAF",
+  "website": "https://www.sanlam.com",
+  "wikipedia": "Sanlam",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": -33.9141,
+  "lng": 18.4093,
+  "location_precision": "city"
+ },
+ {
+  "id": "sberbank",
+  "name": "Sberbank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Moscow",
+  "country": "RUS",
+  "website": "https://www.sberbank.com",
+  "wikipedia": "Sberbank",
+  "aliases": [
+   "Sber"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 55.7542,
+  "lng": 37.6053,
+  "location_precision": "city"
+ },
+ {
+  "id": "sbi-capital-markets",
+  "name": "SBI Capital Markets",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Mumbai",
+  "country": "IND",
+  "website": "https://www.sbicaps.com",
+  "wikipedia": "SBI_Capital_Markets",
+  "aliases": [
+   "State Bank of India",
+   "SBICAPS"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "State Bank of India",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 19.0704,
+  "lng": 72.8821,
+  "location_precision": "city"
+ },
+ {
+  "id": "schonfeld-strategic-advisors",
+  "name": "Schonfeld Strategic Advisors",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.schonfeld.com",
+  "wikipedia": null,
+  "aliases": [
+   "Schonfeld"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "schonfeld",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "schonfeld",
+   "found_by": "evidence"
+  },
+  "lat": 40.72,
+  "lng": -74.0216,
+  "location_precision": "city"
+ },
+ {
+  "id": "scotiabank",
+  "name": "Scotiabank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Toronto",
+  "country": "CAN",
+  "website": "https://www.scotiabank.com",
+  "wikipedia": "Scotiabank",
+  "aliases": [
+   "Scotia Capital",
+   "Bank of Nova Scotia"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 43.6708,
+  "lng": -79.3784,
+  "location_precision": "city"
+ },
+ {
+  "id": "seabury-capital",
+  "name": "Seabury Capital",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": null,
+  "country": "USA",
+  "website": null,
+  "wikipedia": "Seabury_Capital",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 44.0289,
+  "lng": -95.887,
+  "location_precision": "country"
+ },
+ {
+  "id": "seb",
+  "name": "SEB",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Stockholm",
+  "country": "SWE",
+  "website": "https://sebgroup.com",
+  "wikipedia": "SEB_(bank)",
+  "aliases": [
+   "Skandinaviska Enskilda Banken",
+   "SEB Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 59.3301,
+  "lng": 18.079,
+  "location_precision": "city"
+ },
+ {
+  "id": "seven-eight-capital",
+  "name": "Seven Eight Capital",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.seveneightcapital.com",
+  "wikipedia": null,
+  "aliases": [
+   "Seven Eight"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "nu-fintech-quant-internships"
+  ],
+  "careers_status": null,
+  "lat": 40.7048,
+  "lng": -73.9868,
+  "location_precision": "city"
+ },
+ {
+  "id": "seven-research",
+  "name": "Seven Research",
+  "sectors": {
+   "quant": "other"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.sevenresearch.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "nu-fintech-quant-internships"
+  ],
+  "careers_status": null,
+  "lat": 40.71,
+  "lng": -74.0172,
+  "location_precision": "city"
+ },
+ {
+  "id": "shell-trading",
+  "name": "Shell Trading",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.shell.com",
+  "wikipedia": null,
+  "aliases": [
+   "Shell Trading (Shell plc)",
+   "Shell"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "Shell plc",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
+   "found_by": "evidence"
+  },
+  "lat": 51.5242,
+  "lng": -0.1326,
+  "location_precision": "city"
+ },
+ {
+  "id": "societe-generale",
+  "name": "Société Générale",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Paris",
+  "country": "FRA",
+  "website": "https://www.societegenerale.com",
+  "wikipedia": "Société_Générale",
+  "aliases": [
+   "Societe Generale",
+   "SocGen"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 48.8746,
+  "lng": 2.3502,
+  "location_precision": "city"
+ },
+ {
+  "id": "spark-investment-management",
+  "name": "Spark Investment Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.sparkim.com",
+  "wikipedia": null,
+  "aliases": [
+   "Spark IM"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "squarepoint-capital",
+  "name": "Squarepoint Capital",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.squarepoint-capital.com",
+  "wikipedia": null,
+  "aliases": [
+   "Squarepoint",
+   "Square Point Capital"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.704,
+  "lng": -73.9864,
+  "location_precision": "city"
+ },
+ {
+  "id": "ssw-trading",
+  "name": "SSW Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "DEU",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "SSW Trading GmbH",
+   "SSW-Trading"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta"
+  ],
+  "careers_status": null,
+  "lat": 50.5449,
+  "lng": 11.7509,
+  "location_precision": "country"
+ },
+ {
+  "id": "standard-bank",
+  "name": "Standard Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Johannesburg",
+  "country": "ZAF",
+  "website": "https://www.standardbank.com",
+  "wikipedia": "Standard_Bank",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": -26.2025,
+  "lng": 28.0665,
+  "location_precision": "city"
+ },
+ {
+  "id": "standard-chartered",
+  "name": "Standard Chartered",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.sc.com",
+  "wikipedia": "Standard_Chartered_Bank",
+  "aliases": [
+   "Standard Chartered Bank"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 51.4978,
+  "lng": -0.1122,
+  "location_precision": "city"
+ },
+ {
+  "id": "statkraft",
+  "name": "Statkraft",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Oslo",
+  "country": "NOR",
+  "website": "https://www.statkraft.com",
+  "wikipedia": "Statkraft",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 59.9335,
+  "lng": 10.745,
+  "location_precision": "city"
+ },
+ {
+  "id": "stevens-capital-management",
+  "name": "Stevens Capital Management",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Radnor",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Stevens Capital Management LP"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "scm",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "scm",
+   "found_by": "evidence"
+  },
+  "lat": 40.041,
+  "lng": -75.3547,
+  "location_precision": "city"
+ },
+ {
+  "id": "stifel",
+  "name": "Stifel",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "St. Louis",
+  "country": "USA",
+  "website": "https://www.stifel.com",
+  "wikipedia": "Stifel_Financial",
+  "aliases": [
+   "Stifel Financial",
+   "Stifel Nicolaus",
+   "KBW",
+   "Keefe, Bruyette & Woods"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 38.6438,
+  "lng": -90.2038,
+  "location_precision": "city"
+ },
+ {
+  "id": "stonex",
+  "name": "StoneX",
+  "sectors": {
+   "commodities": "broker_bank"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.stonex.com",
+  "wikipedia": null,
+  "aliases": [
+   "StoneX Group"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 40.7024,
+  "lng": -74.0248,
+  "location_precision": "city"
+ },
+ {
+  "id": "sucden",
+  "name": "Sucden",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Paris",
+  "country": "FRA",
+  "website": "https://www.sucden.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 48.8406,
+  "lng": 2.3618,
+  "location_precision": "city"
+ },
+ {
+  "id": "sumitomo-mitsui-financial-group",
+  "name": "Sumitomo Mitsui Financial Group",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Tokyo",
+  "country": "JPN",
+  "website": "https://www.smfg.co.jp",
+  "wikipedia": "Sumitomo_Mitsui_Financial_Group",
+  "aliases": [
+   "SMBC",
+   "SMBC Group",
+   "SMFG"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 35.6634,
+  "lng": 139.6399,
+  "location_precision": "city"
+ },
+ {
+  "id": "susquehanna-international-group",
+  "name": "Susquehanna International Group",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Bala Cynwyd",
+  "country": "USA",
+  "website": "https://sig.com",
+  "wikipedia": "Susquehanna_International_Group",
+  "aliases": [
+   "SIG",
+   "Susquehanna (SIG)",
+   "Susquehanna International Group (SIG)",
+   "Susquehanna International Group Limited"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.sig.com/",
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.0064,
+  "lng": -75.2409,
+  "location_precision": "city"
+ },
+ {
+  "id": "systematica-investments",
+  "name": "Systematica Investments",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.systematica.com",
+  "wikipedia": null,
+  "aliases": [
+   "Systematica"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "t-rowe-price",
+  "name": "T. Rowe Price",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Baltimore",
+  "country": "USA",
+  "website": "https://www.troweprice.com",
+  "wikipedia": "T._Rowe_Price",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
+   "found_by": "evidence"
+  },
+  "lat": 39.2892,
+  "lng": -76.6194,
+  "location_precision": "city"
+ },
+ {
+  "id": "targray",
+  "name": "Targray",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Kirkland",
+  "country": "CAN",
+  "website": "https://www.targray.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 45.468,
+  "lng": -73.8823,
+  "location_precision": "city"
+ },
+ {
+  "id": "td-securities",
+  "name": "TD Securities",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "Toronto",
+  "country": "CAN",
+  "website": "https://www.tdsecurities.com",
+  "wikipedia": "TD_Securities",
+  "aliases": [
+   "TD Bank",
+   "TD Cowen"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "TD Bank Group",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
+   "found_by": "evidence"
+  },
+  "lat": 43.6476,
+  "lng": -79.3788,
+  "location_precision": "city"
+ },
+ {
+  "id": "teza-technologies",
+  "name": "Teza Technologies",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.teza.com",
+  "wikipedia": null,
+  "aliases": [
+   "Teza"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "ashby",
+   "token": "teza-technologies",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "ashby",
+   "token": "teza-technologies",
+   "found_by": "evidence"
+  },
+  "lat": 41.8921,
+  "lng": -87.6282,
+  "location_precision": "city"
+ },
+ {
+  "id": "tgs-management",
+  "name": "TGS Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Irvine",
+  "country": "USA",
+  "website": "https://www.tgsmc.com",
+  "wikipedia": null,
+  "aliases": [
+   "TGS"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "nu-fintech-quant-internships"
+  ],
+  "careers_status": null,
+  "lat": 33.6742,
+  "lng": -117.8417,
+  "location_precision": "city"
+ },
+ {
+  "id": "the-raine-group",
+  "name": "The Raine Group",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://raine.com",
+  "wikipedia": "The_Raine_Group",
+  "aliases": [
+   "Raine Group",
+   "Raine"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 40.7256,
+  "lng": -74.0024,
+  "location_precision": "city"
+ },
+ {
+  "id": "tibra",
+  "name": "Tibra",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Austinmer",
+  "country": "AUS",
+  "website": "https://www.tibra.com",
+  "wikipedia": null,
+  "aliases": [
+   "Tibra Trading Europe Limited",
+   "Tibra Capital"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": -34.3161,
+  "lng": 150.9442,
+  "location_precision": "city"
+ },
+ {
+  "id": "totalenergies-trading-and-shipping",
+  "name": "TotalEnergies Trading & Shipping",
+  "sectors": {
+   "commodities": "oil_major"
+  },
+  "city": "Geneva",
+  "country": "CHE",
+  "website": "https://trading.totalenergies.com",
+  "wikipedia": null,
+  "aliases": [
+   "TotalEnergies",
+   "TOTSA"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "TotalEnergies",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 46.1884,
+  "lng": 6.1548,
+  "location_precision": "city"
+ },
+ {
+  "id": "tower-research-capital",
+  "name": "Tower Research Capital",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.tower-research.com",
+  "wikipedia": "Tower_Research_Capital",
+  "aliases": [
+   "Tower Research",
+   "Tower Research Capital Europe Limited"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.tower-research.com/open-positions",
+  "style": "High-Frequency Trading",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.6968,
+  "lng": -74.0068,
+  "location_precision": "city"
+ },
+ {
+  "id": "trafigura",
+  "name": "Trafigura",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": "https://www.trafigura.com",
+  "wikipedia": "Trafigura",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.trafigura.com/careers/",
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 1.3453,
+  "lng": 103.8074,
+  "location_precision": "city"
+ },
+ {
+  "id": "transmarket-group",
+  "name": "TransMarket Group",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.transmarketgroup.com",
+  "wikipedia": null,
+  "aliases": [
+   "TransMarketGroup"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "transmarketgroup",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "transmarketgroup",
+   "found_by": "evidence"
+  },
+  "lat": 41.8849,
+  "lng": -87.6374,
+  "location_precision": "city"
+ },
+ {
+  "id": "transtrend",
+  "name": "Transtrend",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Rotterdam",
+  "country": "NLD",
+  "website": "https://www.transtrend.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 51.944,
+  "lng": 4.4949,
+  "location_precision": "city"
+ },
+ {
+  "id": "trexquant-investment",
+  "name": "Trexquant Investment",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Stamford",
+  "country": "USA",
+  "website": "https://trexquant.com",
+  "wikipedia": null,
+  "aliases": [
+   "Trexquant",
+   "TrexQuant Investments LP"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships"
+  ],
+  "careers_status": null,
+  "lat": 41.0622,
+  "lng": -73.5531,
+  "location_precision": "city"
+ },
+ {
+  "id": "truist-securities",
+  "name": "Truist Securities",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Charlotte",
+  "country": "USA",
+  "website": "https://www.truist.com",
+  "wikipedia": "Truist_Financial",
+  "aliases": [
+   "Truist Financial",
+   "Truist",
+   "SunTrust",
+   "SunTrust Robinson Humphrey",
+   "Robinson Humphrey"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 35.2175,
+  "lng": -80.8507,
+  "location_precision": "city"
+ },
+ {
+  "id": "tudor-investment-corporation",
+  "name": "Tudor Investment Corporation",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Stamford",
+  "country": "USA",
+  "website": "https://www.tudor.com",
+  "wikipedia": "Tudor_Investment_Corporation",
+  "aliases": [
+   "Tudor",
+   "Tudor Investment Group",
+   "Tudor Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "tudorgroup",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "tudorgroup",
+   "found_by": "evidence"
+  },
+  "lat": 41.0646,
+  "lng": -73.5495,
+  "location_precision": "city"
+ },
+ {
+  "id": "two-sigma",
+  "name": "Two Sigma",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.twosigma.com",
+  "wikipedia": "Two_Sigma",
+  "aliases": [
+   "Two Sigma Investments"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.twosigma.com/",
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 40.7252,
+  "lng": -74.0196,
+  "location_precision": "city"
+ },
+ {
+  "id": "two-sigma-securities",
+  "name": "Two Sigma Securities",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": null,
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Two Sigma Securities Ltd"
+  ],
+  "role_filter": "all",
+  "status": "merged",
+  "parent": "Two Sigma",
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": "Two Sigma's market-making arm; roles are listed by Two Sigma",
+  "sources": [
+   "fia-epta"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "ubs",
+  "name": "UBS",
+  "sectors": {
+   "ib": "bulge"
+  },
+  "city": "Zurich",
+  "country": "CHE",
+  "website": "https://www.ubs.com",
+  "wikipedia": "UBS",
+  "aliases": [
+   "UBS (Quant Research & ETD)"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.ubs.com/global/en/careers.html",
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 47.3901,
+  "lng": 8.5269,
+  "location_precision": "city"
+ },
+ {
+  "id": "unicredit",
+  "name": "UniCredit",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Milan",
+  "country": "ITA",
+  "website": "https://www.unicreditgroup.eu",
+  "wikipedia": "UniCredit",
+  "aliases": [
+   "UBM",
+   "UniCredit Bank"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 45.4718,
+  "lng": 9.1716,
+  "location_precision": "city"
+ },
+ {
+  "id": "uniper",
+  "name": "Uniper",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Düsseldorf",
+  "country": "DEU",
+  "website": "https://www.uniper.energy",
+  "wikipedia": "Uniper",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 51.2349,
+  "lng": 6.7659,
+  "location_precision": "city"
+ },
+ {
+  "id": "valkyrie-trading",
+  "name": "Valkyrie Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.valkyrietrading.com",
+  "wikipedia": null,
+  "aliases": [
+   "Valkyrie"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "lever",
+   "token": "valkyrietrading",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "lever",
+   "token": "valkyrietrading",
+   "found_by": "evidence"
+  },
+  "lat": 41.8849,
+  "lng": -87.6394,
+  "location_precision": "city"
+ },
+ {
+  "id": "vatic-labs",
+  "name": "Vatic Labs",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.vaticinvestments.com",
+  "wikipedia": null,
+  "aliases": [
+   "Vatic Investments"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "vaticlabs",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "vaticlabs",
+   "found_by": "evidence"
+  },
+  "lat": 40.7276,
+  "lng": -74.0016,
+  "location_precision": "city"
+ },
+ {
+  "id": "vattenfall-energy-trading",
+  "name": "Vattenfall Energy Trading",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Hamburg",
+  "country": "DEU",
+  "website": "https://group.vattenfall.com",
+  "wikipedia": null,
+  "aliases": [
+   "Vattenfall"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": "Vattenfall",
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 53.5575,
+  "lng": 10.0025,
+  "location_precision": "city"
+ },
+ {
+  "id": "verbund",
+  "name": "Verbund",
+  "sectors": {
+   "commodities": "energy_trader"
+  },
+  "city": "Vienna",
+  "country": "AUT",
+  "website": "https://www.verbund.com",
+  "wikipedia": null,
+  "aliases": [
+   "Verbund AG"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 48.2106,
+  "lng": 16.3694,
+  "location_precision": "city"
+ },
+ {
+  "id": "verition-fund-management",
+  "name": "Verition Fund Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Greenwich",
+  "country": "USA",
+  "website": "https://www.verition.com",
+  "wikipedia": null,
+  "aliases": [
+   "Verition"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.verition.com/open-positions",
+  "style": "Multi-Strategy Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.0298,
+  "lng": -73.641,
+  "location_precision": "city"
+ },
+ {
+  "id": "virtu-financial",
+  "name": "Virtu Financial",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "New York",
+  "country": "USA",
+  "website": "https://www.virtu.com",
+  "wikipedia": "Virtu_Financial",
+  "aliases": [
+   "Virtu",
+   "Virtu Financial LLC"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading / Market Maker",
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "virtu",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "virtu",
+   "found_by": "evidence"
+  },
+  "lat": 40.7052,
+  "lng": -74.0164,
+  "location_precision": "city"
+ },
+ {
+  "id": "vitol",
+  "name": "Vitol",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": "Geneva",
+  "country": "CHE",
+  "website": "https://www.vitol.com",
+  "wikipedia": "Vitol",
+  "aliases": [
+   "Vitol Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated",
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "ats": {
+   "type": "smartrecruiters",
+   "token": "Vitol",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "smartrecruiters",
+   "token": "Vitol",
+   "found_by": "evidence"
+  },
+  "lat": 46.1976,
+  "lng": 6.1476,
+  "location_precision": "city"
+ },
+ {
+  "id": "voleon-group",
+  "name": "Voleon Group",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Berkeley",
+  "country": "USA",
+  "website": "https://voleon.com",
+  "wikipedia": null,
+  "aliases": [
+   "Voleon",
+   "The Voleon Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "ashby",
+   "token": "voleon",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "ashby",
+   "token": "voleon",
+   "found_by": "evidence"
+  },
+  "lat": 37.8811,
+  "lng": -122.2658,
+  "location_precision": "city"
+ },
+ {
+  "id": "voloridge-investment-management",
+  "name": "Voloridge Investment Management",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Jupiter",
+  "country": "USA",
+  "website": "https://www.voloridge.com",
+  "wikipedia": null,
+  "aliases": [
+   "Voloridge"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "voloridgeinvestmentmanagement",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "voloridgeinvestmentmanagement",
+   "found_by": "evidence"
+  },
+  "lat": 26.9382,
+  "lng": -80.1074,
+  "location_precision": "city"
+ },
+ {
+  "id": "vtb-bank",
+  "name": "VTB Bank",
+  "sectors": {
+   "ib": "regional"
+  },
+  "city": "Moscow",
+  "country": "RUS",
+  "website": "https://www.vtb.com",
+  "wikipedia": "VTB_Bank",
+  "aliases": [
+   "VTB Capital",
+   "VTB"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "careers_status": null,
+  "lat": 55.767,
+  "lng": 37.6269,
+  "location_precision": "city"
+ },
+ {
+  "id": "walleye-capital",
+  "name": "Walleye Capital",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": null,
+  "country": "USA",
+  "website": "https://www.walleyecapital.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "walleyecapital-external-fulltime",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "walleyecapital-external-fulltime",
+   "found_by": "evidence"
+  },
+  "ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "walleyecapital-external-students",
+    "found_by": "evidence"
+   }
+  ],
+  "seed_ats_extra": [
+   {
+    "type": "greenhouse",
+    "token": "walleyecapital-external-students",
+    "found_by": "evidence"
+   }
+  ],
+  "lat": 45.9167,
+  "lng": -94.5904,
+  "location_precision": "country"
+ },
+ {
+  "id": "webb-traders",
+  "name": "Webb Traders",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": null,
+  "country": "NLD",
+  "website": null,
+  "wikipedia": null,
+  "aliases": [
+   "Webb Traders B.V."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta"
+  ],
+  "careers_status": null,
+  "lat": 52.0567,
+  "lng": 4.7209,
+  "location_precision": "country"
+ },
+ {
+  "id": "wellington-management",
+  "name": "Wellington Management",
+  "sectors": {
+   "quant": "asset_manager"
+  },
+  "city": "Boston",
+  "country": "USA",
+  "website": "https://www.wellington.com",
+  "wikipedia": "Wellington_Management_Company",
+  "aliases": [
+   "Wellington"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "wellington.wd5.myworkdayjobs.com|wellington|External",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "wellington.wd5.myworkdayjobs.com|wellington|External",
+   "found_by": "evidence"
+  },
+  "lat": 42.3449,
+  "lng": -71.0733,
+  "location_precision": "city"
+ },
+ {
+  "id": "wells-fargo",
+  "name": "Wells Fargo",
+  "sectors": {
+   "ib": "global"
+  },
+  "city": "San Francisco",
+  "country": "USA",
+  "website": "https://www.wellsfargo.com",
+  "wikipedia": "Wells_Fargo",
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "wikipedia-list-of-investment-banks"
+  ],
+  "ats": {
+   "type": "workday",
+   "token": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "workday",
+   "token": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
+   "found_by": "evidence"
+  },
+  "lat": 37.7937,
+  "lng": -122.4086,
+  "location_precision": "city"
+ },
+ {
+  "id": "wh-trading",
+  "name": "WH Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "memberships": [
+   "FIA PTG"
+  ],
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "fia-ptg"
+  ],
+  "careers_status": null,
+  "lat": 41.8893,
+  "lng": -87.6282,
+  "location_precision": "city"
+ },
+ {
+  "id": "william-blair",
+  "name": "William Blair",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.williamblair.com",
+  "wikipedia": "William_Blair_&_Company",
+  "aliases": [
+   "William Blair & Company"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "curated"
+  ],
+  "careers_status": null,
+  "lat": 41.8745,
+  "lng": -87.6298,
+  "location_precision": "city"
+ },
+ {
+  "id": "wilmar-international",
+  "name": "Wilmar International",
+  "sectors": {
+   "commodities": "agri"
+  },
+  "city": "Singapore",
+  "country": "SGP",
+  "website": "https://www.wilmar-international.com",
+  "wikipedia": "Wilmar_International",
+  "aliases": [
+   "Wilmar"
+  ],
+  "role_filter": "sector",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": "Public",
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": 1.3473,
+  "lng": 103.821,
+  "location_precision": "city"
+ },
+ {
+  "id": "wintermute",
+  "name": "Wintermute",
+  "sectors": {
+   "quant": "crypto"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.wintermute.com",
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Crypto Market Maker",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "lever",
+   "token": "wintermute-trading",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "lever",
+   "token": "wintermute-trading",
+   "found_by": "evidence"
+  },
+  "lat": 51.5198,
+  "lng": -0.129,
+  "location_precision": "city"
+ },
+ {
+  "id": "winton-group",
+  "name": "Winton Group",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.winton.com",
+  "wikipedia": null,
+  "aliases": [
+   "Winton"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "eu:winton",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "eu:winton",
+   "found_by": "evidence"
+  },
+  "lat": 51.5222,
+  "lng": -0.1086,
+  "location_precision": "city"
+ },
+ {
+  "id": "wmc",
+  "name": "WMC",
+  "sectors": {
+   "commodities": "trading_house"
+  },
+  "city": null,
+  "country": null,
+  "website": "https://www.wmcgroup.com",
+  "wikipedia": null,
+  "aliases": [
+   "WMC Group"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "tradinginterview-energy-commodity-firms"
+  ],
+  "careers_status": null,
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "wolverine-trading",
+  "name": "Wolverine Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.wolve.com",
+  "wikipedia": null,
+  "aliases": [
+   "Wolverine"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://careers.wolve.com/",
+  "style": "Market Maker / Prop Trading",
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8657,
+  "lng": -87.6138,
+  "location_precision": "city"
+ },
+ {
+  "id": "worldquant",
+  "name": "WorldQuant",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": "Old Greenwich",
+  "country": "USA",
+  "website": "https://www.worldquant.com",
+  "wikipedia": "WorldQuant",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": "https://www.worldquant.com/career-listing/",
+  "style": "Systematic Hedge Fund",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "worldquant",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "worldquant",
+   "found_by": "evidence"
+  },
+  "lat": 41.0434,
+  "lng": -73.5655,
+  "location_precision": "city"
+ },
+ {
+  "id": "xantium",
+  "name": "Xantium",
+  "sectors": {
+   "quant": "hedge_fund"
+  },
+  "city": null,
+  "country": null,
+  "website": null,
+  "wikipedia": null,
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "xantium",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "xantium",
+   "found_by": "evidence"
+  },
+  "lat": null,
+  "lng": null,
+  "location_precision": null
+ },
+ {
+  "id": "xr-trading",
+  "name": "XR Trading",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "Chicago",
+  "country": "USA",
+  "website": "https://www.xrtrading.com",
+  "wikipedia": null,
+  "aliases": [
+   "XR Trading LLC",
+   "XR Trading EU B.V."
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "Proprietary Trading",
+  "memberships": [
+   "FIA PTG",
+   "FIA EPTA"
+  ],
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "fia-epta",
+   "fia-ptg",
+   "quantt-directory"
+  ],
+  "careers_status": null,
+  "lat": 41.8685,
+  "lng": -87.6286,
+  "location_precision": "city"
+ },
+ {
+  "id": "xtx-markets",
+  "name": "XTX Markets",
+  "sectors": {
+   "quant": "prop"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": "https://www.xtxmarkets.com",
+  "wikipedia": "XTX_Markets",
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": "High-Frequency Trading",
+  "ownership": null,
+  "note": null,
+  "aliases": [],
+  "sources": [
+   "kadoa-quant-jobs",
+   "nu-fintech-quant-internships",
+   "quantt-directory"
+  ],
+  "ats": {
+   "type": "greenhouse",
+   "token": "xtxmarketstechnologies",
+   "found_by": "evidence"
+  },
+  "careers_status": "ats",
+  "seed_ats": {
+   "type": "greenhouse",
+   "token": "xtxmarketstechnologies",
+   "found_by": "evidence"
+  },
+  "lat": 51.5086,
+  "lng": -0.1338,
+  "location_precision": "city"
+ },
+ {
+  "id": "zaoui-and-co",
+  "name": "Zaoui & Co.",
+  "sectors": {
+   "ib": "boutique"
+  },
+  "city": "London",
+  "country": "GBR",
+  "website": null,
+  "wikipedia": "Zaoui_&_Co.",
+  "aliases": [
+   "Zaoui & Co"
+  ],
+  "role_filter": "all",
+  "status": "active",
+  "parent": null,
+  "careers_url": null,
+  "style": null,
+  "ownership": null,
+  "note": null,
+  "sources": [
+   "wikipedia-boutique-investment-bank"
+  ],
+  "careers_status": null,
+  "lat": 51.5178,
+  "lng": -0.1106,
+  "location_precision": "city"
+ }
+]

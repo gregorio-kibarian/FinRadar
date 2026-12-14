@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinRadar: investment banking, quant and commodities employers and their open roles</title>
+  <meta name="description" content="A live map of investment banks, quant trading firms and commodity traders, with their open roles refreshed every day.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-sector="ib" data-view="globe">
+  <div id="globe" aria-label="Globe of the companies in the selected sector"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <a class="wordmark" href="#ib" aria-label="FinRadar home"><span class="wm">Fin<b>Radar</b></span></a>
+      <p id="stats" class="stats">Loading companies and roles…</p>
+    </div>
+    <nav class="sectors" aria-label="Sector">
+      <button class="sector" data-sector="ib" aria-pressed="true">Investment banking</button>
+      <button class="sector" data-sector="quant" aria-pressed="false">Quant finance</button>
+      <button class="sector" data-sector="commodities" aria-pressed="false">Commodities trading</button>
+    </nav>
+    <nav class="views" aria-label="View">
+      <button class="view" data-view="globe" aria-pressed="true">Globe</button>
+      <button class="view" data-view="companies" aria-pressed="false">Companies <span class="n" id="nCompanies"></span></button>
+      <button class="view" data-view="jobs" aria-pressed="false">Jobs <span class="n" id="nJobs"></span></button>
+      <button class="view mobile-only" id="togglePanel" aria-expanded="true" aria-controls="panel">Filters</button>
+      <button class="icon-btn" id="openAbout" aria-label="How this works">?</button>
+    </nav>
+  </header>
+
+  <!-- Globe view: filters and the list of companies on the globe -->
+  <aside id="panel" class="panel" aria-label="Globe filters">
+    <p id="tagline" class="tagline"></p>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="globeSearch" type="search" placeholder="Search a company or city" autocomplete="off">
+    </label>
+    <div id="chips" class="chips" role="group" aria-label="Categories"></div>
+    <div class="row">
+      <select id="globeCountry" aria-label="Country"></select>
+      <button id="globeReset" class="ghost small">Reset</button>
+    </div>
+    <label class="toggle"><input id="globeHiring" type="checkbox"> Hiring now</label>
+    <p id="globeCount" class="count-line"></p>
+    <ul id="globeList" class="list"></ul>
+  </aside>
+
+  <section id="card" class="card" hidden aria-live="polite"></section>
+
+  <!-- Companies view -->
+  <section id="dash" class="board" hidden aria-label="Companies">
+    <div class="board-head">
+      <div class="board-title">
+        <h2 id="dashTitle">Companies</h2>
+        <p id="dashCount" class="muted"></p>
+      </div>
+      <div class="filters">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="dashSearch" type="search" placeholder="Search name, city, parent, alias" autocomplete="off">
+        </label>
+        <select id="dashCategory" aria-label="Category"></select>
+        <select id="dashCountry" aria-label="Country"></select>
+        <select id="dashCoverage" aria-label="Where roles come from">
+          <option value="">Any careers source</option>
+          <option value="ats">Roles read daily from an ATS</option>
+          <option value="page">Careers page, roles not read yet</option>
+          <option value="none">No careers page found yet</option>
+        </select>
+        <select id="dashSort" aria-label="Sort">
+          <option value="name">A to Z</option>
+          <option value="roles">Most open roles</option>
+          <option value="new">Most new roles</option>
+          <option value="founded_new">Newest founded</option>
+          <option value="founded_old">Oldest founded</option>
+          <option value="added">Recently added</option>
+        </select>
+        <label class="toggle"><input id="dashHiring" type="checkbox"> Hiring now</label>
+        <button id="dashReset" class="ghost small">Reset</button>
+      </div>
+    </div>
+    <div id="dashGrid" class="grid"></div>
+  </section>
+
+  <!-- Jobs view -->
+  <section id="jobsView" class="board" hidden aria-label="Open roles">
+    <div class="board-head">
+      <div class="board-title">
+        <h2 id="jobsTitle">Open roles</h2>
+        <p id="jobsCount" class="muted"></p>
+      </div>
+      <div class="filters">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="jobsSearch" type="search" placeholder="Role, company, city, desk" autocomplete="off">
+        </label>
+        <select id="jobsSeniority" aria-label="Level"></select>
+        <select id="jobsCountry" aria-label="Country"></select>
+        <select id="jobsMode" aria-label="Work mode">
+          <option value="">On-site, hybrid or remote</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="remote">Remote</option>
+        </select>
+        <label class="toggle"><input id="jobsNew" type="checkbox"> New in the last 3 days</label>
+        <label class="toggle"><input id="jobsCore" type="checkbox"> Front office only</label>
+        <label class="toggle"><input id="jobsClosed" type="checkbox"> Show recently closed</label>
+      </div>
+      <div id="families" class="chips families" role="group" aria-label="Role family"></div>
+      <p id="jobsCompany" class="company-filter" hidden>Company: <b id="jobsCompanyName"></b>
+        <button id="jobsClearCompany" class="link">Show all companies</button></p>
+    </div>
+    <ul id="jobsList" class="jobs-list"></ul>
+    <button id="jobsMore" class="ghost more" hidden>Show more roles</button>
+  </section>
+
+  <dialog id="profile" class="modal" aria-labelledby="profileTitle">
+    <button class="close" data-close aria-label="Close">✕</button>
+    <div id="profileBody" class="modal-body" tabindex="-1"></div>
+  </dialog>
+
+  <dialog id="about" class="modal about" aria-labelledby="aboutTitle">
+    <button class="close" data-close aria-label="Close">✕</button>
+    <div id="aboutBody" class="modal-body" tabindex="-1"></div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

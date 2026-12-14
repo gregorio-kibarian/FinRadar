@@ -1,0 +1,95 @@
+name: FinRadar daily update
+
+on:
+  schedule:
+    # every day at 05:17 UTC (06:17 in Italy in winter); the weekly steps run on Mondays
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      weekly:
+        description: "Also run the weekly steps (company lists, Wikidata, careers pages, ATS probe)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["scripts/**", "seed/**", "config/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: finradar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      PYTHONUNBUFFERED: "1"
+      # GitHub API (the Northwestern FinTech list) without the anonymous rate limit
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Optional: Claude reads careers pages that have no readable job board.
+      # CLAUDE_CODE_OAUTH_TOKEN (from `claude setup-token`) runs on a Claude subscription;
+      # ANTHROPIC_API_KEY uses the API, billed per token. With neither, those steps are skipped.
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_MAX_CALLS: "250"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Offline tests (no data is touched if the code is broken)
+        run: python3 -m unittest discover -s tests
+
+      - name: Install headless Chromium (careers pages built in JavaScript)
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Install Claude Code (only with a CLAUDE_CODE_OAUTH_TOKEN secret)
+        if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Companies curated in seed/companies.json
+        run: python3 scripts/build_seed.py
+
+      - name: Weekly - new companies on the lists, facts, careers pages and job boards
+        env:
+          RUN_WEEKLY: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.weekly) }}
+        run: |
+          if [ "$RUN_WEEKLY" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
+            python3 scripts/discover_companies.py   || echo "::warning::company lists step failed"
+            python3 scripts/enrich_wikidata.py      || echo "::warning::Wikidata step failed"
+            python3 scripts/find_careers.py --render || echo "::warning::careers pages step failed"
+            python3 scripts/probe_ats.py            || echo "::warning::ATS probe failed"
+            python3 scripts/careers_llm.py --discover || echo "::warning::Claude careers-link step failed"
+          else
+            echo "Weekly steps run on Mondays."
+          fi
+
+      - name: Custom careers pages (rendered; read by Claude when a credential is set)
+        run: python3 scripts/careers_llm.py || echo "::warning::custom careers pages step failed"
+
+      - name: Download open roles and diff with yesterday
+        run: python3 scripts/fetch_jobs.py
+
+      - name: Commit the updated data
+        if: always()
+        run: |
+          git config user.name "finradar-bot"
+          git config user.email "finradar-bot@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -q -m "Data update $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            if git pull -q --rebase origin main && git push -q; then exit 0; fi
+            sleep $((attempt * 10))
+          done
+          exit 1

@@ -1,0 +1,60 @@
+{
+ "jobs": [
+  {
+   "id": 127817,
+   "internal_job_id": 144381,
+   "title": "Quantitative Trader",
+   "updated_at": "2026-12-01T10:55:28-05:00",
+   "requisition_id": "50",
+   "location": {
+    "name": "New York, NY"
+   },
+   "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/127817",
+   "metadata": null,
+   "first_published": "2026-11-30T09:00:00-05:00",
+   "language": "en",
+   "content": "&lt;p&gt;You will trade options and futures.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Python&lt;/li&gt;&lt;/ul&gt;",
+   "departments": [
+    {
+     "id": 1,
+     "name": "Trading",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 2,
+     "name": "New York",
+     "location": "New York, NY",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "id": 127818,
+   "internal_job_id": 144382,
+   "title": "Software Engineer",
+   "updated_at": "2026-12-02T10:00:00-05:00",
+   "requisition_id": "51",
+   "location": {
+    "name": ""
+   },
+   "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/127818",
+   "metadata": null,
+   "content": "",
+   "departments": [],
+   "offices": [
+    {
+     "id": 3,
+     "name": "London",
+     "location": "London"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "total": 2
+ }
+}

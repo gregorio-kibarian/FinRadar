@@ -1,0 +1,182 @@
+{
+ "sectors": {
+  "ib": {
+   "label": "Investment banking",
+   "short": "IB",
+   "accent": "#D4AF37",
+   "tagline": "Bulge brackets, elite boutiques and global banks: trading, structuring, sales, M&A and capital markets.",
+   "categories": {
+    "bulge": {
+     "label": "Bulge bracket",
+     "color": "#D4AF37"
+    },
+    "global": {
+     "label": "Global bank",
+     "color": "#7FA7E8"
+    },
+    "elite": {
+     "label": "Elite boutique",
+     "color": "#E36F8A"
+    },
+    "boutique": {
+     "label": "Boutique & middle market",
+     "color": "#B48CE6"
+    },
+    "regional": {
+     "label": "Regional & conglomerate bank",
+     "color": "#5CC49B"
+    },
+    "advisory": {
+     "label": "Advisory & accounting firm",
+     "color": "#B9C2CC"
+    }
+   },
+   "core_families": [
+    "banking",
+    "trading",
+    "sales",
+    "structuring",
+    "research",
+    "quant_research",
+    "quant_trading",
+    "quant_dev"
+   ],
+   "vocab": "invest|bank|capital market|trading|trader|sales|structur|m&a|merger|acquisition|equity|credit|fixed income|derivative|financ|securities|advisory|client|portfolio|risk",
+   "pov": {
+    "lat": 44,
+    "lng": -38,
+    "altitude": 2.1
+   },
+   "diversified_categories": [
+    "bulge",
+    "global",
+    "regional",
+    "advisory"
+   ]
+  },
+  "quant": {
+   "label": "Quantitative finance",
+   "short": "Quant",
+   "accent": "#47D4F0",
+   "tagline": "Prop trading firms, market makers and systematic funds: quant traders, researchers and developers.",
+   "categories": {
+    "prop": {
+     "label": "Prop trading & market making",
+     "color": "#47D4F0"
+    },
+    "hedge_fund": {
+     "label": "Hedge fund",
+     "color": "#B48CE6"
+    },
+    "asset_manager": {
+     "label": "Asset manager",
+     "color": "#5CC49B"
+    },
+    "crypto": {
+     "label": "Crypto trading",
+     "color": "#F2B544"
+    },
+    "other": {
+     "label": "Other",
+     "color": "#B9C2CC"
+    }
+   },
+   "core_families": [
+    "quant_research",
+    "quant_trading",
+    "quant_dev",
+    "trading",
+    "investing",
+    "data"
+   ],
+   "vocab": "quant|trading|trader|research|algorithm|systematic|market|financ|portfolio|statistic|c\\+\\+|python|latency|derivative|option|futures|hedge fund|invest|alpha",
+   "pov": {
+    "lat": 42,
+    "lng": -52,
+    "altitude": 2.1
+   },
+   "diversified_categories": [
+    "asset_manager"
+   ]
+  },
+  "commodities": {
+   "label": "Commodities trading",
+   "short": "Commodities",
+   "accent": "#E2733A",
+   "tagline": "Trading houses, agri merchants, energy traders and the commodity desks of majors and banks.",
+   "categories": {
+    "trading_house": {
+     "label": "Trading house",
+     "color": "#E2733A"
+    },
+    "agri": {
+     "label": "Agricultural merchant",
+     "color": "#A6C85A"
+    },
+    "energy_trader": {
+     "label": "Energy & power trader",
+     "color": "#4FB3E8"
+    },
+    "oil_major": {
+     "label": "Oil & gas major",
+     "color": "#E05D5D"
+    },
+    "broker_bank": {
+     "label": "Bank & broker desk",
+     "color": "#B48CE6"
+    },
+    "fund": {
+     "label": "Fund",
+     "color": "#B9C2CC"
+    }
+   },
+   "core_families": [
+    "trading",
+    "sales",
+    "research",
+    "operations",
+    "risk",
+    "structuring",
+    "quant_research",
+    "quant_trading",
+    "quant_dev"
+   ],
+   "vocab": "commodit|trading|trader|oil|crude|gas|power|energy|lng|metal|agri|grain|freight|shipping|origination|scheduler|refin|market|risk",
+   "pov": {
+    "lat": 34,
+    "lng": 18,
+    "altitude": 2.1
+   },
+   "diversified_categories": [
+    "oil_major",
+    "agri",
+    "broker_bank"
+   ]
+  }
+ },
+ "families": {
+  "trading": "Trading",
+  "quant_research": "Quant research",
+  "quant_trading": "Quant trading",
+  "quant_dev": "Quant development",
+  "structuring": "Structuring",
+  "sales": "Sales & origination",
+  "banking": "Investment banking",
+  "investing": "Investing & portfolio management",
+  "research": "Research & market analysis",
+  "risk": "Risk",
+  "data": "Data & ML",
+  "software": "Software & engineering",
+  "operations": "Operations & logistics",
+  "corporate": "Corporate functions",
+  "other": "Other"
+ },
+ "seniority": {
+  "intern": "Internship",
+  "entry": "Graduate / entry",
+  "mid": "Experienced",
+  "senior": "Senior / VP",
+  "lead": "Lead / principal",
+  "executive": "Director / MD / head"
+ }
+}

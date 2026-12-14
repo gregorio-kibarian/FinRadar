@@ -1,0 +1,28 @@
+The following list catalogues the largest investment banks.
+
+Based on data from [[London Stock Exchange Group]], the largest investment banks by fees in 2024 are as follows:<ref>{{cite web|title=Fees|url=https://example.com}}</ref>
+{| class="wikitable sortable"
+! Rank !! Company !! Headquarters
+|-
+| 1 || {{flagicon|USA}} [[JPMorgan Chase]] || [[New York City]]
+|-
+| 2
+| [[Goldman Sachs]]
+| [[New York City]]
+|}
+
+== Large financial-services conglomerates and affiliated investment banking firms ==
+* [[ABN AMRO]]
+* [[Banca Monte dei Paschi di Siena]] ([[MPS Capital Services]])
+* [[Bank of China]] (BOC International Holdings)<ref name="x">[[Some Source]]</ref>
+
+== Other boutique advisory and capital markets firms ==
+* [[Roth Capital Partners|Roth MKM]]
+* [[Deloitte]] (Deloitte Corporate Finance)
+
+== Notable investment banking and brokerage firms that have been liquidated, acquired or merged ==
+* [[Lehman Brothers]]
+* [[Bear Stearns]]
+
+== See also ==
+* [[Bulge bracket]]

@@ -1,0 +1,693 @@
+{
+ "_note": "Country centroids (with a spread radius in degrees for country-level pins) and HQ city coordinates. Country keys are ISO 3166-1 alpha-3, matching data/countries.geojson (Natural Earth). City keys are 'City|ISO3'.",
+ "countries": {
+  "ARE": {
+   "name": "United Arab Emirates",
+   "lat": 24.3,
+   "lng": 54.4,
+   "r": 0.6
+  },
+  "ARG": {
+   "name": "Argentina",
+   "lat": -34.6,
+   "lng": -60.0,
+   "r": 2.5
+  },
+  "AUS": {
+   "name": "Australia",
+   "lat": -30.0,
+   "lng": 145.0,
+   "r": 5.0
+  },
+  "AUT": {
+   "name": "Austria",
+   "lat": 47.6,
+   "lng": 14.6,
+   "r": 0.8
+  },
+  "BEL": {
+   "name": "Belgium",
+   "lat": 50.7,
+   "lng": 4.6,
+   "r": 0.5
+  },
+  "BHR": {
+   "name": "Bahrain",
+   "lat": 26.07,
+   "lng": 50.55,
+   "r": 0.05
+  },
+  "BRA": {
+   "name": "Brazil",
+   "lat": -15.0,
+   "lng": -50.0,
+   "r": 5.0
+  },
+  "CAN": {
+   "name": "Canada",
+   "lat": 47.5,
+   "lng": -77.0,
+   "r": 4.0
+  },
+  "CHE": {
+   "name": "Switzerland",
+   "lat": 46.8,
+   "lng": 8.2,
+   "r": 0.6
+  },
+  "CHL": {
+   "name": "Chile",
+   "lat": -33.4,
+   "lng": -70.7,
+   "r": 1.0
+  },
+  "CHN": {
+   "name": "China",
+   "lat": 32.0,
+   "lng": 112.0,
+   "r": 5.0
+  },
+  "CYP": {
+   "name": "Cyprus",
+   "lat": 35.0,
+   "lng": 33.2,
+   "r": 0.3
+  },
+  "CZE": {
+   "name": "Czechia",
+   "lat": 49.8,
+   "lng": 15.5,
+   "r": 0.8
+  },
+  "DEU": {
+   "name": "Germany",
+   "lat": 51.0,
+   "lng": 10.2,
+   "r": 2.0
+  },
+  "DNK": {
+   "name": "Denmark",
+   "lat": 55.9,
+   "lng": 10.0,
+   "r": 0.7
+  },
+  "ESP": {
+   "name": "Spain",
+   "lat": 40.3,
+   "lng": -3.7,
+   "r": 2.2
+  },
+  "EST": {
+   "name": "Estonia",
+   "lat": 58.7,
+   "lng": 25.5,
+   "r": 0.5
+  },
+  "FIN": {
+   "name": "Finland",
+   "lat": 62.0,
+   "lng": 25.5,
+   "r": 1.8
+  },
+  "FRA": {
+   "name": "France",
+   "lat": 46.6,
+   "lng": 2.4,
+   "r": 2.2
+  },
+  "GBR": {
+   "name": "United Kingdom",
+   "lat": 52.6,
+   "lng": -1.6,
+   "r": 1.6
+  },
+  "GRC": {
+   "name": "Greece",
+   "lat": 39.0,
+   "lng": 22.0,
+   "r": 1.2
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "lat": 22.33,
+   "lng": 114.15,
+   "r": 0.08
+  },
+  "HRV": {
+   "name": "Croatia",
+   "lat": 45.2,
+   "lng": 15.5,
+   "r": 0.6
+  },
+  "HUN": {
+   "name": "Hungary",
+   "lat": 47.2,
+   "lng": 19.4,
+   "r": 0.8
+  },
+  "IDN": {
+   "name": "Indonesia",
+   "lat": -2.5,
+   "lng": 118.0,
+   "r": 4.0
+  },
+  "IND": {
+   "name": "India",
+   "lat": 21.0,
+   "lng": 78.0,
+   "r": 4.0
+  },
+  "IRL": {
+   "name": "Ireland",
+   "lat": 53.3,
+   "lng": -7.8,
+   "r": 0.8
+  },
+  "ISR": {
+   "name": "Israel",
+   "lat": 31.8,
+   "lng": 34.9,
+   "r": 0.5
+  },
+  "ITA": {
+   "name": "Italy",
+   "lat": 43.0,
+   "lng": 12.5,
+   "r": 1.8
+  },
+  "JEY": {
+   "name": "Jersey",
+   "lat": 49.21,
+   "lng": -2.13,
+   "r": 0.05
+  },
+  "JPN": {
+   "name": "Japan",
+   "lat": 36.2,
+   "lng": 138.3,
+   "r": 2.0
+  },
+  "KOR": {
+   "name": "South Korea",
+   "lat": 36.4,
+   "lng": 127.9,
+   "r": 0.8
+  },
+  "KWT": {
+   "name": "Kuwait",
+   "lat": 29.3,
+   "lng": 47.6,
+   "r": 0.3
+  },
+  "LTU": {
+   "name": "Lithuania",
+   "lat": 55.3,
+   "lng": 23.9,
+   "r": 0.6
+  },
+  "LUX": {
+   "name": "Luxembourg",
+   "lat": 49.8,
+   "lng": 6.1,
+   "r": 0.15
+  },
+  "LVA": {
+   "name": "Latvia",
+   "lat": 56.9,
+   "lng": 24.6,
+   "r": 0.5
+  },
+  "MEX": {
+   "name": "Mexico",
+   "lat": 23.0,
+   "lng": -102.0,
+   "r": 3.0
+  },
+  "MYS": {
+   "name": "Malaysia",
+   "lat": 3.5,
+   "lng": 102.0,
+   "r": 1.5
+  },
+  "NLD": {
+   "name": "Netherlands",
+   "lat": 52.2,
+   "lng": 5.4,
+   "r": 0.6
+  },
+  "NOR": {
+   "name": "Norway",
+   "lat": 60.5,
+   "lng": 9.0,
+   "r": 1.5
+  },
+  "NZL": {
+   "name": "New Zealand",
+   "lat": -41.0,
+   "lng": 174.0,
+   "r": 1.2
+  },
+  "POL": {
+   "name": "Poland",
+   "lat": 52.0,
+   "lng": 19.4,
+   "r": 1.5
+  },
+  "PRT": {
+   "name": "Portugal",
+   "lat": 39.6,
+   "lng": -8.0,
+   "r": 0.8
+  },
+  "QAT": {
+   "name": "Qatar",
+   "lat": 25.3,
+   "lng": 51.2,
+   "r": 0.2
+  },
+  "ROU": {
+   "name": "Romania",
+   "lat": 45.9,
+   "lng": 24.9,
+   "r": 1.2
+  },
+  "RUS": {
+   "name": "Russia",
+   "lat": 56.0,
+   "lng": 38.0,
+   "r": 3.0
+  },
+  "SAU": {
+   "name": "Saudi Arabia",
+   "lat": 24.0,
+   "lng": 45.0,
+   "r": 3.0
+  },
+  "SGP": {
+   "name": "Singapore",
+   "lat": 1.3521,
+   "lng": 103.8198,
+   "r": 0.06
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "lat": 48.7,
+   "lng": 19.5,
+   "r": 0.6
+  },
+  "SVN": {
+   "name": "Slovenia",
+   "lat": 46.1,
+   "lng": 14.8,
+   "r": 0.4
+  },
+  "SWE": {
+   "name": "Sweden",
+   "lat": 59.5,
+   "lng": 15.5,
+   "r": 2.0
+  },
+  "THA": {
+   "name": "Thailand",
+   "lat": 15.0,
+   "lng": 101.0,
+   "r": 2.0
+  },
+  "TUR": {
+   "name": "Turkey",
+   "lat": 39.0,
+   "lng": 33.0,
+   "r": 2.0
+  },
+  "TWN": {
+   "name": "Taiwan",
+   "lat": 23.7,
+   "lng": 121.0,
+   "r": 0.6
+  },
+  "UKR": {
+   "name": "Ukraine",
+   "lat": 49.0,
+   "lng": 31.5,
+   "r": 2.0
+  },
+  "USA": {
+   "name": "United States",
+   "lat": 39.0,
+   "lng": -96.0,
+   "r": 9.0
+  },
+  "ZAF": {
+   "name": "South Africa",
+   "lat": -29.0,
+   "lng": 25.0,
+   "r": 2.5
+  }
+ },
+ "cities": {
+  "Aarhus|DNK": [
+   56.1629,
+   10.2039
+  ],
+  "Amsterdam|NLD": [
+   52.3676,
+   4.9041
+  ],
+  "Austinmer|AUS": [
+   -34.3053,
+   150.9306
+  ],
+  "Baar|CHE": [
+   47.1963,
+   8.5295
+  ],
+  "Baden|CHE": [
+   47.4733,
+   8.3059
+  ],
+  "Bala Cynwyd|USA": [
+   40.0076,
+   -75.2341
+  ],
+  "Baltimore|USA": [
+   39.2904,
+   -76.6122
+  ],
+  "Beijing|CHN": [
+   39.9042,
+   116.4074
+  ],
+  "Berkeley|USA": [
+   37.8715,
+   -122.273
+  ],
+  "Bilbao|ESP": [
+   43.263,
+   -2.935
+  ],
+  "Boston|USA": [
+   42.3601,
+   -71.0589
+  ],
+  "Brussels|BEL": [
+   50.8503,
+   4.3517
+  ],
+  "Buffalo|USA": [
+   42.8864,
+   -78.8784
+  ],
+  "Cape Town|ZAF": [
+   -33.9249,
+   18.4241
+  ],
+  "Charlotte|USA": [
+   35.2271,
+   -80.8431
+  ],
+  "Chicago|USA": [
+   41.8781,
+   -87.6298
+  ],
+  "Cleveland|USA": [
+   41.4993,
+   -81.6944
+  ],
+  "Dubai|ARE": [
+   25.2048,
+   55.2708
+  ],
+  "Düsseldorf|DEU": [
+   51.2277,
+   6.7735
+  ],
+  "East Setauket|USA": [
+   40.9415,
+   -73.1015
+  ],
+  "Essen|DEU": [
+   51.4556,
+   7.0116
+  ],
+  "Florham Park|USA": [
+   40.7879,
+   -74.3882
+  ],
+  "Frankfurt|DEU": [
+   50.1109,
+   8.6821
+  ],
+  "Geneva|CHE": [
+   46.2044,
+   6.1432
+  ],
+  "Greenwich|USA": [
+   41.0262,
+   -73.6282
+  ],
+  "Gurugram|IND": [
+   28.4595,
+   77.0266
+  ],
+  "Hamburg|DEU": [
+   53.5511,
+   9.9937
+  ],
+  "Helsinki|FIN": [
+   60.1699,
+   24.9384
+  ],
+  "Hong Kong|HKG": [
+   22.3193,
+   114.1694
+  ],
+  "Houston|USA": [
+   29.7604,
+   -95.3698
+  ],
+  "Irvine|USA": [
+   33.6846,
+   -117.8265
+  ],
+  "Istanbul|TUR": [
+   41.0082,
+   28.9784
+  ],
+  "Johannesburg|ZAF": [
+   -26.2041,
+   28.0473
+  ],
+  "Jupiter|USA": [
+   26.9342,
+   -80.0942
+  ],
+  "Kirkland|CAN": [
+   45.45,
+   -73.8667
+  ],
+  "Kuala Lumpur|MYS": [
+   3.139,
+   101.6869
+  ],
+  "Lausanne|CHE": [
+   46.5197,
+   6.6323
+  ],
+  "London|GBR": [
+   51.5074,
+   -0.1278
+  ],
+  "Los Angeles|USA": [
+   34.0522,
+   -118.2437
+  ],
+  "Lyon|FRA": [
+   45.764,
+   4.8357
+  ],
+  "Lévis|CAN": [
+   46.8033,
+   -71.1779
+  ],
+  "Madrid|ESP": [
+   40.4168,
+   -3.7038
+  ],
+  "McLean|USA": [
+   38.9339,
+   -77.1773
+  ],
+  "Miami|USA": [
+   25.7617,
+   -80.1918
+  ],
+  "Milan|ITA": [
+   45.4642,
+   9.19
+  ],
+  "Milwaukee|USA": [
+   43.0389,
+   -87.9065
+  ],
+  "Minneapolis|USA": [
+   44.9778,
+   -93.265
+  ],
+  "Minnetonka|USA": [
+   44.9211,
+   -93.4687
+  ],
+  "Montreal|CAN": [
+   45.5017,
+   -73.5673
+  ],
+  "Montrouge|FRA": [
+   48.8163,
+   2.3163
+  ],
+  "Moscow|RUS": [
+   55.7558,
+   37.6173
+  ],
+  "Mumbai|IND": [
+   19.076,
+   72.8777
+  ],
+  "New York|USA": [
+   40.7128,
+   -74.006
+  ],
+  "Newport Beach|USA": [
+   33.6189,
+   -117.9298
+  ],
+  "Old Greenwich|USA": [
+   41.0334,
+   -73.5671
+  ],
+  "Osasco|BRA": [
+   -23.5329,
+   -46.7917
+  ],
+  "Oslo|NOR": [
+   59.9139,
+   10.7522
+  ],
+  "Paris|FRA": [
+   48.8566,
+   2.3522
+  ],
+  "Prague|CZE": [
+   50.0755,
+   14.4378
+  ],
+  "Radnor|USA": [
+   40.0462,
+   -75.3599
+  ],
+  "Richmond|USA": [
+   37.5407,
+   -77.436
+  ],
+  "Rome|ITA": [
+   41.9028,
+   12.4964
+  ],
+  "Rotterdam|NLD": [
+   51.9244,
+   4.4777
+  ],
+  "Rowayton|USA": [
+   41.0662,
+   -73.4459
+  ],
+  "San Francisco|USA": [
+   37.7749,
+   -122.4194
+  ],
+  "Shanghai|CHN": [
+   31.2304,
+   121.4737
+  ],
+  "Siena|ITA": [
+   43.3188,
+   11.3308
+  ],
+  "Singapore|SGP": [
+   1.3521,
+   103.8198
+  ],
+  "Spring|USA": [
+   30.0799,
+   -95.4172
+  ],
+  "St Helier|JEY": [
+   49.1858,
+   -2.1068
+  ],
+  "St. Louis|USA": [
+   38.627,
+   -90.1994
+  ],
+  "St. Petersburg|USA": [
+   27.7676,
+   -82.6403
+  ],
+  "Stamford|USA": [
+   41.0534,
+   -73.5387
+  ],
+  "Stavanger|NOR": [
+   58.969,
+   5.7331
+  ],
+  "Stockholm|SWE": [
+   59.3293,
+   18.0686
+  ],
+  "Sydney|AUS": [
+   -33.8688,
+   151.2093
+  ],
+  "São Paulo|BRA": [
+   -23.5505,
+   -46.6333
+  ],
+  "Tokyo|JPN": [
+   35.6762,
+   139.6503
+  ],
+  "Toronto|CAN": [
+   43.6532,
+   -79.3832
+  ],
+  "Turin|ITA": [
+   45.0703,
+   7.6869
+  ],
+  "Utrecht|NLD": [
+   52.0907,
+   5.1214
+  ],
+  "Vienna|AUT": [
+   48.2082,
+   16.3738
+  ],
+  "Wayzata|USA": [
+   44.9741,
+   -93.5066
+  ],
+  "Westport|USA": [
+   41.1415,
+   -73.3579
+  ],
+  "Windsor|GBR": [
+   51.4817,
+   -0.6136
+  ],
+  "Zurich|CHE": [
+   47.3769,
+   8.5417
+  ]
+ }
+}

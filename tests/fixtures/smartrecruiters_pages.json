@@ -1,0 +1,2448 @@
+[
+ {
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 102,
+  "content": [
+   {
+    "id": "744000096849188",
+    "name": "Commercial Analyst 0",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849189",
+    "name": "Commercial Analyst 1",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849190",
+    "name": "Commercial Analyst 2",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849191",
+    "name": "Commercial Analyst 3",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849192",
+    "name": "Commercial Analyst 4",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849193",
+    "name": "Commercial Analyst 5",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849194",
+    "name": "Commercial Analyst 6",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849195",
+    "name": "Commercial Analyst 7",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849196",
+    "name": "Commercial Analyst 8",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849197",
+    "name": "Commercial Analyst 9",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849198",
+    "name": "Commercial Analyst 10",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849199",
+    "name": "Commercial Analyst 11",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849200",
+    "name": "Commercial Analyst 12",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849201",
+    "name": "Commercial Analyst 13",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849202",
+    "name": "Commercial Analyst 14",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849203",
+    "name": "Commercial Analyst 15",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849204",
+    "name": "Commercial Analyst 16",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849205",
+    "name": "Commercial Analyst 17",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849206",
+    "name": "Commercial Analyst 18",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849207",
+    "name": "Commercial Analyst 19",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849208",
+    "name": "Commercial Analyst 20",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849209",
+    "name": "Commercial Analyst 21",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849210",
+    "name": "Commercial Analyst 22",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849211",
+    "name": "Commercial Analyst 23",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849212",
+    "name": "Commercial Analyst 24",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849213",
+    "name": "Commercial Analyst 25",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849214",
+    "name": "Commercial Analyst 26",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849215",
+    "name": "Commercial Analyst 27",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849216",
+    "name": "Commercial Analyst 28",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849217",
+    "name": "Commercial Analyst 29",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849218",
+    "name": "Commercial Analyst 30",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849219",
+    "name": "Commercial Analyst 31",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849220",
+    "name": "Commercial Analyst 32",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849221",
+    "name": "Commercial Analyst 33",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849222",
+    "name": "Commercial Analyst 34",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849223",
+    "name": "Commercial Analyst 35",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849224",
+    "name": "Commercial Analyst 36",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849225",
+    "name": "Commercial Analyst 37",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849226",
+    "name": "Commercial Analyst 38",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849227",
+    "name": "Commercial Analyst 39",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849228",
+    "name": "Commercial Analyst 40",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849229",
+    "name": "Commercial Analyst 41",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849230",
+    "name": "Commercial Analyst 42",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849231",
+    "name": "Commercial Analyst 43",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849232",
+    "name": "Commercial Analyst 44",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849233",
+    "name": "Commercial Analyst 45",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849234",
+    "name": "Commercial Analyst 46",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849235",
+    "name": "Commercial Analyst 47",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849236",
+    "name": "Commercial Analyst 48",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849237",
+    "name": "Commercial Analyst 49",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849238",
+    "name": "Commercial Analyst 50",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849239",
+    "name": "Commercial Analyst 51",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849240",
+    "name": "Commercial Analyst 52",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849241",
+    "name": "Commercial Analyst 53",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849242",
+    "name": "Commercial Analyst 54",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849243",
+    "name": "Commercial Analyst 55",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849244",
+    "name": "Commercial Analyst 56",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849245",
+    "name": "Commercial Analyst 57",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849246",
+    "name": "Commercial Analyst 58",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849247",
+    "name": "Commercial Analyst 59",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849248",
+    "name": "Commercial Analyst 60",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849249",
+    "name": "Commercial Analyst 61",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849250",
+    "name": "Commercial Analyst 62",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849251",
+    "name": "Commercial Analyst 63",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849252",
+    "name": "Commercial Analyst 64",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849253",
+    "name": "Commercial Analyst 65",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849254",
+    "name": "Commercial Analyst 66",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849255",
+    "name": "Commercial Analyst 67",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849256",
+    "name": "Commercial Analyst 68",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849257",
+    "name": "Commercial Analyst 69",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849258",
+    "name": "Commercial Analyst 70",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849259",
+    "name": "Commercial Analyst 71",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849260",
+    "name": "Commercial Analyst 72",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849261",
+    "name": "Commercial Analyst 73",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849262",
+    "name": "Commercial Analyst 74",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849263",
+    "name": "Commercial Analyst 75",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849264",
+    "name": "Commercial Analyst 76",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849265",
+    "name": "Commercial Analyst 77",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849266",
+    "name": "Commercial Analyst 78",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849267",
+    "name": "Commercial Analyst 79",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849268",
+    "name": "Commercial Analyst 80",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849269",
+    "name": "Commercial Analyst 81",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849270",
+    "name": "Commercial Analyst 82",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849271",
+    "name": "Commercial Analyst 83",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849272",
+    "name": "Commercial Analyst 84",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849273",
+    "name": "Commercial Analyst 85",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849274",
+    "name": "Commercial Analyst 86",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849275",
+    "name": "Commercial Analyst 87",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849276",
+    "name": "Commercial Analyst 88",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849277",
+    "name": "Commercial Analyst 89",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849278",
+    "name": "Commercial Analyst 90",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849279",
+    "name": "Commercial Analyst 91",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849280",
+    "name": "Commercial Analyst 92",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849281",
+    "name": "Commercial Analyst 93",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849282",
+    "name": "Commercial Analyst 94",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849283",
+    "name": "Commercial Analyst 95",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849284",
+    "name": "Commercial Analyst 96",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849285",
+    "name": "Commercial Analyst 97",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849286",
+    "name": "Commercial Analyst 98",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096849287",
+    "name": "Commercial Analyst 99",
+    "uuid": "u",
+    "refNumber": "R",
+    "company": {
+     "identifier": "Vitol",
+     "name": "Vitol"
+    },
+    "releasedDate": "2026-12-01T10:00:00.000Z",
+    "location": {
+     "city": "London",
+     "country": "gb",
+     "remote": false
+    },
+    "department": {
+     "id": "1",
+     "label": "Trading"
+    },
+    "typeOfEmployment": {
+     "id": "permanent",
+     "label": "Full-time"
+    }
+   }
+  ]
+ },
+ {
+  "offset": 100,
+  "limit": 100,
+  "totalFound": 102,
+  "content": [
+   {
+    "id": "744000096849999",
+    "name": "Freight Trader 0",
+    "releasedDate": "2026-12-02T10:00:00.000Z",
+    "location": {
+     "city": "Geneva",
+     "country": "ch",
+     "remote": false
+    },
+    "department": {
+     "label": "Shipping"
+    },
+    "typeOfEmployment": {
+     "label": "Full-time"
+    }
+   },
+   {
+    "id": "744000096850000",
+    "name": "Freight Trader 1",
+    "releasedDate": "2026-12-02T10:00:00.000Z",
+    "location": {
+     "city": "Geneva",
+     "country": "ch",
+     "remote": false
+    },
+    "department": {
+     "label": "Shipping"
+    },
+    "typeOfEmployment": {
+     "label": "Full-time"
+    }
+   }
+  ]
+ }
+]

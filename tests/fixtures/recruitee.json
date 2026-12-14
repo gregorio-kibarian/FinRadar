@@ -1,0 +1,16 @@
+{
+ "offers": [
+  {
+   "id": 5,
+   "title": "Gas Scheduler",
+   "careers_url": "https://acme.recruitee.com/o/gas-scheduler",
+   "location": "Amsterdam, Netherlands",
+   "department": "Operations",
+   "remote": false,
+   "employment_type_code": "fulltime",
+   "published_at": "2026-12-02 10:00:00 UTC",
+   "description": "<p>Schedule gas flows</p>",
+   "requirements": "<p>Gas</p>"
+  }
+ ]
+}

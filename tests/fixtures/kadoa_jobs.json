@@ -1,0 +1,30 @@
+[
+ {
+  "firmName": "Jane Street",
+  "firmSlug": "jane-street",
+  "firmType": "proprietary",
+  "jobTitle": "Quantitative Trader",
+  "url": "https://job-boards.greenhouse.io/janestreet/jobs/8631912002"
+ },
+ {
+  "firmName": "Jane Street",
+  "firmSlug": "jane-street",
+  "firmType": "proprietary",
+  "jobTitle": "Software Engineer",
+  "url": "https://job-boards.greenhouse.io/janestreet/jobs/8631912003"
+ },
+ {
+  "firmName": "Citadel",
+  "firmSlug": "citadel",
+  "firmType": "hedge_fund",
+  "jobTitle": "Quantitative Researcher",
+  "url": "https://www.citadel.com/careers/details/quantitative-researcher/"
+ },
+ {
+  "firmName": "BlackRock",
+  "firmSlug": "blackrock",
+  "firmType": "asset_manager",
+  "jobTitle": "Quant",
+  "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY/Quant_R1"
+ }
+]

@@ -1,0 +1,180 @@
+"""Weekly: re-read the public company lists and add the companies that are new on them.
+
+For every live source in config/sources.json (Wikipedia lists for investment
+banking, the Kadoa and Northwestern FinTech lists for quant firms, the
+TradingInterview directory for commodity traders):
+
+  - an entry that matches a tracked company (same Wikipedia article, website
+    domain, name or alias) records the source on that company, and fills its
+    website / ATS when the list shows them and they are still missing;
+  - an entry that matches nothing is added as a new company, tagged "New" on the
+    site for 30 days. Its HQ, founding year and website come from the next steps
+    (enrich_wikidata.py), its careers page and ATS from find_careers.py / probe_ats.py;
+  - names listed in config/ignore.json are never added (deliberate exclusions);
+  - companies that disappear from a list are only reported, never deleted.
+
+A list that suddenly parses to far fewer entries than last time (layout change,
+partial page) is skipped for this run.
+
+Usage: python3 scripts/discover_companies.py [--dry-run] [--only SOURCE]
+"""
+import sys
+
+from ats import readable, verify
+from common import (CONFIG, DATA, append_run, host_of, load_companies, load_json, name_key, now_iso,
+                    reg_domain, save_companies, save_json, sectors, slugify, today)
+from places import approx_from_text, place
+from sources import read_source, source_config
+
+MIN_SHARE = 0.6  # a list that shrinks below 60% of its last size is treated as a parse failure
+
+
+class Index:
+    def __init__(self, companies):
+        self.by_wiki, self.by_domain, self.by_name = {}, {}, {}
+        for c in companies:
+            self.add(c)
+
+    def add(self, c):
+        if c.get("wikipedia"):
+            self.by_wiki.setdefault(c["wikipedia"].replace(" ", "_").lower(), c)
+        for w in c.get("website_aliases", []) + ([c["website"]] if c.get("website") else []):
+            d = reg_domain(w)
+            if d:
+                self.by_domain.setdefault(d, c)
+        for n in [c["name"]] + c.get("aliases", []):
+            k = name_key(n)
+            if len(k) >= 2:
+                self.by_name.setdefault(k, c)
+
+    def match(self, e):
+        if e.get("wikipedia"):
+            c = self.by_wiki.get(e["wikipedia"].replace(" ", "_").lower())
+            if c:
+                return c
+        if e.get("website"):
+            c = self.by_domain.get(reg_domain(e["website"]))
+            if c:
+                return c
+        for n in [e["name"]] + e.get("aliases", []):
+            c = self.by_name.get(name_key(n))
+            if c:
+                return c
+        return None
+
+
+def unique_id(base: str, ids: set) -> str:
+    cid = base or "company"
+    n = 2
+    while cid in ids:
+        cid = f"{base}-{n}"
+        n += 1
+    ids.add(cid)
+    return cid
+
+
+def first_board(evidence, check=True):
+    """The first readable board among the evidence that answers (private boards skipped)."""
+    for ats, token in evidence:
+        if not readable(ats, token) or "private" in token.lower():
+            continue
+        n = verify(ats, token) if check else 0
+        if n is not None:
+            return {"type": ats, "token": token}, n
+    return None, 0
+
+
+def main():
+    dry = "--dry-run" in sys.argv
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
+    companies = load_companies()
+    ids = {c["id"] for c in companies}
+    index = Index(companies)
+    ignore = load_json(CONFIG / "ignore.json", {})
+    state = load_json(DATA / "sources_state.json", {})
+    stats = {"sources_ok": 0, "sources_failed": {}, "new": [], "gone": {}, "boards_added": []}
+
+    for key, cfg in source_config().items():
+        if not cfg.get("live") or (only and key != only):
+            continue
+        try:
+            entries = read_source(key)
+        except Exception as e:  # network, layout: never fatal
+            stats["sources_failed"][key] = f"{type(e).__name__}: {e}"[:200]
+            print(f"! {key}: {e}", flush=True)
+            continue
+        last = state.get(key, {}).get("count", 0)
+        if not entries or (last and len(entries) < MIN_SHARE * last):
+            stats["sources_failed"][key] = f"parsed {len(entries)} entries vs {last} last time: skipped"
+            print(f"! {key}: parsed {len(entries)} entries vs {last} last time, skipping", flush=True)
+            continue
+        stats["sources_ok"] += 1
+        sector = cfg["sector"]
+        skip = {name_key(n) for n in ignore.get(key, {})}
+        seen_ids = set()
+        print(f"{key}: {len(entries)} entries", flush=True)
+        for e in entries:
+            if name_key(e["name"]) in skip:
+                continue
+            c = index.match(e)
+            if c is None:
+                cid = unique_id(slugify(e["name"]), ids)
+                # big diversified employers (banks, oil majors, asset managers...) only show the roles
+                # relevant to the sector; specialists show all their roles
+                diversified = e.get("diversified") or e["category"] in sectors()["sectors"][sector].get(
+                    "diversified_categories", [])
+                c = {"id": cid, "name": e["name"], "sectors": {sector: e["category"]},
+                     "role_filter": "sector" if diversified else "all",
+                     "status": "active", "website": e.get("website"), "wikipedia": e.get("wikipedia"),
+                     "aliases": sorted({a for a in e.get("aliases", []) if a and a != e["name"]}),
+                     "sources": [], "added_at": today(), "city": None, "country": None,
+                     "careers_url": e.get("careers_url"), "ats": None, "careers_status": None}
+                board, n = first_board(e.get("evidence", []), check=not dry)
+                if board:
+                    c.update(ats={**board, "found_by": f"source:{key}"}, careers_status="ats",
+                             open_jobs_at_detection=n)
+                if e.get("location"):
+                    approx_from_text(c, [e["location"]])
+                place(c)
+                companies.append(c)
+                index.add(c)
+                stats["new"].append(f"{c['name']} ({sector}/{e['category']})")
+                print(f"  + NEW {c['name']} · {sector}/{e['category']}"
+                      f"{' · ' + c['ats']['type'] + '/' + c['ats']['token'] if c.get('ats') else ''}", flush=True)
+            else:
+                if sector not in c.setdefault("sectors", {}):
+                    # listed in a new sector: keep it, but only show relevant roles there
+                    c["sectors"][sector] = e["category"]
+                if not c.get("website") and e.get("website"):
+                    c["website"] = e["website"]
+                if not c.get("careers_url") and e.get("careers_url") and host_of(e["careers_url"]) != host_of(c.get("website")):
+                    c["careers_url"] = e["careers_url"]
+                if not c.get("ats") and e.get("evidence"):
+                    board, n = first_board(e["evidence"], check=not dry)
+                    if board:
+                        c.update(ats={**board, "found_by": f"source:{key}"}, careers_status="ats",
+                                 open_jobs_at_detection=n)
+                        stats["boards_added"].append(f"{c['name']}: {board['type']}/{board['token']}")
+                if not (c.get("city") or c.get("country")) and e.get("location"):
+                    approx_from_text(c, [e["location"]])
+            if key not in c.setdefault("sources", []):
+                c["sources"].append(key)
+            seen_ids.add(c["id"])
+
+        gone = sorted(c["name"] for c in companies if key in c.get("sources", []) and c["id"] not in seen_ids)
+        if gone:
+            stats["gone"][key] = gone
+            print(f"  no longer listed: {', '.join(gone)}", flush=True)
+        state[key] = {"count": len(entries), "checked_at": now_iso()}
+
+    print(f"Done: {stats['sources_ok']} sources read, {len(stats['new'])} new companies, "
+          f"{len(stats['boards_added'])} boards from source evidence")
+    if dry:
+        return
+    save_companies(companies)
+    save_json(DATA / "sources_state.json", state)
+    append_run({"at": now_iso(), "kind": "discover", **stats})
+
+
+if __name__ == "__main__":
+    main()

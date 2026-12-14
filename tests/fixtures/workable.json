@@ -1,0 +1,20 @@
+{
+ "name": "Acme",
+ "jobs": [
+  {
+   "title": "Commodity Analyst",
+   "shortcode": "ABC123",
+   "code": "",
+   "employment_type": "Full-time",
+   "telecommuting": false,
+   "department": "Research",
+   "url": "https://apply.workable.com/j/ABC123",
+   "shortlink": "https://apply.workable.com/j/ABC123",
+   "published_on": "2026-12-01",
+   "city": "London",
+   "state": "England",
+   "country": "United Kingdom",
+   "description": "<p>Analyse markets</p>"
+  }
+ ]
+}

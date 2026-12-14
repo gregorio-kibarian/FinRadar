@@ -1,0 +1,123 @@
+{
+ "_note": "Public lists the company universe comes from (the equivalent of NeuroRadar's Neurofounders start-up map). discover_companies.py re-reads the 'live' ones every week: entries that match no tracked company are added (tagged New for 30 days); companies that disappear from a list are only reported. 'static' sources were read once when the universe was built and are kept as provenance.",
+ "sources": {
+  "wikipedia-list-of-investment-banks": {
+   "sector": "ib",
+   "kind": "wikipedia",
+   "live": true,
+   "label": "Wikipedia: List of investment banks",
+   "url": "https://en.wikipedia.org/wiki/List_of_investment_banks",
+   "page": "List_of_investment_banks",
+   "sections": [
+    {
+     "match": "conglomerat|affiliat",
+     "category": "regional"
+    },
+    {
+     "match": "boutique|advisory|capital markets firms",
+     "category": "advisory"
+    },
+    {
+     "match": "independent|middle.market|private placement",
+     "category": "boutique"
+    },
+    {
+     "match": "",
+     "category": "global"
+    }
+   ],
+   "skip_sections": "defunct|former|acquired|merged|liquidat|histor|see also|references|notes|external links|further reading|bibliography"
+  },
+  "wikipedia-boutique-investment-bank": {
+   "sector": "ib",
+   "kind": "wikipedia",
+   "live": true,
+   "label": "Wikipedia: Boutique investment bank",
+   "url": "https://en.wikipedia.org/wiki/Boutique_investment_bank",
+   "page": "Boutique_investment_bank",
+   "sections": [
+    {
+     "match": "large|elite",
+     "category": "elite"
+    },
+    {
+     "match": "",
+     "category": "boutique"
+    }
+   ],
+   "skip_sections": "defunct|former|see also|references|notes|external links|further reading"
+  },
+  "kadoa-quant-jobs": {
+   "sector": "quant",
+   "kind": "kadoa",
+   "live": true,
+   "label": "Kadoa Quant Jobs (github.com/kadoa-org/quant-jobs, MIT)",
+   "url": "https://github.com/kadoa-org/quant-jobs",
+   "data_url": "https://raw.githubusercontent.com/kadoa-org/quant-jobs/HEAD/public/data/jobs.json",
+   "types": {
+    "proprietary": "prop",
+    "hedge_fund": "hedge_fund",
+    "asset_manager": "asset_manager",
+    "private_equity": "other",
+    "sovereign_fund": "other",
+    "crypto": "crypto"
+   },
+   "diversified_types": [
+    "asset_manager",
+    "private_equity",
+    "sovereign_fund"
+   ]
+  },
+  "nu-fintech-quant-internships": {
+   "sector": "quant",
+   "kind": "github_yaml_dir",
+   "live": true,
+   "label": "Northwestern FinTech: Quant Internships (github.com/northwesternfintech)",
+   "url": "https://github.com/northwesternfintech/2027QuantInternships",
+   "api_url": "https://api.github.com/repos/northwesternfintech/2027QuantInternships/contents/data",
+   "default_category": "prop",
+   "github_org": "northwesternfintech",
+   "repo_pattern": "^(\\d{4})QuantInternships$",
+   "path": "data"
+  },
+  "tradinginterview-energy-commodity-firms": {
+   "sector": "commodities",
+   "kind": "directory_links",
+   "live": true,
+   "label": "TradingInterview: Energy & Commodity Trading Firms directory",
+   "url": "https://www.tradinginterview.com/overview-of-energy-commodity-trading-firms/",
+   "start_marker": "Directory of energy",
+   "end_marker": "What is an Energy",
+   "internal_company_path": "/company/",
+   "default_category": "trading_house"
+  },
+  "fia-ptg": {
+   "sector": "quant",
+   "kind": "static",
+   "live": false,
+   "label": "FIA Principal Traders Group members",
+   "url": "https://www.fia.org/fia/articles/membership"
+  },
+  "fia-epta": {
+   "sector": "quant",
+   "kind": "static",
+   "live": false,
+   "label": "FIA European Principal Traders Association members",
+   "url": "https://fia.org/epta/articles/fia-epta-membership"
+  },
+  "quantt-directory": {
+   "sector": "quant",
+   "kind": "static",
+   "live": false,
+   "label": "quantt.co.uk quant firms directory (firm type labels)",
+   "url": "https://www.quantt.co.uk/quant-firms"
+  },
+  "curated": {
+   "sector": "",
+   "kind": "static",
+   "live": false,
+   "label": "Added by hand to FinRadar",
+   "url": ""
+  }
+ }
+}

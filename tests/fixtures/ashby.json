@@ -1,0 +1,25 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "x1",
+   "title": "Quant Researcher",
+   "jobUrl": "https://jobs.ashbyhq.com/acme/x1",
+   "location": "Remote",
+   "department": "Research",
+   "team": "Alpha",
+   "isRemote": true,
+   "employmentType": "FullTime",
+   "publishedAt": "2026-12-01T00:00:00.000+00:00",
+   "descriptionPlain": "Research.",
+   "isListed": true
+  },
+  {
+   "id": "x2",
+   "title": "Hidden role",
+   "jobUrl": "https://jobs.ashbyhq.com/acme/x2",
+   "location": "London",
+   "isListed": false
+  }
+ ]
+}

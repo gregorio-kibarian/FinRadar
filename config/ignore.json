@@ -1,0 +1,9 @@
+{
+ "_note": "Names on a source list that are deliberately not added to the radar, with the reason. discover_companies.py skips them.",
+ "tradinginterview-energy-commodity-firms": {
+  "Litasco (Lukoil)": "Under US sanctions since 2025; its Geneva trading office was wound down."
+ },
+ "nu-fintech-quant-internships": {
+  "Quantic": "The list links it to another firm's (Walleye Capital's) student board; not a separate employer we can verify."
+ }
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "a1b2",
+  "text": "Power Trader",
+  "hostedUrl": "https://jobs.eu.lever.co/acme/a1b2",
+  "applyUrl": "https://jobs.eu.lever.co/acme/a1b2/apply",
+  "categories": {
+   "location": "London",
+   "team": "Trading",
+   "commitment": "Full-time"
+  },
+  "workplaceType": "hybrid",
+  "createdAt": 1796904000000,
+  "descriptionPlain": "Trade power.",
+  "lists": [
+   {
+    "text": "Requirements",
+    "content": "<li>Experience</li>"
+   }
+  ],
+  "additionalPlain": "Benefits"
+ }
+]

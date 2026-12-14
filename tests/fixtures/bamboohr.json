@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "totalCount": 1
+ },
+ "result": [
+  {
+   "id": "42",
+   "jobOpeningName": "Commodities Trader",
+   "departmentId": "1",
+   "departmentLabel": "Trading",
+   "employmentStatusLabel": "Full-Time",
+   "location": {
+    "city": "Houston",
+    "state": "Texas"
+   },
+   "isRemote": null
+  }
+ ]
+}

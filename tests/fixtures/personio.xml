@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workzag-jobs>
+  <position>
+    <id>1001</id>
+    <subcompany>Acme Energy</subcompany>
+    <office>Hamburg</office>
+    <department>Trading</department>
+    <name>Energy Trader</name>
+    <jobDescriptions>
+      <jobDescription><name>Your tasks</name><value><![CDATA[<p>Trade power and gas</p>]]></value></jobDescription>
+    </jobDescriptions>
+    <employmentType>permanent</employmentType>
+    <schedule>full-time</schedule>
+    <createdAt>2026-12-01T10:00:00+00:00</createdAt>
+  </position>
+</workzag-jobs>
