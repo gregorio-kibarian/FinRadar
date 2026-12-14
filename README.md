@@ -54,7 +54,7 @@ A board that fails goes into the company's `ats_rejected` list with the reason a
 
 ## Set up (once)
 
-1. Settings > Pages: deploy from the `main` branch, folder `/ (root)`. The site is then live at `https://gregorio-kibarian.github.io/finradar/`.
+1. Settings > Pages: deploy from the `main` branch, folder `/ (root)`. The site is then live at `https://gregorio-kibarian.github.io/FinRadar/`.
 2. If a run cannot push its data commit: Settings > Actions > General > Workflow permissions > "Read and write permissions".
 3. Optional, for careers pages without a readable job board: add a repository secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`, runs on a Claude subscription) or `ANTHROPIC_API_KEY` (API, billed per token). Without either, those steps are skipped and everything else runs.
 
