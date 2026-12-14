@@ -14,7 +14,6 @@ Three views for each sector:
 
 Links like `#quant/jobs`, `#commodities/company/vitol` or `#ib/city/London|GBR` open a view directly.
 
-Built after [NeuroRadar](https://ettomagni.github.io/neuroradar/) by ettomagni, with the same method applied to finance. The code here is written from scratch.
 
 ## How the data is made
 
