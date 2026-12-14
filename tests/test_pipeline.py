@@ -137,7 +137,7 @@ class FetcherTest(unittest.TestCase):
     def test_greenhouse_eu_host(self):
         with mock.patch.object(ats, "fetch_json", return_value=(200, {"jobs": []})) as m:
             ats.greenhouse("eu:mangroup")
-        self.assertTrue(m.call_args[0][0].startswith("https://boards-api.eu.greenhouse.io/v1/boards/mangroup/"))
+        self.assertTrue(m.call_args[0][0].startswith("https://boards-api.greenhouse.io/v1/boards/mangroup/"))
 
     def test_http_error_raises(self):
         for name in ("greenhouse", "lever", "ashby", "workable", "recruitee", "smartrecruiters", "bamboohr", "breezy",
@@ -637,6 +637,27 @@ class ProbeTest(unittest.TestCase):
         self.assertEqual((c["ats"]["type"], c["ats"]["found_by"]), ("lever", "probe"))
         self.assertEqual(c["ats_rejected"][0]["token"], "flowtraders")
         self.assertEqual(boards.rejected_keys(c), {"greenhouse/flowtraders"})
+
+    def test_probe_records_eu_greenhouse_boards(self):
+        import probe_ats
+        c = {"id": "winton-group", "name": "Winton Group", "aliases": [], "website": "https://www.winton.com",
+             "sectors": {"quant": "hedge_fund"}, "role_filter": "all"}
+        good = [ats._job("greenhouse", i, "Quantitative Researcher", f"https://job-boards.eu.greenhouse.io/winton/jobs/{i}",
+                         description="At Winton Group we build systematic trading strategies." + FILLER) for i in range(4)]
+        calls = []
+
+        def fetchers(name):
+            def f(token):
+                calls.append((name, token))
+                if name == "greenhouse" and token == "winton":
+                    return good
+                raise RuntimeError(f"{name}: HTTP 404")
+            return f
+        with mock.patch.dict(probe_ats.FETCHERS, {n: fetchers(n) for n in ("greenhouse", "ashby", "lever")}):
+            tally = probe_ats.probe(c)
+        self.assertEqual(tally["accept"], 1)
+        self.assertEqual((c["ats"]["type"], c["ats"]["token"]), ("greenhouse", "eu:winton"))
+        self.assertFalse([t for n, t in calls if n == "greenhouse" and t.startswith("eu:")])   # one call per token
 
 
 # ------------------------------------------------------------------ job locations -> cities

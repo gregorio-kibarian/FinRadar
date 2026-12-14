@@ -57,18 +57,26 @@ def tokens_for(c: dict) -> list[str]:
 
 
 def candidates(c: dict) -> list[tuple[str, str]]:
+    # one Greenhouse call covers US and EU boards (the API is the same); Lever has an EU API of its own
     out = []
     for token in tokens_for(c):
-        out += [("greenhouse", token), ("greenhouse", f"eu:{token}"), ("ashby", token), ("lever", token),
-                ("lever", f"eu:{token}")]
+        out += [("greenhouse", token), ("ashby", token), ("lever", token), ("lever", f"eu:{token}")]
     return out
+
+
+def eu_greenhouse(tok: str, jobs: list) -> str:
+    """A Greenhouse board whose postings live on job-boards.eu.greenhouse.io is recorded as eu:token."""
+    if any("://job-boards.eu.greenhouse.io/" in (j.get("url") or "") for j in jobs):
+        return f"eu:{tok}"
+    return tok
 
 
 def probe(c: dict) -> Counter:
     """Judge every candidate board that has postings; stop at the first accepted one."""
     tally = Counter()
     for ats, tok in candidates(c):
-        if f"{ats}/{tok}" in boards.known_keys(c):
+        known = boards.known_keys(c)
+        if f"{ats}/{tok}" in known or (ats == "greenhouse" and f"greenhouse/eu:{tok}" in known):
             continue
         try:
             jobs = FETCHERS[ats](tok)
@@ -76,6 +84,8 @@ def probe(c: dict) -> Counter:
             continue
         if not jobs:
             continue
+        if ats == "greenhouse":
+            tok = eu_greenhouse(tok, jobs)
         verdict, why = boards.assess(c, ats, tok, jobs, strict=True)
         if verdict == "pending":
             continue

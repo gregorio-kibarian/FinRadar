@@ -877,7 +877,7 @@ function openAbout() {
     <h3>Sources</h3>
     <ul>${src.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("")}
       <li><a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> for founding years, headquarters and sizes</li></ul>
-    <p class="fine">Geocoding © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Country shapes from Natural Earth. Built after <a href="https://ettomagni.github.io/neuroradar/" target="_blank" rel="noopener">NeuroRadar</a>. Every role links to the company's own posting.</p>`;
+    <p class="fine">Geocoding © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Country shapes from Natural Earth. Every role links to the company's own posting.</p>`;
   $("about").showModal();
   renderLoop();
   $("aboutBody").focus();

@@ -203,10 +203,10 @@ def _mode(value) -> str | None:
 
 # --------------------------------------------------------------- fetchers
 def greenhouse(token):
-    eu = token.startswith("eu:")
-    slug = token[3:] if eu else token
-    host = "boards-api.eu.greenhouse.io" if eu else "boards-api.greenhouse.io"
-    s, d = fetch_json(f"https://{host}/v1/boards/{slug}/jobs?content=true")
+    # EU-hosted boards (pages on job-boards.eu.greenhouse.io) are served by the same Job Board API:
+    # there is no boards-api.eu.greenhouse.io
+    slug = token[3:] if token.startswith("eu:") else token
+    s, d = fetch_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
     d = _need(s, d, "greenhouse")
     if not isinstance(d.get("jobs"), list):
         raise RuntimeError("greenhouse: unexpected answer")
