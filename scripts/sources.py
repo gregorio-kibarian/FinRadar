@@ -166,6 +166,8 @@ def parse_company_yaml(text: str, cfg: dict, source: str = "") -> dict | None:
     if not name:
         return None
     website = _yaml_scalar(text, "website")
+    if website and not re.match(r"^https?://", website, re.I):
+        website = "https://" + website.lstrip("/")
     urls = re.findall(r'url:\s*"?(https?://[^"\s]+)"?', text)
     boards = Counter(a for u in urls + ([website] if website else []) for a in detect_all(u))
     host = host_of(website)

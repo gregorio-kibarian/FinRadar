@@ -18,7 +18,7 @@ import sys
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from common import append_run, fetch_json, load_companies, name_key, now_iso, reg_domain, save_companies
+from common import append_run, fetch_json, geo, load_companies, name_key, now_iso, reg_domain, safe_url, save_companies
 from places import place, save_geocode_cache
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
@@ -233,6 +233,8 @@ def main():
         hq = places.get(it["hq_item"]) or {}
         country = places.get(it["country_item"]) or places.get(hq.get("country_item")) or {}
         hq_country = places.get(hq.get("country_item")) or country
+        if hq_country.get("iso3") not in geo()["countries"]:   # only countries the site can name and draw
+            hq_country = {}
         wd = {"qid": qid, "label": it["label"], "description": it["description"], "founded": it["founded"],
               "hq": hq.get("label"), "hq_country": hq_country.get("iso3"), "hq_coords": hq.get("coords"),
               "website": it["website"], "employees": it.get("employees"), "employees_as_of": it.get("employees_as_of"),
@@ -256,7 +258,7 @@ def main():
         # fill what the curated record leaves empty
         if not c.get("founded") and it["founded"]:
             c["founded"] = it["founded"]
-        if not c.get("website") and it["website"]:
+        if not c.get("website") and safe_url(it["website"]):
             c["website"] = it["website"]
         hq_is_city = bool(hq.get("label")) and len(hq["label"]) <= 40 and not any(ch.isdigit() for ch in hq["label"])
         if not c.get("city") and not c.get("country") and hq_country.get("iso3"):

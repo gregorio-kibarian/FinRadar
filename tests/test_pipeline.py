@@ -553,28 +553,54 @@ class BuildSeedTest(unittest.TestCase):
             shutil.rmtree(tmp)
 
 
-# ------------------------------------------------------------------ data files shipped with the site
-class DataFilesTest(unittest.TestCase):
-    def test_companies_valid(self):
-        companies = json.loads((ROOT / "data" / "companies.json").read_text())
+# ------------------------------------------------------------------ curated seed and config
+class SeedAndConfigTest(unittest.TestCase):
+    """The hand-curated seed must be consistent with the config (the pipeline's own output is
+    sanitised where it is written, so a surprising answer from a website never blocks the daily run)."""
+
+    def test_seed_valid(self):
+        seed = json.loads((ROOT / "seed" / "companies.json").read_text())
         cfg = json.loads((ROOT / "config" / "sectors.json").read_text())
         geo = json.loads((ROOT / "config" / "geo.json").read_text())
-        ids = [c["id"] for c in companies]
+        ids = [c["id"] for c in seed]
         self.assertEqual(len(ids), len(set(ids)), "duplicate company ids")
-        for c in companies:
+        for c in seed:
             with self.subTest(c["id"]):
                 self.assertTrue(c["sectors"])
                 for s, cat in c["sectors"].items():
                     self.assertIn(cat, cfg["sectors"][s]["categories"])
                 if c.get("country"):
                     self.assertIn(c["country"], geo["countries"])
-                if c.get("ats"):
-                    self.assertTrue(c["ats"]["type"] and c["ats"]["token"])
-                    if c.get("careers_status") == "ats":
-                        self.assertTrue(ats.readable(c["ats"]["type"], c["ats"]["token"]))
+                if c.get("city"):
+                    self.assertIn(f"{c['city']}|{c['country']}", geo["cities"])
+                for b in [c.get("ats")] + c.get("ats_extra", []):
+                    if b:
+                        self.assertIn(b["type"], ats.LABELS)
+                        self.assertTrue(b["token"])
                 for u in (c.get("website"), c.get("careers_url")):
                     if u:
-                        self.assertRegex(u, r"^https?://")
+                        self.assertRegex(u, r"^https://")
+
+    def test_map_countries_have_names(self):
+        geo = json.loads((ROOT / "config" / "geo.json").read_text())
+        shapes = json.loads((ROOT / "data" / "countries.geojson").read_text())
+        for f in shapes["features"]:
+            self.assertIn(f["properties"]["a3"], geo["countries"])
+
+    def test_sources_and_categories(self):
+        cfg = json.loads((ROOT / "config" / "sectors.json").read_text())
+        for key, src in sources.source_config().items():
+            with self.subTest(key):
+                if src.get("live"):
+                    self.assertIn(src["kind"], sources.READERS)
+                    self.assertIn(src["sector"], cfg["sectors"])
+                    cats = cfg["sectors"][src["sector"]]["categories"]
+                    for rule in src.get("sections", []):
+                        self.assertIn(rule["category"], cats)
+                    for v in src.get("types", {}).values():
+                        self.assertIn(v, cats)
+                    if src.get("default_category"):
+                        self.assertIn(src["default_category"], cats)
 
 
 if __name__ == "__main__":

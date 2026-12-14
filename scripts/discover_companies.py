@@ -22,7 +22,7 @@ import sys
 
 from ats import readable, verify
 from common import (CONFIG, DATA, append_run, host_of, load_companies, load_json, name_key, now_iso,
-                    reg_domain, save_companies, save_json, sectors, slugify, today)
+                    reg_domain, safe_url, save_companies, save_json, sectors, slugify, today)
 from places import approx_from_text, place
 from sources import read_source, source_config
 
@@ -116,6 +116,7 @@ def main():
         for e in entries:
             if name_key(e["name"]) in skip:
                 continue
+            e["website"], e["careers_url"] = safe_url(e.get("website")), safe_url(e.get("careers_url"))
             c = index.match(e)
             if c is None:
                 cid = unique_id(slugify(e["name"]), ids)
