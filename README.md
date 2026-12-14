@@ -41,7 +41,7 @@ Everything runs in GitHub Actions (`.github/workflows/daily.yml`) and is committ
 ## Set up (once)
 
 1. Settings > Pages: deploy from the `main` branch, folder `/ (root)`. The site is then live at `https://<user>.github.io/finradar/`.
-2. Settings > Actions > General: "Read and write permissions" for the workflow token, if your account defaults to read-only.
+2. If a run cannot push its data commit: Settings > Actions > General > Workflow permissions > "Read and write permissions".
 3. Optional, for careers pages without a readable job board: add a repository secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`, runs on a Claude subscription) or `ANTHROPIC_API_KEY` (API, billed per token). Without either, those steps are skipped and everything else runs.
 
 The workflow runs on its own every day. To run it now: Actions > FinRadar daily update > Run workflow.

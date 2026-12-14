@@ -176,7 +176,6 @@ def main():
                     "family": cls["family"], "seniority": cls["seniority"], "commodity": cls["commodity"],
                     "sectors": secs,
                     "first_seen_at": old["first_seen_at"] if old else now_s,
-                    "last_seen_at": now_s,
                     "baseline": old.get("baseline", False) if old else first_time,
                 })
 
