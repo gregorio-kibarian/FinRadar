@@ -451,7 +451,7 @@ def oracle(token):
         url = (f"https://{host}/hcmRestApi/resources/{version}/recruitingCEJobRequisitions"
                f"?onlyData=true&expand=requisitionList.secondaryLocations"
                f"&finder=findReqs;siteNumber={site},limit={ORACLE_PAGE},offset={offset},sortBy=POSTING_DATES_DESC")
-        s, d = fetch_json(url)
+        s, d = fetch_json(url, ua=BROWSER_UA)   # the endpoint behind the careers site, as a browser calls it
         if s == 404 and version == "latest" and offset == 0:
             version = "11.13.18.05"   # older pods do not alias "latest"
             continue
@@ -493,7 +493,8 @@ def eightfold(token):
     tenant, domain = token.split("|")
     out, seen, start = [], set(), 0
     while True:
-        s, d = fetch_json(f"https://{tenant}.eightfold.ai/api/apply/v2/jobs?domain={domain}&start={start}&num=10")
+        s, d = fetch_json(f"https://{tenant}.eightfold.ai/api/apply/v2/jobs?domain={domain}&start={start}&num=10",
+                          ua=BROWSER_UA)
         d = _need(s, d, "eightfold")
         positions = d.get("positions")
         if not isinstance(positions, list):

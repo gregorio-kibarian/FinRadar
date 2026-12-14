@@ -516,6 +516,13 @@ function coverageText(c) {
   return "Careers page not checked yet: the weekly run will look for it.";
 }
 
+function emptyRolesText(c) {
+  if (c.careers_status !== "ats" || !c.ats) return coverageText(c);
+  const label = ATS_LABEL[c.ats.type] || c.ats.type;
+  if (!state.runs.some((r) => r.kind === "jobs")) return `Roles will be read every day from ${label}: the first reading has not run yet.`;
+  return `No ${sectorCfg().label.toLowerCase()} roles open on its ${label} board today.`;
+}
+
 function linksHtml(c, withProfile) {
   const site = safeUrl(c.website), careers = safeUrl(c.careers_url), board = boardLink(c);
   const wiki = c.wikipedia ? `https://en.wikipedia.org/wiki/${encodeURIComponent(c.wikipedia)}` : null;
@@ -574,7 +581,7 @@ function companyCard(c) {
     <h3>Open roles${jobs.length ? `, ${jobs.length}` : ""}</h3>
     ${jobs.length ? `<ul class="roles">${jobs.slice(0, 6).map((j) => roleRow(j)).join("")}</ul>` +
       (jobs.length > 6 ? `<button class="link" data-all>See all ${jobs.length} roles</button>` : "")
-      : `<p class="placeholder">${esc(coverageText(c))}</p>`}
+      : `<p class="placeholder">${esc(emptyRolesText(c))}</p>`}
     ${locationNote(c)}`;
 }
 
@@ -608,7 +615,7 @@ function openProfile(c) {
     <div class="pf-grid">
       <div>
         <h3>Open roles${jobs.length ? `, ${jobs.length}` : ""}</h3>
-        ${jobs.length ? `<ul class="roles">${jobs.map((j) => roleRow(j)).join("")}</ul>` : `<p class="placeholder">${esc(coverageText(c))}</p>`}
+        ${jobs.length ? `<ul class="roles">${jobs.map((j) => roleRow(j)).join("")}</ul>` : `<p class="placeholder">${esc(emptyRolesText(c))}</p>`}
         ${closed.length ? `<h3>Closed in the last ${CLOSED_WINDOW_D} days, ${closed.length}</h3><ul class="roles">${closed.map((j) => roleRow(j, true)).join("")}</ul>` : ""}
       </div>
       <aside>
