@@ -289,6 +289,33 @@ class SourcesTest(unittest.TestCase):
         self.assertNotIn("Lehman_Brothers", names)          # defunct section skipped
         self.assertNotIn("New_York_City", names)            # second link of a table row ignored
         self.assertNotIn("London_Stock_Exchange_Group", names)  # prose links ignored
+        self.assertEqual(names["Goldman_Sachs"]["category"], "global")
+
+    def test_wikitext_defunct_tables_and_rows(self):
+        cfg = {"sections": [{"match": "", "category": "global"}], "skip_sections": "see also"}
+        page = ("== Firms ==\n{| class=wikitable\n! Firm !! Country\n|-\n| [[Jefferies Group|Jefferies]] || [[United States]]\n"
+                "|-\n| [[Old Bank]] || acquired by [[Jefferies Group]] in 1999\n|}\n"
+                "== Former firms ==\n{| class=wikitable\n! Firm !! Fate\n|-\n| [[Drexel Burnham Lambert]]\n| Bankrupt 1990\n|}\n"
+                "* [[Kidder, Peabody & Co.]] (merged into [[PaineWebber]])\n* [[Houlihan Lokey]]\n")
+        out = sources.parse_wikitext(page, cfg, "w")
+        self.assertEqual([e["name"] for e in out], ["Jefferies", "Houlihan Lokey"])
+
+    def test_wikitext_after_marker(self):
+        cfg = sources.source_config()["wikipedia-boutique-investment-bank"]
+        page = ("A boutique investment bank is a [[Investment banking|investment bank]]. Large boutique firms "
+                "include [[Evercore]] and [[Lazard]].\n"
+                "Boutique investment banks may be engaged in providing one or more of the following services:\n"
+                "* Connecting clients. [[Mergers and acquisitions|Mergers and Acquisitions]] [[Underwriting]]\n"
+                "* Capital raising (e.g. [[private equity]] deals)\n"
+                "The following is a partial list of notable boutique investment banks:\n"
+                "{{div col|colwidth=20em}}\n* [[Allen & Company]]\n* [[Centerview Partners]]\n{{div col end}}\n"
+                "[[Ducera Partners]] [[Evercore]]\n"
+                "== References ==\n* [[Some Journal]]\n")
+        out = sources.parse_wikitext(page, cfg, "b")
+        self.assertEqual([e["name"] for e in out], ["Allen & Company", "Centerview Partners", "Ducera Partners", "Evercore"])
+        self.assertTrue(all(e["category"] == "boutique" for e in out))
+        # without the marker the page yields nothing rather than services
+        self.assertEqual(sources.parse_wikitext(page.replace("partial list of notable", "few"), cfg, "b"), [])
 
     def test_kadoa(self):
         cfg = sources.source_config()["kadoa-quant-jobs"]

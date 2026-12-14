@@ -45,7 +45,9 @@
      "category": "boutique"
     }
    ],
-   "skip_sections": "defunct|former|see also|references|notes|external links|further reading"
+   "skip_sections": "defunct|former|acquired|merged|liquidat|histor|see also|references|notes|external links|further reading|bibliography",
+   "start_after": "list of notable boutique investment banks|notable boutique (investment )?banks",
+   "stop_at": "^(references|see also|notes|external links|further reading)$"
   },
   "kadoa-quant-jobs": {
    "sector": "quant",

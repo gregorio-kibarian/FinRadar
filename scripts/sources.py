@@ -42,60 +42,113 @@ def _places() -> set[str]:
     return names
 
 
+# Links to finance concepts rather than firms (a "services" list on a page about banks).
+CONCEPT = re.compile(r"^(investment bank(ing)?|mergers?( and acquisitions)?|m&a|underwriting|initial public offering|"
+                     r"ipo|private equity|venture capital|hedge funds?|asset management|wealth management|banks?|"
+                     r"financial services|stocks?|bonds?|securit(y|ies)|corporate finance|capital markets?|equity|"
+                     r"debt|derivatives?|commercial bank(ing)?|universal bank|bulge bracket|boutique investment bank|"
+                     r"middle[- ]market|league tables?|restructuring|leveraged buyout|fairness opinion|"
+                     r"capital raising|private placement|sales and trading|financial advisor)$", re.I)
+
+
+# A row or a table about firms that no longer exist ("Fate" column, "acquired by ...").
+DEFUNCT = re.compile(r"\b(defunct|bankrupt\w*|liquidat\w*|dissolved|collapsed|ceased (operations|trading)|"
+                     r"acquired by|merged (with|into)|absorbed (by|into)|wound down|went out of business)\b", re.I)
+FATE_HEADER = re.compile(r"\b(fate|successor|defunct|acquired by|merged into)\b", re.I)
+
+
 def parse_wikitext(wikitext: str, cfg: dict, source: str = "") -> list[dict]:
-    """Companies listed as bullet items or table rows; the first article link of an item is
-    the company, later links on the same item are kept as aliases (e.g. the IB arm)."""
+    """Companies listed as bullet items or table rows; the first article link of an item (of a
+    row's first linked cell) is the company, later links of the same item are kept as aliases
+    (e.g. the bank's investment-banking arm).
+
+    Skipped: sections matching cfg["skip_sections"], tables with a "Fate" column and rows saying
+    a firm was acquired, merged or liquidated, links to places and to finance concepts.
+    cfg["start_after"] (regex) starts reading only after the line that matches it, for pages
+    without headings where a list of firms follows other lists (e.g. a list of services);
+    after that marker, links on plain lines count too (one firm per link). cfg["stop_at"]
+    (regex) ends the reading."""
     skip = re.compile(cfg.get("skip_sections") or r"$^", re.I)
     rules = [(re.compile(r["match"], re.I) if r["match"] else None, r["category"]) for r in cfg["sections"]]
+    start = re.compile(cfg["start_after"], re.I) if cfg.get("start_after") else None
+    stop = re.compile(cfg["stop_at"], re.I) if cfg.get("stop_at") else None
+    started = start is None
     places = _places()
     text = COMMENT.sub("", REF.sub("", wikitext))
-    section, in_table, row_taken = "", 0, False
+    section = ""
+    tables: list[dict] = []          # open tables: {"skip": bool, "row": [cells]}
     out, seen = [], set()
-    for raw in text.splitlines():
-        line = raw.strip()
-        h = HEADING.match(line)
-        if h:
-            section, row_taken = _plain(h.group(2)), False
-            continue
-        if line.startswith("{|"):
-            in_table += 1
-            continue
-        if line.startswith("|}"):
-            in_table = max(0, in_table - 1)
-            continue
-        if skip.search(section):
-            continue
-        if in_table and line.startswith("|-"):
-            row_taken = False
-            continue
-        if line.startswith(("*", "#")):
-            item = line.lstrip("*#:; ")
-        elif in_table and line.startswith("|") and not line.startswith("|+"):
-            if row_taken:
-                continue
-            item = line[1:]
-        else:
-            continue
-        links = []
+
+    def links_of(item: str) -> list[tuple[str, str]]:
+        found = []
         for target, label in LINK.findall(item):
             target = target.strip()
-            if not target or NON_ARTICLE.match(target) or target.lower() in places:
+            if not target or NON_ARTICLE.match(target) or target.lower() in places or CONCEPT.match(target):
                 continue
-            links.append((target, _plain(label or target)))
-        if not links:
-            continue
-        if in_table:
-            row_taken = True
+            found.append((target, _plain(label or target)))
+        return found
+
+    def add(links):
         title, label = links[0]
         title = title[0].upper() + title[1:]
         key = title.replace(" ", "_")
         if key in seen:
-            continue
+            return
         seen.add(key)
         category = next(cat for rx, cat in rules if rx is None or rx.search(section))
         out.append({"name": label, "wikipedia": key, "aliases": [l for _, l in links[1:]] + [t for t, _ in links[1:]],
                     "category": category, "section": section, "source": source, "website": None,
                     "evidence": [], "location": None, "diversified": False})
+
+    def flush_row(tbl):
+        cells, tbl["row"] = tbl["row"], []
+        if not cells or tbl["skip"] or skip.search(section) or DEFUNCT.search(_plain(" ".join(cells))):
+            return
+        for cell in cells:
+            links = links_of(cell)
+            if links:
+                add(links)
+                return
+
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not started:
+            started = bool(start.search(_plain(line)))
+            continue
+        h = HEADING.match(line)
+        if stop and stop.search(_plain(h.group(2)) if h else _plain(line)):
+            break
+        if h:
+            section = _plain(h.group(2))
+            continue
+        if line.startswith("{|"):
+            tables.append({"skip": False, "row": []})
+            continue
+        if tables:
+            tbl = tables[-1]
+            if line.startswith("|}"):
+                flush_row(tbl)
+                tables.pop()
+            elif line.startswith("|-"):
+                flush_row(tbl)
+            elif line.startswith("|+"):
+                tbl["skip"] = tbl["skip"] or bool(DEFUNCT.search(_plain(line[2:])))
+            elif line.startswith("!"):
+                tbl["skip"] = tbl["skip"] or bool(FATE_HEADER.search(_plain(line)))
+            elif line.startswith("|"):
+                tbl["row"].extend(c for c in line[1:].split("||"))
+            elif tbl["row"]:
+                tbl["row"][-1] += " " + line       # a cell that continues on the next line
+            continue
+        if skip.search(section):
+            continue
+        if line.startswith(("*", "#")):
+            links = links_of(line.lstrip("*#:; "))
+            if links and not DEFUNCT.search(_plain(line)):
+                add(links)
+        elif start is not None and not line.startswith(("{", "|", "!")):
+            for link in links_of(line):        # run-together links after the marker
+                add([link])
     return out
 
 
