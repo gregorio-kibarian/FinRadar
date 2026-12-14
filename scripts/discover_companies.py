@@ -6,7 +6,10 @@ TradingInterview directory for commodity traders):
 
   - an entry that matches a tracked company (same Wikipedia article, website
     domain, name or alias) records the source on that company, and fills its
-    website / ATS when the list shows them and they are still missing;
+    website when the list shows it and it is still missing;
+  - job links in a list (Kadoa, Northwestern) point at job boards: each board not seen
+    before is judged on its postings like any other (boards.assess: they must name the
+    company and be about its sector) - accepted, rejected into ats_rejected, or pending;
   - an entry that matches nothing is added as a new company, tagged "New" on the
     site for 30 days. Its HQ, founding year and website come from the next steps
     (enrich_wikidata.py), its careers page and ATS from find_careers.py / probe_ats.py;
@@ -20,7 +23,8 @@ Usage: python3 scripts/discover_companies.py [--dry-run] [--only SOURCE]
 """
 import sys
 
-from ats import readable, verify
+import boards
+from ats import fetch_board, readable
 from common import (CONFIG, DATA, append_run, host_of, load_companies, load_json, name_key, now_iso,
                     reg_domain, safe_url, save_companies, save_json, sectors, slugify, today)
 from places import approx_from_text, place
@@ -73,15 +77,22 @@ def unique_id(base: str, ids: set) -> str:
     return cid
 
 
-def first_board(evidence, check=True):
-    """The first readable board among the evidence that answers (private boards skipped)."""
-    for ats, token in evidence:
-        if not readable(ats, token) or "private" in token.lower():
+def judge_evidence(c: dict, evidence, key: str, dry: bool) -> list[str]:
+    """Judge the boards a list links to for this company; returns the accepted ones."""
+    added = []
+    for ats, token in evidence or []:
+        if dry or not readable(ats, token) or "private" in token.lower() or f"{ats}/{token}" in boards.known_keys(c):
             continue
-        n = verify(ats, token) if check else 0
-        if n is not None:
-            return {"type": ats, "token": token}, n
-    return None, 0
+        try:
+            jobs = fetch_board(ats, token, max_jobs=200)
+        except Exception:
+            continue
+        verdict, why = boards.assess(c, ats, token, jobs)
+        boards.record(c, ats, token, verdict, why, f"source:{key}")
+        print(f"    {verdict}: {ats}/{token}: {why}", flush=True)
+        if verdict == "accept":
+            added.append(f"{c['name']}: {ats}/{token}")
+    return added
 
 
 def main():
@@ -130,18 +141,14 @@ def main():
                      "aliases": sorted({a for a in e.get("aliases", []) if a and a != e["name"]}),
                      "sources": [], "added_at": today(), "city": None, "country": None,
                      "careers_url": e.get("careers_url"), "ats": None, "careers_status": None}
-                board, n = first_board(e.get("evidence", []), check=not dry)
-                if board:
-                    c.update(ats={**board, "found_by": f"source:{key}"}, careers_status="ats",
-                             open_jobs_at_detection=n)
+                stats["boards_added"] += judge_evidence(c, e.get("evidence"), key, dry)
                 if e.get("location"):
                     approx_from_text(c, [e["location"]])
                 place(c)
                 companies.append(c)
                 index.add(c)
                 stats["new"].append(f"{c['name']} ({sector}/{e['category']})")
-                print(f"  + NEW {c['name']} · {sector}/{e['category']}"
-                      f"{' · ' + c['ats']['type'] + '/' + c['ats']['token'] if c.get('ats') else ''}", flush=True)
+                print(f"  + NEW {c['name']} ({sector}/{e['category']})", flush=True)
             else:
                 if sector not in c.setdefault("sectors", {}):
                     # listed in a new sector: keep it, but only show relevant roles there
@@ -150,12 +157,8 @@ def main():
                     c["website"] = e["website"]
                 if not c.get("careers_url") and e.get("careers_url") and host_of(e["careers_url"]) != host_of(c.get("website")):
                     c["careers_url"] = e["careers_url"]
-                if not c.get("ats") and e.get("evidence"):
-                    board, n = first_board(e["evidence"], check=not dry)
-                    if board:
-                        c.update(ats={**board, "found_by": f"source:{key}"}, careers_status="ats",
-                                 open_jobs_at_detection=n)
-                        stats["boards_added"].append(f"{c['name']}: {board['type']}/{board['token']}")
+                if e.get("evidence"):
+                    stats["boards_added"] += judge_evidence(c, e["evidence"], key, dry)
                 if not (c.get("city") or c.get("country")) and e.get("location"):
                     approx_from_text(c, [e["location"]])
             if key not in c.setdefault("sources", []):

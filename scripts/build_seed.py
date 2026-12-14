@@ -10,12 +10,25 @@ and companies added by discover_companies.py (not in the seed) stay.
 
 Usage: python3 scripts/build_seed.py
 """
+import boards
 from ats import readable
 from common import SEED, load_companies, load_json, save_companies, today
 from places import place
 
 SEED_FIELDS = ("name", "sectors", "city", "country", "website", "wikipedia", "aliases", "role_filter", "status",
                "parent", "careers_url", "style", "memberships", "ownership", "note")
+
+
+def add_seed_board(c: dict, b: dict) -> None:
+    key = boards.bkey(b)
+    if key in boards.known_keys(c):
+        return
+    board = {"type": b["type"], "token": b["token"], "found_by": "seed"}
+    if readable(b["type"], b["token"]):
+        boards.set_boards(c, boards.boards(c) + [board])
+    elif not boards.boards(c):          # a system FinRadar cannot read (iCIMS, Taleo...): shown as such
+        c["ats"] = board
+        c["careers_status"] = "ats_unsupported"
 
 
 def main():
@@ -36,23 +49,24 @@ def main():
         c["sources"] = sorted(set(c.get("sources", [])) | set(s.get("sources", [])))
         if is_new and not first_build:      # added to the seed later: tagged New on the site
             c["added_at"] = today()
-        # A board from the seed is applied when it is new or was changed by hand in the seed; the
-        # pipeline may later retire it (a board that stopped existing), and that is not undone here.
-        if s.get("ats") and s["ats"] != c.get("seed_ats"):
-            c["ats"] = s["ats"]
-            c["careers_status"] = "ats" if readable(s["ats"]["type"], s["ats"]["token"]) else "ats_unsupported"
-            c["seed_ats"] = s["ats"]
-        if s.get("ats_extra") and s["ats_extra"] != c.get("seed_ats_extra"):
-            c["ats_extra"] = s["ats_extra"]
-            c["seed_ats_extra"] = s["ats_extra"]
+        # Boards from the seed join the company's boards when they are new or were changed by hand
+        # in the seed; like any board they are published only once their postings pass the check
+        # (boards.assess, in fetch_jobs.py). What the pipeline did since (a board retired, rejected
+        # or accepted) is not undone here.
+        seed_boards = [b for b in [s.get("ats")] + list(s.get("ats_extra") or []) if b]
+        if seed_boards != c.get("seed_boards"):
+            for b in seed_boards:
+                add_seed_board(c, b)
+            c["seed_boards"] = seed_boards
+        # boards rejected by hand in the seed (namesakes) join the automatic rejections and are dropped
         if s.get("ats_rejected"):
-            c["ats_rejected"] = s["ats_rejected"]
-        # a board rejected by hand (a namesake found by the probe) is dropped at once
-        rejected = {(r.get("type"), r.get("token")) for r in c.get("ats_rejected", [])}
-        if c.get("ats") and (c["ats"].get("type"), c["ats"].get("token")) in rejected:
-            c["ats"], c["careers_status"] = None, None
-        if c.get("ats_extra"):
-            c["ats_extra"] = [b for b in c["ats_extra"] if (b.get("type"), b.get("token")) not in rejected]
+            hand = {boards.bkey(r): dict(r, by="hand") for r in s["ats_rejected"]}
+            auto = [r for r in c.get("ats_rejected") or [] if boards.bkey(r) not in hand]
+            c["ats_rejected"] = auto + list(hand.values())
+            boards.set_boards(c, [b for b in boards.boards(c) if boards.bkey(b) not in hand])
+            if c.get("ats") and boards.bkey(c["ats"]) in hand:
+                c["ats"] = None
+        boards.refresh_status(c)
         c.setdefault("careers_status", None)
         place(c)
     out = list(companies.values())

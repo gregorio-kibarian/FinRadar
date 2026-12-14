@@ -23,6 +23,34 @@ import sources  # noqa: E402
 FIX = ROOT / "tests" / "fixtures"
 
 
+def _offline(*args, **kwargs):
+    raise RuntimeError("no network in tests")
+
+
+_NETWORK = []
+
+
+def setUpModule():
+    """No test may reach the network: every HTTP entry point fails at once (tests that need an
+    answer patch the function they call with a canned reply)."""
+    import places
+    for target, name in ((common, "fetch"), (ats, "fetch"), (ats, "fetch_json"), (ats, "post_json"),
+                         (places, "fetch_json")):
+        p = mock.patch.object(target, name, side_effect=_offline)
+        p.start()
+        _NETWORK.append(p)
+
+
+def tearDownModule():
+    for p in _NETWORK:
+        p.stop()
+
+
+# what a real posting adds around its first sentence (no sector words: it proves nothing either way)
+FILLER = (" We offer a friendly team, generous benefits, a modern office and plenty of room to grow alongside "
+          "colleagues who care about doing good work together.")
+
+
 def fixture(name):
     return json.loads((FIX / name).read_text(encoding="utf-8"))
 
@@ -371,15 +399,17 @@ class WikidataTest(unittest.TestCase):
 
 # ------------------------------------------------------------------ fetch_jobs diff (new / closed / errors)
 class FetchJobsDiffTest(unittest.TestCase):
+    ACCEPTED = {"accepted_at": "2026-01-01T00:00:00+00:00", "why": "test"}
+
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         (self.tmp / "data").mkdir()
         companies = [
             {"id": "acme", "name": "Acme Trading", "sectors": {"quant": "prop"}, "role_filter": "all",
-             "careers_status": "ats", "ats": {"type": "greenhouse", "token": "acme"}, "status": "active"},
+             "careers_status": "ats", "ats": {"type": "greenhouse", "token": "acme", **self.ACCEPTED}, "status": "active"},
             {"id": "bigbank", "name": "Big Bank", "sectors": {"ib": "bulge"}, "role_filter": "sector",
-             "careers_status": "ats", "ats": {"type": "workday", "token": "h.wd1.myworkdayjobs.com|bb|ext"},
-             "status": "active"},
+             "careers_status": "ats", "status": "active",
+             "ats": {"type": "workday", "token": "h.wd1.myworkdayjobs.com|bb|ext", **self.ACCEPTED}},
         ]
         (self.tmp / "data" / "companies.json").write_text(json.dumps(companies))
         self.patches = [mock.patch.object(common, "DATA", self.tmp / "data")]
@@ -396,25 +426,36 @@ class FetchJobsDiffTest(unittest.TestCase):
             p.stop()
         shutil.rmtree(self.tmp)
 
-    def run_with(self, boards):
+    def read(self, name):
+        return json.loads((self.tmp / "data" / name).read_text())
+
+    def run_with(self, boards_, locations=None):
         def fake(ats_, token):
-            v = boards[ats_]
+            v = boards_[ats_]
             if isinstance(v, Exception):
                 raise v
-            return [ats._job(ats_, i, t, f"https://x/{i}") for i, t in v]
-        with mock.patch.object(self.fj, "fetch_board", side_effect=fake):
+            return [ats._job(ats_, i, t, f"https://x/{i}", (locations or {}).get(i, ""),
+                             description=f"Join Acme Trading, a proprietary trading firm: {t}." + FILLER)
+                    for i, t in v]
+        with mock.patch.object(self.fj, "fetch_board", side_effect=fake), \
+             mock.patch("jobgeo.city_coords", return_value=None):
             self.fj.main()
-        return (json.loads((self.tmp / "data" / "jobs.json").read_text()),
-                json.loads((self.tmp / "data" / "jobs_closed.json").read_text()))
+        return self.read("jobs.json"), self.read("jobs_closed.json")
 
     def test_baseline_then_new_closed_and_errors(self):
         jobs, closed = self.run_with({"greenhouse": [(1, "Quantitative Trader"), (2, "Office Manager")],
-                                      "workday": [(10, "Investment Banking Analyst"), (11, "Branch Teller")]})
+                                      "workday": [(10, "Investment Banking Analyst"), (11, "Branch Teller")]},
+                                     locations={1: "London, United Kingdom", 10: "New York, NY; London"})
         self.assertEqual({j["title"] for j in jobs}, {"Quantitative Trader", "Office Manager", "Investment Banking Analyst"})
         self.assertTrue(all(j["baseline"] for j in jobs))            # first run is a baseline
         self.assertEqual(closed, [])
         ib = next(j for j in jobs if j["company_id"] == "bigbank")
         self.assertEqual(ib["sectors"], ["ib"])
+        self.assertEqual(ib["cities"], ["New York|USA", "London|GBR"])
+        self.assertEqual(set(self.read("cities.json")), {"New York|USA", "London|GBR"})
+        rejected = self.read("jobs_rejected.json")                     # not an IB role at a bank: kept 60 days
+        self.assertEqual([r["title"] for r in rejected], ["Branch Teller"])
+        self.assertIn("not a investment banking role", rejected[0]["reason"])
 
         # day 2: one quant role closed, one new; the bank board errors -> its roles are kept
         jobs, closed = self.run_with({"greenhouse": [(1, "Quantitative Trader"), (3, "Quant Researcher")],
@@ -424,7 +465,7 @@ class FetchJobsDiffTest(unittest.TestCase):
         self.assertFalse(titles["Quant Researcher"]["baseline"])      # new role, not baseline
         self.assertEqual([j["title"] for j in closed], ["Office Manager"])
         self.assertTrue(closed[0]["closed_at"])
-        runs = json.loads((self.tmp / "data" / "runs.json").read_text())
+        runs = self.read("runs.json")
         self.assertEqual(runs[-1]["jobs_closed"], 1)
         self.assertEqual(len(runs[-1]["errors"]), 1)
 
@@ -433,6 +474,39 @@ class FetchJobsDiffTest(unittest.TestCase):
                                       "workday": [(11, "Branch Teller")]})
         self.assertEqual({j["title"] for j in closed}, {"Office Manager", "Investment Banking Analyst"})
         self.assertNotIn("Investment Banking Analyst", {j["title"] for j in jobs})
+        self.assertEqual(len(self.read("jobs_rejected.json")), 1)      # the teller is not rejected twice
+
+    def test_rejected_roles_expire_after_60_days(self):
+        self.run_with({"greenhouse": [(1, "Quantitative Trader")], "workday": [(11, "Branch Teller")]})
+        rejected = self.read("jobs_rejected.json")
+        rejected[0]["rejected_at"] = "2020-01-01T00:00:00+00:00"
+        self.fj.save_lines(self.tmp / "data" / "jobs_rejected.json", rejected)
+        self.run_with({"greenhouse": [(1, "Quantitative Trader")], "workday": [(11, "Branch Teller")]})
+        self.assertEqual(self.read("jobs_rejected.json"), [])          # gone after 60 days...
+        self.run_with({"greenhouse": [(1, "Quantitative Trader")], "workday": [(11, "Branch Teller")]})
+        self.assertEqual(self.read("jobs_rejected.json"), [])          # ...and not rejected again while open
+
+    def test_unjudged_board_is_judged_before_publishing(self):
+        companies = self.read("companies.json")
+        companies[0]["ats"].pop("accepted_at")                          # e.g. a board from the seed
+        companies[0]["ats"]["found_by"] = "seed"
+        (self.tmp / "data" / "companies.json").write_text(json.dumps(companies))
+        jobs, _ = self.run_with({"greenhouse": [(i, "Quantitative Trader") for i in range(4)], "workday": []})
+        self.assertEqual(len(jobs), 4)                                   # postings name Acme Trading: accepted
+        acme = next(c for c in self.read("companies.json") if c["id"] == "acme")
+        self.assertTrue(acme["ats"]["accepted_at"])
+
+        companies = self.read("companies.json")
+        companies[0]["ats"] = {"type": "greenhouse", "token": "acme", "found_by": "seed"}
+        companies[0]["name"] = "Zeta Partners"                         # the postings do not name this company
+        (self.tmp / "data" / "companies.json").write_text(json.dumps(companies))
+        (self.tmp / "data" / "jobs.json").unlink()
+        jobs, _ = self.run_with({"greenhouse": [(i, "Quantitative Trader") for i in range(4)], "workday": []})
+        self.assertEqual([j for j in jobs if j["company_id"] == "acme"], [])
+        zeta = next(c for c in self.read("companies.json") if c["id"] == "acme")
+        self.assertIsNone(zeta["ats"])
+        self.assertEqual(zeta["ats_rejected"][0]["token"], "acme")
+        self.assertIn("name neither Zeta Partners", zeta["ats_rejected"][0]["reason"])
 
     def test_board_not_found_five_times_is_retired(self):
         ok = {"greenhouse": [(1, "Quantitative Trader")], "workday": [(10, "Investment Banking Analyst")]}
@@ -444,32 +518,167 @@ class FetchJobsDiffTest(unittest.TestCase):
         jobs, closed = self.run_with(gone)                                             # 5th "not found"
         self.assertNotIn("Investment Banking Analyst", {j["title"] for j in jobs})
         self.assertEqual([j["title"] for j in closed], ["Investment Banking Analyst"])
-        bank = next(c for c in json.loads((self.tmp / "data" / "companies.json").read_text()) if c["id"] == "bigbank")
+        bank = next(c for c in self.read("companies.json") if c["id"] == "bigbank")
         self.assertIsNone(bank["ats"])
         self.assertIsNone(bank["careers_status"])
         self.assertEqual(bank["ats_retired"][0]["type"], "workday")
         # a server error never retires a board
-        self.assertEqual(json.loads((self.tmp / "data" / "board_health.json").read_text()), {})
+        self.assertEqual(self.read("board_health.json"), {})
 
 
-# ------------------------------------------------------------------ probe belongs()
+# ------------------------------------------------------------------ is a board the company's, about the sector?
+class BoardsTest(unittest.TestCase):
+    QUANT = {"id": "flow-traders", "name": "Flow Traders", "aliases": [], "website": "https://www.flowtraders.com",
+             "sectors": {"quant": "prop"}, "role_filter": "all"}
+
+    def jobs(self, n, title, desc, url="https://job-boards.greenhouse.io/flowtraders/jobs/1"):
+        return [ats._job("greenhouse", i, title, url, description=desc + FILLER) for i in range(n)]
+
+    def test_accept_by_name_and_sector(self):
+        import boards
+        verdict, why = boards.assess(self.QUANT, "greenhouse", "flowtraders",
+                                     self.jobs(5, "Quantitative Trader", "At Flow Traders you trade ETFs."))
+        self.assertEqual(verdict, "accept")
+        self.assertIn('"Flow Traders"', why)
+
+    def test_the_board_token_is_not_evidence(self):
+        import boards
+        # the token sits in every posting link, but the postings never name the company
+        verdict, why = boards.assess(self.QUANT, "greenhouse", "flowtraders",
+                                     self.jobs(5, "Quantitative Trader", "Trade ETFs with us."))
+        self.assertEqual(verdict, "reject")
+        self.assertIn("name neither Flow Traders nor flowtraders.com", why)
+
+    def test_namesake_in_another_industry_is_rejected(self):
+        import boards
+        verdict, why = boards.assess(self.QUANT, "greenhouse", "flowtraders",
+                                     self.jobs(5, "Registered Nurse", "Flow Traders hospital ward, patient care."))
+        self.assertEqual(verdict, "reject")
+        self.assertIn("are about quantitative finance", why)
+
+    def test_short_names_need_the_domain_when_probing(self):
+        import boards
+        imc = {"id": "imc", "name": "IMC", "website": "https://www.imc.com", "sectors": {"quant": "prop"}}
+        named = self.jobs(4, "Options Trader", "IMC is a leading trading firm in options markets.", "https://x/1")
+        self.assertEqual(boards.assess(imc, "greenhouse", "imc", named, strict=True)[0], "reject")
+        self.assertEqual(boards.assess(imc, "greenhouse", "imc", named)[0], "accept")      # linked by the company
+        owned = self.jobs(4, "Options Trader", "Trading options markets.", "https://www.imc.com/careers/1")
+        self.assertEqual(boards.assess(imc, "greenhouse", "imc", owned, strict=True)[0], "accept")
+
+    def test_pending_cases(self):
+        import boards
+        self.assertEqual(boards.assess(self.QUANT, "greenhouse", "x", [])[0], "pending")
+        thin = self.jobs(2, "Receptionist", "Front desk.")
+        self.assertEqual(boards.assess(self.QUANT, "greenhouse", "x", thin)[0], "pending")
+        bank = {"id": "bb", "name": "Big Bank", "website": "https://www.bigbank.com", "sectors": {"ib": "bulge"},
+                "role_filter": "sector"}
+        tellers = self.jobs(8, "Branch Teller", "Big Bank is hiring tellers for its branches.")
+        self.assertEqual(boards.assess(bank, "workday", "h|t|s", tellers)[0], "pending")
+        mixed = tellers + self.jobs(1, "Investment Banking Analyst", "Big Bank M&A team.")
+        self.assertEqual(boards.assess(bank, "workday", "h|t|s", mixed)[0], "accept")
+
+    def test_titles_only_never_reject(self):
+        import boards
+        titles = [ats._job("workday", i, "Branch Teller", "https://h.wd1.myworkdayjobs.com/s/job/1", ref="/job/1")
+                  for i in range(6)]
+        with mock.patch.object(boards, "detail_text", side_effect=RuntimeError("HTTP 403")):
+            verdict, why = boards.assess(self.QUANT, "workday", "h.wd1.myworkdayjobs.com|t|s", titles)
+        self.assertEqual(verdict, "pending")
+        self.assertIn("titles only", why)
+
+    def test_title_only_boards_open_full_postings(self):
+        import boards
+        bank = {"id": "bb", "name": "Big Bank", "website": "https://www.bigbank.com", "sectors": {"ib": "bulge"},
+                "role_filter": "sector"}
+        titles = [ats._job("workday", i, "Investment Banking Analyst", f"https://h.wd1.myworkdayjobs.com/s/job/{i}",
+                           ref=f"/job/{i}") for i in range(6)]
+        with mock.patch.object(boards, "detail_text", return_value="Big Bank Group: join our M&A team") as m:
+            verdict, _ = boards.assess(bank, "workday", "h.wd1.myworkdayjobs.com|bb|s", titles)
+        self.assertEqual(verdict, "accept")
+        self.assertEqual(m.call_count, boards.DETAILS)
+
+    def test_record_keeps_accepted_first_and_rejections(self):
+        import boards
+        c = {"id": "c", "name": "C", "sectors": {"quant": "prop"}}
+        boards.record(c, "greenhouse", "c-campus", "pending", "no postings", "careers_page")
+        self.assertEqual(c["careers_status"], "ats_pending")
+        boards.record(c, "greenhouse", "c", "accept", "ok", "careers_page")
+        self.assertEqual((c["ats"]["token"], c["ats_extra"][0]["token"]), ("c", "c-campus"))
+        self.assertEqual(c["careers_status"], "ats")
+        boards.record(c, "greenhouse", "c-campus", "reject", "namesake", "careers_page")
+        self.assertNotIn("ats_extra", c)
+        self.assertEqual(c["ats_rejected"][0]["reason"], "namesake")
+        self.assertIn("greenhouse/c-campus", boards.known_keys(c))
+
+
 class ProbeTest(unittest.TestCase):
-    def test_belongs(self):
+    def test_probe_reads_postings_and_records_namesakes(self):
+        import boards
         import probe_ats
         c = {"id": "flow-traders", "name": "Flow Traders", "aliases": [], "website": "https://www.flowtraders.com",
-             "sectors": {"quant": "prop"}}
-        good = [ats._job("greenhouse", i, "Quantitative Trader", "https://job-boards.greenhouse.io/flowtraders/jobs/1",
-                         description="At Flow Traders you trade ETFs with low latency systems.") for i in range(3)]
-        other = [ats._job("greenhouse", i, "Nurse", "https://job-boards.greenhouse.io/flow/jobs/1",
-                          description="Flow Traders hospital ward, patient care.") for i in range(3)]
-        self.assertTrue(probe_ats.belongs(c, good))
-        self.assertFalse(probe_ats.belongs(c, other))
-        short = {"id": "imc", "name": "IMC", "aliases": [], "website": "https://www.imc.com", "sectors": {"quant": "prop"}}
-        namesake = [ats._job("greenhouse", 1, "Trader", "https://x", description="IMC Companies trading desk market")]
-        self.assertFalse(probe_ats.belongs(short, namesake))     # a 3-letter name alone is not enough
-        owned = [ats._job("greenhouse", 1, "Trader", "https://www.imc.com/careers/1", description="options market")]
-        self.assertTrue(probe_ats.belongs(short, owned))
+             "sectors": {"quant": "prop"}, "role_filter": "all"}
         self.assertIn("flowtraders", probe_ats.tokens_for(c))
+        namesake = [ats._job("greenhouse", i, "Nurse", "https://x", description="Flow Traders hospital ward." + FILLER)
+                    for i in range(4)]
+        good = [ats._job("lever", i, "Quantitative Trader", "https://x",
+                         description="At Flow Traders we trade ETFs." + FILLER) for i in range(4)]
+
+        def fetchers(name):
+            def f(token):
+                if name == "greenhouse" and token == "flowtraders":
+                    return namesake
+                if name == "lever" and token == "flowtraders":
+                    return good
+                raise RuntimeError(f"{name}: HTTP 404")
+            return f
+        with mock.patch.dict(probe_ats.FETCHERS, {n: fetchers(n) for n in ("greenhouse", "ashby", "lever")}):
+            tally = probe_ats.probe(c)
+        self.assertEqual((tally["accept"], tally["reject"]), (1, 1))
+        self.assertEqual((c["ats"]["type"], c["ats"]["found_by"]), ("lever", "probe"))
+        self.assertEqual(c["ats_rejected"][0]["token"], "flowtraders")
+        self.assertEqual(boards.rejected_keys(c), {"greenhouse/flowtraders"})
+
+
+# ------------------------------------------------------------------ job locations -> cities
+class JobGeoTest(unittest.TestCase):
+    CASES = {
+        "New York, NY": [("New York", "USA", "NY")],
+        "London, United Kingdom; Paris, France": [("London", "GBR", None), ("Paris", "FRA", None)],
+        "Mumbai, Maharashtra, India": [("Mumbai", "IND", None)],
+        "Zug, CH": [("Zug", "CHE", None)],
+        "Toronto, CA": [("Toronto", "CAN", None)],
+        "Tel Aviv, IL": [("Tel Aviv", "ISR", None)],
+        "San Francisco, CA": [("San Francisco", "USA", "CA")],
+        "Remote - US": [], "2 Locations": [], "Germany": [], "Remote": [],
+        "London, ON": [("London", "CAN", None)],
+        "Hong Kong SAR": [("Hong Kong", "HKG", None)],
+        "US-NY-New York": [("New York", "USA", "NY")],
+        "Main Campus, Houston, TX": [("Houston", "USA", "TX")],
+        "Springfield, IL": [("Springfield", "USA", "IL")],
+        "Bangalore, Karnataka, India": [("Bengaluru", "IND", None)],
+        "London/New York": [("London", None, None), ("New York", "USA", None)],
+    }
+
+    def test_parse(self):
+        import jobgeo
+        for text, want in self.CASES.items():
+            with self.subTest(text=text):
+                self.assertEqual(jobgeo.parse(text), want)
+
+    def test_locate_merges_suburbs_and_needs_a_country(self):
+        import jobgeo
+        loc = jobgeo.Locator(allow_network=False)
+        self.assertEqual(loc.locate("London"), ["London|GBR"])
+        self.assertEqual(loc.locate("Smallville"), [])                   # unknown city, unknown country
+        with mock.patch.object(jobgeo, "city_coords", return_value=(40.7178, -74.0431)), \
+             mock.patch.object(jobgeo, "geocode_cache", return_value={}):
+            loc = jobgeo.Locator(allow_network=True)
+            self.assertEqual(loc.locate("Jersey City, NJ"), ["New York|USA"])   # 4 km from Manhattan
+        with mock.patch.object(jobgeo, "city_coords", return_value=(39.8017, -89.6437)), \
+             mock.patch.object(jobgeo, "geocode_cache", return_value={}):
+            loc = jobgeo.Locator(allow_network=True)
+            self.assertEqual(loc.locate("Springfield, IL"), ["Springfield, IL|USA"])
+            self.assertEqual(loc.places["Springfield, IL|USA"]["lat"], 39.8017)
 
 
 # ------------------------------------------------------------------ custom careers pages read by Claude (mocked)
@@ -509,24 +718,29 @@ class CareersLLMTest(unittest.TestCase):
         self.assertEqual(entry["jobs"][0]["url"], "https://acme.com/jobs/1")
         self.assertEqual(entry["jobs"][1]["url"], "https://acme.com/careers")   # invented link replaced
 
-    def test_external_board_switches_company(self):
+    def test_external_board_is_judged_like_any_board(self):
         import careers_llm
         from render import Rendered
         page = "<p>" + "Join our desks in London and Chicago. " * 10 + '</p><a href="https://acme.com/all-jobs">All jobs</a>'
         answer = {"page_kind": "jobs_on_external_site", "external_jobs_url": "https://acme.com/all-jobs", "jobs": []}
         board_page = Rendered(200, "https://acme.com/all-jobs", "<div></div>",
                               ["https://boards-api.greenhouse.io/v1/boards/acmetrading/jobs"])
-        c = {"id": "acme", "name": "Acme Trading", "sectors": {"quant": "prop"}}
+        postings = [ats._job("greenhouse", i, "Quantitative Trader", "https://x",
+                             description="Acme Trading is a proprietary trading firm." + FILLER) for i in range(4)]
+        c = {"id": "acme", "name": "Acme Trading", "sectors": {"quant": "prop"}, "role_filter": "all"}
         with mock.patch.object(careers_llm.llm, "structured", return_value=answer), \
              mock.patch.object(careers_llm, "get_page", return_value=board_page), \
-             mock.patch.object(careers_llm, "verify", return_value=12):
+             mock.patch.object(careers_llm, "fetch_board", return_value=postings):
             entry, upd = careers_llm.read_page(c, Rendered(200, "https://acme.com/careers", page, []))
         self.assertIsNone(entry)
-        self.assertEqual(upd["ats"]["token"], "acmetrading")
-        self.assertEqual(upd["careers_status"], "ats")
-        c["ats_rejected"] = [{"type": "greenhouse", "token": "acmetrading", "reason": "namesake"}]
-        with mock.patch.object(careers_llm, "verify", return_value=12):
-            self.assertIsNone(careers_llm.board_in("https://boards-api.greenhouse.io/v1/boards/acmetrading/jobs", c))
+        self.assertEqual(upd["board"], ("greenhouse", "acmetrading", "accept"))
+        self.assertEqual((c["ats"]["token"], c["careers_status"]), ("acmetrading", "ats"))
+        # a board already rejected is never judged again
+        other = {"id": "b", "name": "B", "sectors": {"quant": "prop"},
+                 "ats_rejected": [{"type": "greenhouse", "token": "acmetrading", "reason": "namesake"}]}
+        with mock.patch.object(careers_llm, "fetch_board", return_value=postings) as m:
+            self.assertIsNone(careers_llm.board_in("https://boards-api.greenhouse.io/v1/boards/acmetrading/jobs", other))
+        m.assert_not_called()
 
     def test_api_request_shape(self):
         import llm
@@ -560,7 +774,8 @@ class BuildSeedTest(unittest.TestCase):
                 build_seed.main()
                 c = json.loads((tmp / "data" / "companies.json").read_text())[0]
                 self.assertNotIn("added_at", c)                     # seed companies are not "new"
-                self.assertEqual(c["careers_status"], "ats")
+                self.assertEqual(c["careers_status"], "ats_pending")  # judged on its postings by fetch_jobs
+                self.assertEqual(c["ats"]["found_by"], "seed")
                 # the pipeline retires the board: a rebuild must not bring it back
                 c.update(ats=None, careers_status=None)
                 (tmp / "data" / "companies.json").write_text(json.dumps([c]))

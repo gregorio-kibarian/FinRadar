@@ -65,7 +65,7 @@ def city_coords(city: str | None, cc: str | None, allow_network: bool = False):
     if not allow_network:
         return None
     country = geo()["countries"].get(cc, {}).get("name", cc)
-    q = urllib.parse.urlencode({"q": f"{city}, {country}", "format": "json", "limit": 1})
+    q = urllib.parse.urlencode({"q": f"{city}, {country}", "format": "json", "limit": 1, "featureType": "settlement"})
     s, d = fetch_json(f"https://nominatim.openstreetmap.org/search?{q}")
     res = None
     if s == 200 and isinstance(d, list) and d:

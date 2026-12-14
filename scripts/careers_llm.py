@@ -8,7 +8,8 @@ Two modes:
   (default)   every custom careers page (careers_status "custom_page") is opened in
               headless Chromium when Playwright is installed (job lists are often
               drawn by JavaScript). If the page loads a job board FinRadar can read,
-              the company is switched to it and Claude is not needed again.
+              the board is judged on its postings like any other (boards.assess) and,
+              accepted or pending, it replaces the page: Claude is not needed again.
               Otherwise Claude lists the roles on the page - only when the page's
               words changed since the last reading (digit-insensitive fingerprint).
               Job links must be links of the page; anything else becomes the page URL.
@@ -27,7 +28,8 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 import llm
-from ats import detect_all, readable, verify
+import boards
+from ats import detect_all, fetch_board, readable
 from common import BROWSER_UA, DATA, append_run, fetch, load_companies, load_json, now_iso, save_companies, save_json, sectors
 from pagetext import page_to_text, stable_hash
 from render import Rendered, available as can_render, render_many
@@ -93,19 +95,22 @@ def get_page(url: str) -> Rendered:
 
 
 def board_in(text: str, c: dict):
-    """A readable board referenced by the text (page HTML + the URLs it requested), verified."""
-    rejected = {f"{r['type']}/{r['token']}" for r in c.get("ats_rejected", [])}
+    """Judge the readable boards referenced by the text (page HTML + the URLs it requested) on
+    their postings (boards.assess); returns (ats, token, verdict) of the first one accepted or
+    pending, else None. Rejected boards go into the company's ats_rejected."""
     for ats, token in detect_all(text):
-        if readable(ats, token) and f"{ats}/{token}" not in rejected:
-            n = verify(ats, token)
-            if n is not None:
-                return ats, token, n
+        if not readable(ats, token) or f"{ats}/{token}" in boards.known_keys(c):
+            continue
+        try:
+            jobs = fetch_board(ats, token, max_jobs=200)
+        except Exception:
+            continue
+        verdict, why = boards.assess(c, ats, token, jobs)
+        boards.record(c, ats, token, verdict, why, "render")
+        print(f"  {verdict}: {c['name']}: {ats}/{token}: {why}", flush=True)
+        if verdict in ("accept", "pending"):
+            return ats, token, verdict
     return None
-
-
-def switch(hit) -> dict:
-    return {"ats": {"type": hit[0], "token": hit[1], "found_by": "render"}, "careers_status": "ats",
-            "open_jobs_at_detection": hit[2]}
 
 
 def discover(c: dict) -> dict:
@@ -142,7 +147,7 @@ def read_page(c: dict, r: Rendered, hop: int = 0):
         if r2.status == 200:
             hit = board_in(ext + "\n" + "\n".join(r2.requests) + "\n" + r2.html, c)
             if hit:
-                return None, switch(hit)
+                return None, {"board": hit}
             entry, upd = read_page(c, r2, hop=1)
             if entry is not None:
                 entry["hash"] = h          # keep watching the company's own page for changes
@@ -217,10 +222,8 @@ def main():
             continue
         hit = board_in("\n".join(r.requests) + "\n" + r.html, c)
         if hit:
-            c.update(switch(hit))
             page_jobs.pop(c["id"], None)
             stats["switched_to_board"] += 1
-            print(f"  ~ {c['name']}: the page loads {hit[0]}/{hit[1]} ({hit[2]} roles)", flush=True)
             continue
         prev = page_jobs.get(c["id"])
         if prev and not force and stable_hash(page_to_text(r.html, r.final_url)[0]) == prev.get("hash"):
@@ -239,10 +242,8 @@ def main():
             entry, upd = res
             stats["read"] += 1
             if upd:
-                c.update(upd)
                 page_jobs.pop(c["id"], None)
                 stats["switched_to_board"] += 1
-                print(f"  ~ {c['name']}: roles are on {upd['ats']['type']}/{upd['ats']['token']}", flush=True)
             elif entry is not None:
                 page_jobs[c["id"]] = entry
                 stats["roles"] += len(entry["jobs"])

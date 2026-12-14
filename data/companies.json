@@ -20,6 +20,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 52.3508,
   "lng": 4.9069,
@@ -49,6 +50,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 42.3669,
   "lng": -71.0701,
@@ -77,6 +79,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 52.3636,
   "lng": 4.9085,
@@ -105,6 +108,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8745,
   "lng": -87.6458,
@@ -136,6 +140,7 @@
   "sources": [
    "fia-epta"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.816,
   "lng": 4.9613,
@@ -162,6 +167,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7108,
   "lng": -74.0208,
@@ -192,6 +198,7 @@
    "fia-ptg",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8685,
   "lng": -87.627,
@@ -220,6 +227,7 @@
   "sources": [
    "kadoa-quant-jobs"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -246,6 +254,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 46.5061,
   "lng": 6.6235,
@@ -277,6 +286,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.0306,
   "lng": -73.6302,
@@ -311,14 +321,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "aquaticcapitalmanagement",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "aquaticcapitalmanagement",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "aquaticcapitalmanagement",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8721,
   "lng": -87.649,
   "location_precision": "city"
@@ -347,6 +359,7 @@
   "sources": [
    "fia-ptg"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 42.3619,
   "lng": -92.4969,
@@ -375,6 +388,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8925,
   "lng": -87.6442,
@@ -404,14 +418,16 @@
   "ats": {
    "type": "workable",
    "token": "archimed",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workable",
-   "token": "archimed",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workable",
+    "token": "archimed",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 45.7748,
   "lng": 4.8493,
   "location_precision": "city"
@@ -442,22 +458,22 @@
   "ats": {
    "type": "workday",
    "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Arrowstreet",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Arrowstreet",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "workday",
     "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Arrowstreet",
+    "found_by": "evidence"
+   },
    {
     "type": "workday",
     "token": "arrowstreetcapital.wd5.myworkdayjobs.com|arrowstreetcapital|Campus_Careers",
@@ -489,6 +505,7 @@
   "sources": [
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.491,
   "lng": -0.1114,
@@ -515,6 +532,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 47.4561,
   "lng": 8.2967,
@@ -544,14 +562,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:b2c2",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "eu:b2c2",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "eu:b2c2",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5126,
   "lng": -0.1386,
   "location_precision": "city"
@@ -581,6 +601,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8645,
   "lng": -87.623,
@@ -610,6 +631,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 43.3248,
   "lng": 11.3348,
@@ -638,6 +660,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -23.5421,
   "lng": -46.8045,
@@ -671,14 +694,16 @@
   "ats": {
    "type": "workday",
    "token": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.4352,
   "lng": -3.693,
   "location_precision": "city"
@@ -709,14 +734,16 @@
   "ats": {
    "type": "workday",
    "token": "ghr.wd1.myworkdayjobs.com|ghr|us-emplsv",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "ghr.wd1.myworkdayjobs.com|ghr|us-emplsv",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "ghr.wd1.myworkdayjobs.com|ghr|us-emplsv",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 35.2363,
   "lng": -80.8359,
   "location_precision": "city"
@@ -745,6 +772,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 39.9154,
   "lng": 116.4014,
@@ -774,6 +802,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 31.2112,
   "lng": 121.4557,
@@ -805,14 +834,16 @@
   "ats": {
    "type": "workday",
    "token": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5166,
   "lng": -0.1094,
   "location_precision": "city"
@@ -838,6 +869,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -866,6 +898,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 43.2818,
   "lng": -2.9406,
@@ -895,6 +928,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 50.8391,
   "lng": 4.3589,
@@ -926,14 +960,16 @@
   "ats": {
    "type": "lever",
    "token": "belvederetrading",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "lever",
-   "token": "belvederetrading",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "lever",
+    "token": "belvederetrading",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8773,
   "lng": -87.6446,
   "location_precision": "city"
@@ -962,6 +998,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 53.5323,
   "lng": 9.9917,
@@ -990,6 +1027,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7144,
   "lng": -74.0204,
@@ -1019,14 +1057,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "blackedgecapital",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "blackedgecapital",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "blackedgecapital",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8605,
   "lng": -87.6382,
   "location_precision": "city"
@@ -1058,14 +1098,16 @@
   "ats": {
    "type": "workday",
    "token": "blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7004,
   "lng": -74.0036,
   "location_precision": "city"
@@ -1094,14 +1136,16 @@
   "ats": {
    "type": "ashby",
    "token": "blocktech",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "ashby",
-   "token": "blocktech",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "ashby",
+    "token": "blocktech",
+    "found_by": "evidence"
+   }
+  ],
   "lat": null,
   "lng": null,
   "location_precision": null
@@ -1129,6 +1173,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 43.642,
   "lng": -79.3936,
@@ -1155,6 +1200,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.855,
   "lng": 2.3558,
@@ -1188,22 +1234,22 @@
   "ats": {
    "type": "workday",
    "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "workday",
     "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpEarlyCareers",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
+    "found_by": "evidence"
+   },
    {
     "type": "workday",
     "token": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpEarlyCareers",
@@ -1239,14 +1285,16 @@
   "ats": {
    "type": "workday",
    "token": "wd3.myworkdaysite.com|brevanhoward|BH_ExternalCareers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "wd3.myworkdaysite.com|brevanhoward|BH_ExternalCareers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "wd3.myworkdaysite.com|brevanhoward|BH_ExternalCareers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 49.1822,
   "lng": -2.12,
   "location_precision": "city"
@@ -1274,6 +1322,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5202,
   "lng": -0.1382,
@@ -1307,14 +1356,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "bridgewater89",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "bridgewater89",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "bridgewater89",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.1303,
   "lng": -73.3763,
   "location_precision": "city"
@@ -1345,14 +1396,16 @@
   "ats": {
    "type": "workday",
    "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
+    "found_by": "evidence"
+   }
+  ],
   "lat": null,
   "lng": null,
   "location_precision": null
@@ -1378,6 +1431,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -15.7504,
   "lng": -47.9763,
@@ -1408,6 +1462,7 @@
    "curated",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 38.6298,
   "lng": -90.1998,
@@ -1437,6 +1492,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 39.2908,
   "lng": -76.6078,
@@ -1466,14 +1522,16 @@
   "ats": {
    "type": "oracle",
    "token": "hdow.fa.us6.oraclecloud.com|CX_1003",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "oracle",
-   "token": "hdow.fa.us6.oraclecloud.com|CX_1003",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "oracle",
+    "token": "hdow.fa.us6.oraclecloud.com|CX_1003",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7272,
   "lng": -74.0104,
   "location_precision": "city"
@@ -1503,6 +1561,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.849,
   "lng": 2.3386,
@@ -1534,14 +1593,16 @@
   "ats": {
    "type": "workday",
    "token": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 38.9299,
   "lng": -77.1713,
   "location_precision": "city"
@@ -1573,14 +1634,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "capstoneinvestmentadvisors",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "capstoneinvestmentadvisors",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "capstoneinvestmentadvisors",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7164,
   "lng": -74.0208,
   "location_precision": "city"
@@ -1611,14 +1674,16 @@
   "ats": {
    "type": "workable",
    "token": "capula-investment-management-ltd",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workable",
-   "token": "capula-investment-management-ltd",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workable",
+    "token": "capula-investment-management-ltd",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.4998,
   "lng": -0.133,
   "location_precision": "city"
@@ -1645,6 +1710,7 @@
    "curated",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 44.9359,
   "lng": -93.4683,
@@ -1679,14 +1745,16 @@
   "ats": {
    "type": "workday",
    "token": "osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.057,
   "lng": -73.5427,
   "location_precision": "city"
@@ -1713,6 +1781,7 @@
    "wikipedia-boutique-investment-bank",
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7216,
   "lng": -74.0172,
@@ -1745,14 +1814,16 @@
   "ats": {
    "type": "workday",
    "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.4661,
   "lng": -0.5952,
   "location_precision": "city"
@@ -1783,14 +1854,16 @@
   "ats": {
    "type": "workday",
    "token": "chevron.wd5.myworkdayjobs.com|chevron|University",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "chevron.wd5.myworkdayjobs.com|chevron|University",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "chevron.wd5.myworkdayjobs.com|chevron|University",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 29.744,
   "lng": -95.371,
   "location_precision": "city"
@@ -1829,14 +1902,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "chicagotrading",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "chicagotrading",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "chicagotrading",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8657,
   "lng": -87.6378,
   "location_precision": "city"
@@ -1862,6 +1937,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 39.8894,
   "lng": 116.3902,
@@ -1891,6 +1967,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 39.8846,
   "lng": 116.3998,
@@ -1924,22 +2001,22 @@
   "ats": {
    "type": "workday",
    "token": "cibc.wd3.myworkdayjobs.com|cibc|search",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "cibc.wd3.myworkdayjobs.com|cibc|search",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "workday",
     "token": "cibc.wd3.myworkdayjobs.com|cibc|campus",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "cibc.wd3.myworkdayjobs.com|cibc|search",
+    "found_by": "evidence"
+   },
    {
     "type": "workday",
     "token": "cibc.wd3.myworkdayjobs.com|cibc|campus",
@@ -1973,6 +2050,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 3.1314,
   "lng": 101.6973,
@@ -2004,6 +2082,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 25.7709,
   "lng": -80.1886,
@@ -2041,6 +2120,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 25.7625,
   "lng": -80.181,
@@ -2069,6 +2149,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 39.8894,
   "lng": 116.4058,
@@ -2102,14 +2183,16 @@
   "ats": {
    "type": "workday",
    "token": "citi.wd5.myworkdayjobs.com|citi|2",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "citi.wd5.myworkdayjobs.com|citi|2",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "citi.wd5.myworkdayjobs.com|citi|2",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7208,
   "lng": -74.0176,
   "location_precision": "city"
@@ -2138,6 +2221,7 @@
    "curated",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 46.1944,
   "lng": 6.1332,
@@ -2169,6 +2253,7 @@
   "sources": [
    "fia-ptg"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 43.5008,
   "lng": -100.6898,
@@ -2195,6 +2280,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 50.1097,
   "lng": 8.6769,
@@ -2225,6 +2311,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.8035,
   "lng": 2.3271,
@@ -2253,6 +2340,7 @@
   "sources": [
    "nu-fintech-quant-internships"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7064,
   "lng": -73.9992,
@@ -2285,6 +2373,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.704,
   "lng": -73.9892,
@@ -2311,6 +2400,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -2343,14 +2433,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:davinciderivatives",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "eu:davinciderivatives",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "eu:davinciderivatives",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 52.3792,
   "lng": 4.8945,
   "location_precision": "city"
@@ -2378,6 +2470,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 35.691,
   "lng": 139.6419,
@@ -2404,6 +2497,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 56.1521,
   "lng": 10.2063,
@@ -2432,6 +2526,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 1.3321,
   "lng": 103.827,
@@ -2460,6 +2555,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5046,
   "lng": -0.1138,
@@ -2489,6 +2585,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 46.8125,
   "lng": -71.1631,
@@ -2520,14 +2617,16 @@
   "ats": {
    "type": "workday",
    "token": "db.wd3.myworkdayjobs.com|db|DBWebsite",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "db.wd3.myworkdayjobs.com|db|DBWebsite",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "db.wd3.myworkdayjobs.com|db|DBWebsite",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 50.1045,
   "lng": 8.6833,
   "location_precision": "city"
@@ -2568,22 +2667,22 @@
   "ats": {
    "type": "greenhouse",
    "token": "drweng",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "drweng",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "greenhouse",
     "token": "drwuniversityjobs",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "drweng",
+    "found_by": "evidence"
+   },
    {
     "type": "greenhouse",
     "token": "drwuniversityjobs",
@@ -2615,6 +2714,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7224,
   "lng": -74.0216,
@@ -2650,14 +2750,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "dvtrading",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "dvtrading",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "dvtrading",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8845,
   "lng": -87.6374,
   "location_precision": "city"
@@ -2691,14 +2793,16 @@
   "ats": {
    "type": "workable",
    "token": "eagle-seven",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workable",
-   "token": "eagle-seven",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workable",
+    "token": "eagle-seven",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8617,
   "lng": -87.6374,
   "location_precision": "city"
@@ -2726,6 +2830,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5142,
   "lng": -0.1338,
@@ -2752,6 +2857,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5026,
   "lng": -0.111,
@@ -2778,6 +2884,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8996,
   "lng": 12.506,
@@ -2810,14 +2917,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "engelhart",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "engelhart",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "engelhart",
+    "found_by": "evidence"
+   }
+  ],
   "lat": null,
   "lng": null,
   "location_precision": null
@@ -2847,6 +2956,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -2876,14 +2986,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "engineersgate",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "engineersgate",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "engineersgate",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7244,
   "lng": -73.9872,
   "location_precision": "city"
@@ -2911,6 +3023,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.9076,
   "lng": 12.492,
@@ -2940,14 +3053,16 @@
   "ats": {
    "type": "workday",
    "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 58.9786,
   "lng": 5.7339,
   "location_precision": "city"
@@ -2974,6 +3089,7 @@
    "wikipedia-boutique-investment-bank",
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7212,
   "lng": -73.9944,
@@ -3007,14 +3123,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "exoduspoint",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "exoduspoint",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "exoduspoint",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.71,
   "lng": -74.0052,
   "location_precision": "city"
@@ -3042,6 +3160,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 30.0975,
   "lng": -95.4116,
@@ -3071,6 +3190,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5114,
   "lng": -0.1382,
@@ -3099,6 +3219,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 37.7869,
   "lng": -122.4058,
@@ -3133,14 +3254,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "fiveringsllc",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "fiveringsllc",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "fiveringsllc",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7124,
   "lng": -73.9952,
   "location_precision": "city"
@@ -3180,14 +3303,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "flowtraders",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "flowtraders",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "flowtraders",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 52.3736,
   "lng": 4.9117,
   "location_precision": "city"
@@ -3215,6 +3340,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.0522,
   "lng": -73.5479,
@@ -3246,14 +3372,16 @@
   "ats": {
    "type": "workday",
    "token": "gresearch.wd103.myworkdayjobs.com|gresearch|G-Research",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "gresearch.wd103.myworkdayjobs.com|gresearch|G-Research",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "gresearch.wd103.myworkdayjobs.com|gresearch|G-Research",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.4898,
   "lng": -0.1218,
   "location_precision": "city"
@@ -3284,14 +3412,16 @@
   "ats": {
    "type": "workday",
    "token": "gam.wd3.myworkdayjobs.com|gam|GAM",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "gam.wd3.myworkdayjobs.com|gam|GAM",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "gam.wd3.myworkdayjobs.com|gam|GAM",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 47.3813,
   "lng": 8.5245,
   "location_precision": "city"
@@ -3322,14 +3452,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "gardacp",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "gardacp",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "gardacp",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 44.9649,
   "lng": -93.5238,
   "location_precision": "city"
@@ -3359,14 +3491,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "gelbergroup",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "gelbergroup",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "gelbergroup",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8649,
   "lng": -87.635,
   "location_precision": "city"
@@ -3403,14 +3537,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "genevatrading",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "genevatrading",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "genevatrading",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8829,
   "lng": -87.6414,
   "location_precision": "city"
@@ -3440,14 +3576,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:glencoreuk",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "eu:glencoreuk",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "eu:glencoreuk",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 47.2143,
   "lng": 8.5231,
   "location_precision": "city"
@@ -3479,14 +3617,16 @@
   "ats": {
    "type": "oracle",
    "token": "hdpc.fa.us2.oraclecloud.com|LateralHiring",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "oracle",
-   "token": "hdpc.fa.us2.oraclecloud.com|LateralHiring",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "oracle",
+    "token": "hdpc.fa.us2.oraclecloud.com|LateralHiring",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7216,
   "lng": -74.0204,
   "location_precision": "city"
@@ -3518,14 +3658,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "grahamcapitalmanagement",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "grahamcapitalmanagement",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "grahamcapitalmanagement",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.0526,
   "lng": -73.4311,
   "location_precision": "city"
@@ -3554,14 +3696,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "grasshopperasia",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "grasshopperasia",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "grasshopperasia",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 1.3709,
   "lng": 103.8278,
   "location_precision": "city"
@@ -3592,14 +3736,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "gravitonresearchcapital",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "gravitonresearchcapital",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "gravitonresearchcapital",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 28.4439,
   "lng": 77.0334,
   "location_precision": "city"
@@ -3627,6 +3773,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7196,
   "lng": -74.0248,
@@ -3656,6 +3803,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8933,
   "lng": -87.631,
@@ -3687,14 +3835,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "gsacapital",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "gsacapital",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "gsacapital",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5178,
   "lng": -0.133,
   "location_precision": "city"
@@ -3723,6 +3873,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7232,
   "lng": -73.998,
@@ -3751,6 +3902,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7052,
   "lng": -73.9952,
@@ -3783,14 +3935,16 @@
   "ats": {
    "type": "workday",
    "token": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "gunvor.wd3.myworkdayjobs.com|gunvor|Gunvor_Careers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 46.214,
   "lng": 6.1416,
   "location_precision": "city"
@@ -3816,6 +3970,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 59.3473,
   "lng": 18.0618,
@@ -3848,14 +4003,16 @@
   "ats": {
    "type": "lever",
    "token": "hap-capital",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "lever",
-   "token": "hap-capital",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "lever",
+    "token": "hap-capital",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7324,
   "lng": -74.0028,
   "location_precision": "city"
@@ -3886,6 +4043,7 @@
   "sources": [
    "fia-ptg"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 33.1797,
   "lng": -99.3344,
@@ -3919,14 +4077,16 @@
   "ats": {
    "type": "workday",
    "token": "pnc.wd5.myworkdayjobs.com|pnc|HarrisWilliams",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "pnc.wd5.myworkdayjobs.com|pnc|HarrisWilliams",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "pnc.wd5.myworkdayjobs.com|pnc|HarrisWilliams",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 37.5475,
   "lng": -77.4308,
   "location_precision": "city"
@@ -3954,6 +4114,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7032,
   "lng": -73.9876,
@@ -3988,14 +4149,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "headlandstechnologiesllc",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "headlandstechnologiesllc",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "headlandstechnologiesllc",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8721,
   "lng": -87.6234,
   "location_precision": "city"
@@ -4026,6 +4189,7 @@
   "sources": [
    "fia-ptg"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8817,
   "lng": -87.6322,
@@ -4055,14 +4219,16 @@
   "ats": {
    "type": "workday",
    "token": "hl.wd1.myworkdayjobs.com|hl|Campus",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "hl.wd1.myworkdayjobs.com|hl|Campus",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "hl.wd1.myworkdayjobs.com|hl|Campus",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 34.0686,
   "lng": -118.2597,
   "location_precision": "city"
@@ -4088,6 +4254,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5106,
   "lng": -0.1278,
@@ -4126,6 +4293,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7032,
   "lng": -74.024,
@@ -4157,14 +4325,16 @@
   "ats": {
    "type": "workday",
    "token": "iberdrola.wd3.myworkdayjobs.com|iberdrola|iberdrola",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "iberdrola.wd3.myworkdayjobs.com|iberdrola|iberdrola",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "iberdrola.wd3.myworkdayjobs.com|iberdrola|iberdrola",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 43.267,
   "lng": -2.9294,
   "location_precision": "city"
@@ -4193,6 +4363,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 39.9206,
   "lng": 116.3934,
@@ -4219,6 +4390,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 19.0608,
   "lng": 72.8589,
@@ -4257,6 +4429,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 52.3752,
   "lng": 4.8889,
@@ -4286,6 +4459,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 56.1713,
   "lng": 10.1871,
@@ -4317,14 +4491,16 @@
   "ats": {
    "type": "workday",
    "token": "ing.wd3.myworkdayjobs.com|ing|icsgblcor",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "ing.wd3.myworkdayjobs.com|ing|icsgblcor",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "ing.wd3.myworkdayjobs.com|ing|icsgblcor",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 52.3748,
   "lng": 4.8909,
   "location_precision": "city"
@@ -4353,6 +4529,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 45.0535,
   "lng": 7.6765,
@@ -4382,6 +4559,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -23.5497,
   "lng": -46.6201,
@@ -4410,6 +4588,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 46.222,
   "lng": 6.1468,
@@ -4440,6 +4619,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.0246,
   "lng": 28.9648,
@@ -4468,6 +4648,7 @@
   "sources": [
    "kadoa-quant-jobs"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7723,
   "lng": -74.379,
@@ -4506,14 +4687,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "janestreet",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "janestreet",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "janestreet",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7296,
   "lng": -73.9928,
   "location_precision": "city"
@@ -4545,14 +4728,16 @@
   "ats": {
    "type": "oracle",
    "token": "hdid.fa.us2.oraclecloud.com|CX_1",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "oracle",
-   "token": "hdid.fa.us2.oraclecloud.com|CX_1",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "oracle",
+    "token": "hdid.fa.us2.oraclecloud.com|CX_1",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7144,
   "lng": -74.0172,
   "location_precision": "city"
@@ -4580,6 +4765,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 1.3461,
   "lng": 103.805,
@@ -4615,14 +4801,16 @@
   "ats": {
    "type": "oracle",
    "token": "jpmc.fa.oraclecloud.com|CX_1001",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "oracle",
-   "token": "jpmc.fa.oraclecloud.com|CX_1001",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "oracle",
+    "token": "jpmc.fa.oraclecloud.com|CX_1001",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7112,
   "lng": -73.992,
   "location_precision": "city"
@@ -4656,6 +4844,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8657,
   "lng": -87.6434,
@@ -4685,6 +4874,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 50.8443,
   "lng": 4.3413,
@@ -4717,14 +4907,16 @@
   "ats": {
    "type": "workday",
    "token": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "keybank.wd5.myworkdayjobs.com|keybank|External_Career_Site",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.4885,
   "lng": -81.7,
   "location_precision": "city"
@@ -4753,14 +4945,16 @@
   "ats": {
    "type": "ashby",
    "token": "keyrock",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "ashby",
-   "token": "keyrock",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "ashby",
+    "token": "keyrock",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 50.8627,
   "lng": 4.3469,
   "location_precision": "city"
@@ -4789,6 +4983,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 33.1888,
   "lng": -98.1442,
@@ -4817,6 +5012,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 19.0824,
   "lng": 72.8661,
@@ -4845,6 +5041,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5046,
   "lng": -0.147,
@@ -4876,14 +5073,16 @@
   "ats": {
    "type": "oracle",
    "token": "hcxs.fa.us2.oraclecloud.com|CX_1",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "oracle",
-   "token": "hcxs.fa.us2.oraclecloud.com|CX_1",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "oracle",
+    "token": "hcxs.fa.us2.oraclecloud.com|CX_1",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7056,
   "lng": -73.9912,
   "location_precision": "city"
@@ -4912,6 +5111,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 45.4833,
   "lng": -73.5509,
@@ -4942,14 +5142,16 @@
   "ats": {
    "type": "oracle",
    "token": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "oracle",
-   "token": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "oracle",
+    "token": "icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7176,
   "lng": -74.0008,
   "location_precision": "city"
@@ -4975,6 +5177,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 42.3549,
   "lng": -71.0533,
@@ -5006,6 +5209,7 @@
   "sources": [
    "fia-ptg"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -5032,6 +5236,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8797,
   "lng": -87.6242,
@@ -5058,6 +5263,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.73,
   "lng": -74.0116,
@@ -5087,6 +5293,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5002,
   "lng": -0.1094,
@@ -5117,6 +5324,7 @@
    "curated",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.9408,
   "lng": 4.4625,
@@ -5146,22 +5354,22 @@
   "ats": {
    "type": "workday",
    "token": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "workday",
     "token": "mtb.wd5.myworkdayjobs.com|mtb|Campus",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "mtb.wd5.myworkdayjobs.com|mtb|MTB",
+    "found_by": "evidence"
+   },
    {
     "type": "workday",
     "token": "mtb.wd5.myworkdayjobs.com|mtb|Campus",
@@ -5197,6 +5405,7 @@
    "curated",
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -33.8776,
   "lng": 151.1973,
@@ -5231,6 +5440,7 @@
    "fia-epta",
    "nu-fintech-quant-internships"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5266,
   "lng": -0.1418,
@@ -5266,14 +5476,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:mangroup",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "eu:mangroup",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "eu:mangroup",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.4898,
   "lng": -0.133,
   "location_precision": "city"
@@ -5302,6 +5514,7 @@
    "quantt-directory",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.4954,
   "lng": -0.1386,
@@ -5335,6 +5548,7 @@
    "fia-ptg",
    "kadoa-quant-jobs"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8669,
   "lng": -87.6294,
@@ -5366,27 +5580,27 @@
   "ats": {
    "type": "greenhouse",
    "token": "marshallwace",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "marshallwace",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "greenhouse",
     "token": "mwinternshipprogram",
-    "found_by": "evidence"
+    "found_by": "seed"
    },
    {
     "type": "greenhouse",
     "token": "mw-tech-grad",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "marshallwace",
+    "found_by": "evidence"
+   },
    {
     "type": "greenhouse",
     "token": "mwinternshipprogram",
@@ -5435,14 +5649,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "mavensecuritiesholdingltd",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "mavensecuritiesholdingltd",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "mavensecuritiesholdingltd",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5066,
   "lng": -0.1106,
   "location_precision": "city"
@@ -5468,6 +5684,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 3.1478,
   "lng": 101.6829,
@@ -5494,6 +5711,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 45.4606,
   "lng": 9.1836,
@@ -5524,6 +5742,7 @@
    "curated",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 46.1888,
   "lng": 6.1496,
@@ -5550,6 +5769,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 47.2119,
   "lng": 8.5107,
@@ -5576,6 +5796,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 56.1533,
   "lng": 10.2079,
@@ -5611,14 +5832,16 @@
   "ats": {
    "type": "eightfold",
    "token": "mlp|mlp.com",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "eightfold",
-   "token": "mlp|mlp.com",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "eightfold",
+    "token": "mlp|mlp.com",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7,
   "lng": -74.0024,
   "location_precision": "city"
@@ -5644,6 +5867,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 56.1961,
   "lng": 9.5408,
@@ -5672,6 +5896,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 35.6578,
   "lng": 139.6387,
@@ -5700,6 +5925,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7284,
   "lng": -73.9984,
@@ -5732,14 +5958,16 @@
   "ats": {
    "type": "workday",
    "token": "ms.wd5.myworkdayjobs.com|ms|External",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "ms.wd5.myworkdayjobs.com|ms|External",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "ms.wd5.myworkdayjobs.com|ms|External",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7112,
   "lng": -74.0228,
   "location_precision": "city"
@@ -5770,22 +5998,22 @@
   "ats": {
    "type": "workday",
    "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "workday",
     "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-earlycareers",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-careers",
+    "found_by": "evidence"
+   },
    {
     "type": "workday",
     "token": "mufgub.wd3.myworkdayjobs.com|mufgub|mufg-earlycareers",
@@ -5820,6 +6048,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 45.5073,
   "lng": -73.5797,
@@ -5849,6 +6078,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.873,
   "lng": 2.3714,
@@ -5878,6 +6108,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -5906,6 +6137,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 35.6874,
   "lng": 139.6499,
@@ -5932,6 +6164,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 60.1611,
   "lng": 24.9472,
@@ -5960,6 +6193,7 @@
   "sources": [
    "kadoa-quant-jobs"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 59.9195,
   "lng": 10.7602,
@@ -5988,6 +6222,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.9677,
   "lng": 4.7692,
@@ -6017,6 +6252,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 1.3525,
   "lng": 103.8178,
@@ -6050,14 +6286,16 @@
   "ats": {
    "type": "ashby",
    "token": "old-mission-capital",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "ashby",
-   "token": "old-mission-capital",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "ashby",
+    "token": "old-mission-capital",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8897,
   "lng": -87.6182,
   "location_precision": "city"
@@ -6094,6 +6332,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 52.3528,
   "lng": 4.9121,
@@ -6120,6 +6359,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -6153,14 +6393,16 @@
   "ats": {
    "type": "workday",
    "token": "empower.wd12.myworkdayjobs.com|empower|PanAgora",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "empower.wd12.myworkdayjobs.com|empower|PanAgora",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "empower.wd12.myworkdayjobs.com|empower|PanAgora",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 42.3585,
   "lng": -71.0781,
   "location_precision": "city"
@@ -6191,6 +6433,7 @@
   "sources": [
    "fia-epta"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.2516,
   "lng": 10.158,
@@ -6224,14 +6467,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "pdtpartners",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "pdtpartners",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "pdtpartners",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7076,
   "lng": -73.9872,
   "location_precision": "city"
@@ -6264,14 +6509,16 @@
   "ats": {
    "type": "workday",
    "token": "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8621,
   "lng": -87.6258,
   "location_precision": "city"
@@ -6299,6 +6546,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7252,
   "lng": -73.9928,
@@ -6331,14 +6579,16 @@
   "ats": {
    "type": "workday",
    "token": "pimco.wd1.myworkdayjobs.com|pimco|pimco-careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "pimco.wd1.myworkdayjobs.com|pimco|pimco-careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "pimco.wd1.myworkdayjobs.com|pimco|pimco-careers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 33.6117,
   "lng": -117.9262,
   "location_precision": "city"
@@ -6369,14 +6619,16 @@
   "ats": {
    "type": "workday",
    "token": "pipersandler.wd501.myworkdayjobs.com|pipersandler|Piper_Sandler_Careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "pipersandler.wd501.myworkdayjobs.com|pipersandler|Piper_Sandler_Careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "pipersandler.wd501.myworkdayjobs.com|pipersandler|Piper_Sandler_Careers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 44.977,
   "lng": -93.2698,
   "location_precision": "city"
@@ -6405,14 +6657,16 @@
   "ats": {
    "type": "workday",
    "token": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "pjtpartners.wd1.myworkdayjobs.com|pjtpartners|Careers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.732,
   "lng": -74.0124,
   "location_precision": "city"
@@ -6444,14 +6698,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "point72",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "point72",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "point72",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.0402,
   "lng": -73.5551,
   "location_precision": "city"
@@ -6477,6 +6733,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 52.2155,
   "lng": 5.1587,
@@ -6506,6 +6763,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5262,
   "lng": -0.1458,
@@ -6532,6 +6790,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 37.7573,
   "lng": -122.4038,
@@ -6564,14 +6823,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "quadraturecapital",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "quadraturecapital",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "quadraturecapital",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.4978,
   "lng": -0.1346,
   "location_precision": "city"
@@ -6599,6 +6860,7 @@
   "sources": [
    "kadoa-quant-jobs"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.732,
   "lng": -74.0012,
@@ -6630,14 +6892,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:quantboxresearchpte",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "eu:quantboxresearchpte",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "eu:quantboxresearchpte",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 1.3589,
   "lng": 103.839,
   "location_precision": "city"
@@ -6672,6 +6936,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 29.7548,
   "lng": -95.3626,
@@ -6706,14 +6971,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "quberesearchandtechnologies",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "quberesearchandtechnologies",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "quberesearchandtechnologies",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5018,
   "lng": -0.1106,
   "location_precision": "city"
@@ -6742,14 +7009,16 @@
   "ats": {
    "type": "workday",
    "token": "wd3.myworkdaysite.com|rabobank|jobs",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "wd3.myworkdaysite.com|rabobank|jobs",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "wd3.myworkdaysite.com|rabobank|jobs",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 52.0811,
   "lng": 5.111,
   "location_precision": "city"
@@ -6780,22 +7049,22 @@
   "ats": {
    "type": "greenhouse",
    "token": "radixexperienced",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "radixexperienced",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "greenhouse",
     "token": "radixuniversity",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "radixexperienced",
+    "found_by": "evidence"
+   },
    {
     "type": "greenhouse",
     "token": "radixuniversity",
@@ -6829,6 +7098,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 27.7692,
   "lng": -82.6575,
@@ -6861,22 +7131,22 @@
   "ats": {
    "type": "workday",
    "token": "rbc.wd3.myworkdayjobs.com|rbc|rbcglobal1",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "rbc.wd3.myworkdayjobs.com|rbc|rbcglobal1",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "workday",
     "token": "rbc.wd3.myworkdayjobs.com|rbc|RBCEARLYTALENT1",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "rbc.wd3.myworkdayjobs.com|rbc|rbcglobal1",
+    "found_by": "evidence"
+   },
    {
     "type": "workday",
     "token": "rbc.wd3.myworkdayjobs.com|rbc|RBCEARLYTALENT1",
@@ -6913,6 +7183,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.9491,
   "lng": -73.1071,
@@ -6944,14 +7215,16 @@
   "ats": {
    "type": "workday",
    "token": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.4076,
   "lng": -3.7098,
   "location_precision": "city"
@@ -6977,6 +7250,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 3.141,
   "lng": 101.6989,
@@ -7009,14 +7283,16 @@
   "ats": {
    "type": "workday",
    "token": "baird.wd1.myworkdayjobs.com|baird|careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "baird.wd1.myworkdayjobs.com|baird|careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "baird.wd1.myworkdayjobs.com|baird|careers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 43.0229,
   "lng": -87.9145,
   "location_precision": "city"
@@ -7045,6 +7321,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 33.6157,
   "lng": -117.9162,
@@ -7074,6 +7351,7 @@
    "wikipedia-boutique-investment-bank",
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.8706,
   "lng": 2.3482,
@@ -7106,6 +7384,7 @@
   "sources": [
    "fia-epta"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 50.0947,
   "lng": 14.4278,
@@ -7134,6 +7413,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.4472,
   "lng": 6.9992,
@@ -7160,6 +7440,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -33.9141,
   "lng": 18.4093,
@@ -7188,6 +7469,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 55.7542,
   "lng": 37.6053,
@@ -7217,6 +7499,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 19.0704,
   "lng": 72.8821,
@@ -7250,14 +7533,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "schonfeld",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "schonfeld",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "schonfeld",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.72,
   "lng": -74.0216,
   "location_precision": "city"
@@ -7286,6 +7571,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 43.6708,
   "lng": -79.3784,
@@ -7312,6 +7598,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 44.0289,
   "lng": -95.887,
@@ -7341,6 +7628,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 59.3301,
   "lng": 18.079,
@@ -7369,6 +7657,7 @@
   "sources": [
    "nu-fintech-quant-internships"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7048,
   "lng": -73.9868,
@@ -7395,6 +7684,7 @@
   "sources": [
    "nu-fintech-quant-internships"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.71,
   "lng": -74.0172,
@@ -7427,14 +7717,16 @@
   "ats": {
    "type": "workday",
    "token": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "shell.wd3.myworkdayjobs.com|shell|ShellCareers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5242,
   "lng": -0.1326,
   "location_precision": "city"
@@ -7463,6 +7755,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.8746,
   "lng": 2.3502,
@@ -7491,6 +7784,7 @@
   "sources": [
    "kadoa-quant-jobs"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -7522,6 +7816,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.704,
   "lng": -73.9864,
@@ -7554,6 +7849,7 @@
   "sources": [
    "fia-epta"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 50.5449,
   "lng": 11.7509,
@@ -7580,6 +7876,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -26.2025,
   "lng": 28.0665,
@@ -7608,6 +7905,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.4978,
   "lng": -0.1122,
@@ -7634,6 +7932,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 59.9335,
   "lng": 10.745,
@@ -7665,14 +7964,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "scm",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "scm",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "scm",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.041,
   "lng": -75.3547,
   "location_precision": "city"
@@ -7703,6 +8004,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 38.6438,
   "lng": -90.2038,
@@ -7731,6 +8033,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7024,
   "lng": -74.0248,
@@ -7757,6 +8060,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.8406,
   "lng": 2.3618,
@@ -7787,6 +8091,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 35.6634,
   "lng": 139.6399,
@@ -7824,6 +8129,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.0064,
   "lng": -75.2409,
@@ -7853,6 +8159,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -7882,14 +8189,16 @@
   "ats": {
    "type": "workday",
    "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 39.2892,
   "lng": -76.6194,
   "location_precision": "city"
@@ -7915,6 +8224,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 45.468,
   "lng": -73.8823,
@@ -7947,14 +8257,16 @@
   "ats": {
    "type": "workday",
    "token": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "td.wd3.myworkdayjobs.com|td|TD_Bank_Careers",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 43.6476,
   "lng": -79.3788,
   "location_precision": "city"
@@ -7986,14 +8298,16 @@
   "ats": {
    "type": "ashby",
    "token": "teza-technologies",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "ashby",
-   "token": "teza-technologies",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "ashby",
+    "token": "teza-technologies",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8921,
   "lng": -87.6282,
   "location_precision": "city"
@@ -8021,6 +8335,7 @@
   "sources": [
    "nu-fintech-quant-internships"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 33.6742,
   "lng": -117.8417,
@@ -8050,6 +8365,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7256,
   "lng": -74.0024,
@@ -8083,6 +8399,7 @@
    "fia-epta",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": -34.3161,
   "lng": 150.9442,
@@ -8112,6 +8429,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 46.1884,
   "lng": 6.1548,
@@ -8147,6 +8465,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.6968,
   "lng": -74.0068,
@@ -8174,6 +8493,7 @@
    "curated",
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 1.3453,
   "lng": 103.8074,
@@ -8206,14 +8526,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "transmarketgroup",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "transmarketgroup",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "transmarketgroup",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8849,
   "lng": -87.6374,
   "location_precision": "city"
@@ -8239,6 +8561,7 @@
   "sources": [
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.944,
   "lng": 4.4949,
@@ -8269,6 +8592,7 @@
    "kadoa-quant-jobs",
    "nu-fintech-quant-internships"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.0622,
   "lng": -73.5531,
@@ -8301,6 +8625,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 35.2175,
   "lng": -80.8507,
@@ -8335,14 +8660,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "tudorgroup",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "tudorgroup",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "tudorgroup",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.0646,
   "lng": -73.5495,
   "location_precision": "city"
@@ -8372,6 +8699,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 40.7252,
   "lng": -74.0196,
@@ -8403,6 +8731,7 @@
   "sources": [
    "fia-epta"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -8431,6 +8760,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 47.3901,
   "lng": 8.5269,
@@ -8460,6 +8790,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 45.4718,
   "lng": 9.1716,
@@ -8486,6 +8817,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.2349,
   "lng": 6.7659,
@@ -8519,14 +8851,16 @@
   "ats": {
    "type": "lever",
    "token": "valkyrietrading",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "lever",
-   "token": "valkyrietrading",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "lever",
+    "token": "valkyrietrading",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.8849,
   "lng": -87.6394,
   "location_precision": "city"
@@ -8559,14 +8893,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "vaticlabs",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "vaticlabs",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "vaticlabs",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7276,
   "lng": -74.0016,
   "location_precision": "city"
@@ -8594,6 +8930,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 53.5575,
   "lng": 10.0025,
@@ -8622,6 +8959,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 48.2106,
   "lng": 16.3694,
@@ -8651,6 +8989,7 @@
    "kadoa-quant-jobs",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.0298,
   "lng": -73.641,
@@ -8689,14 +9028,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "virtu",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "virtu",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "virtu",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 40.7052,
   "lng": -74.0164,
   "location_precision": "city"
@@ -8728,14 +9069,16 @@
   "ats": {
    "type": "smartrecruiters",
    "token": "Vitol",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "smartrecruiters",
-   "token": "Vitol",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "smartrecruiters",
+    "token": "Vitol",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 46.1976,
   "lng": 6.1476,
   "location_precision": "city"
@@ -8769,14 +9112,16 @@
   "ats": {
    "type": "ashby",
    "token": "voleon",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "ashby",
-   "token": "voleon",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "ashby",
+    "token": "voleon",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 37.8811,
   "lng": -122.2658,
   "location_precision": "city"
@@ -8808,14 +9153,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "voloridgeinvestmentmanagement",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "voloridgeinvestmentmanagement",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "voloridgeinvestmentmanagement",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 26.9382,
   "lng": -80.1074,
   "location_precision": "city"
@@ -8844,6 +9191,7 @@
   "sources": [
    "wikipedia-list-of-investment-banks"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 55.767,
   "lng": 37.6269,
@@ -8874,22 +9222,22 @@
   "ats": {
    "type": "greenhouse",
    "token": "walleyecapital-external-fulltime",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "walleyecapital-external-fulltime",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
   "ats_extra": [
    {
     "type": "greenhouse",
     "token": "walleyecapital-external-students",
-    "found_by": "evidence"
+    "found_by": "seed"
    }
   ],
-  "seed_ats_extra": [
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "walleyecapital-external-fulltime",
+    "found_by": "evidence"
+   },
    {
     "type": "greenhouse",
     "token": "walleyecapital-external-students",
@@ -8926,6 +9274,7 @@
   "sources": [
    "fia-epta"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 52.0567,
   "lng": 4.7209,
@@ -8957,14 +9306,16 @@
   "ats": {
    "type": "workday",
    "token": "wellington.wd5.myworkdayjobs.com|wellington|External",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "wellington.wd5.myworkdayjobs.com|wellington|External",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "wellington.wd5.myworkdayjobs.com|wellington|External",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 42.3449,
   "lng": -71.0733,
   "location_precision": "city"
@@ -8993,14 +9344,16 @@
   "ats": {
    "type": "workday",
    "token": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "workday",
-   "token": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "workday",
+    "token": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 37.7937,
   "lng": -122.4086,
   "location_precision": "city"
@@ -9029,6 +9382,7 @@
   "sources": [
    "fia-ptg"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8893,
   "lng": -87.6282,
@@ -9057,6 +9411,7 @@
   "sources": [
    "curated"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8745,
   "lng": -87.6298,
@@ -9085,6 +9440,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 1.3473,
   "lng": 103.821,
@@ -9115,14 +9471,16 @@
   "ats": {
    "type": "lever",
    "token": "wintermute-trading",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "lever",
-   "token": "wintermute-trading",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "lever",
+    "token": "wintermute-trading",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5198,
   "lng": -0.129,
   "location_precision": "city"
@@ -9154,14 +9512,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "eu:winton",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "eu:winton",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "eu:winton",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5222,
   "lng": -0.1086,
   "location_precision": "city"
@@ -9189,6 +9549,7 @@
   "sources": [
    "tradinginterview-energy-commodity-firms"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": null,
   "lng": null,
@@ -9219,6 +9580,7 @@
    "nu-fintech-quant-internships",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8657,
   "lng": -87.6138,
@@ -9250,14 +9612,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "worldquant",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "worldquant",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "worldquant",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 41.0434,
   "lng": -73.5655,
   "location_precision": "city"
@@ -9286,14 +9650,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "xantium",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "xantium",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "xantium",
+    "found_by": "evidence"
+   }
+  ],
   "lat": null,
   "lng": null,
   "location_precision": null
@@ -9328,6 +9694,7 @@
    "fia-ptg",
    "quantt-directory"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 41.8685,
   "lng": -87.6286,
@@ -9359,14 +9726,16 @@
   "ats": {
    "type": "greenhouse",
    "token": "xtxmarketstechnologies",
-   "found_by": "evidence"
+   "found_by": "seed"
   },
-  "careers_status": "ats",
-  "seed_ats": {
-   "type": "greenhouse",
-   "token": "xtxmarketstechnologies",
-   "found_by": "evidence"
-  },
+  "careers_status": "ats_pending",
+  "seed_boards": [
+   {
+    "type": "greenhouse",
+    "token": "xtxmarketstechnologies",
+    "found_by": "evidence"
+   }
+  ],
   "lat": 51.5086,
   "lng": -0.1338,
   "location_precision": "city"
@@ -9394,6 +9763,7 @@
   "sources": [
    "wikipedia-boutique-investment-bank"
   ],
+  "seed_boards": [],
   "careers_status": null,
   "lat": 51.5178,
   "lng": -0.1106,

@@ -151,13 +151,15 @@ def clean_html(htmltext: str | None, limit: int = 20000) -> str:
 
 
 def _job(ats, ext_id, title, url, location="", department="", remote=None,
-         employment_type="", posted_at=None, description=""):
+         employment_type="", posted_at=None, description="", org="", ref=None):
+    """One posting. `org` is the hiring organisation as the board publishes it (when it does);
+    `ref` is what detail_text() needs to open the full posting. Neither is published on the site."""
     return {
         "ats": ats, "external_id": str(ext_id), "title": re.sub(r"\s+", " ", (title or "")).strip(),
         "url": url or "", "location": re.sub(r"\s+", " ", (location or "")).strip(),
         "department": (department or "").strip(), "remote": remote,
         "employment_type": (employment_type or "").strip(), "posted_at": posted_at,
-        "description": description or "",
+        "description": description or "", "org": (org or "").strip(), "ref": ref,
     }
 
 
@@ -217,15 +219,6 @@ def greenhouse(token):
                         posted_at=j.get("first_published") or j.get("updated_at"),
                         description=clean_html(j.get("content"))))
     return out
-
-
-def greenhouse_board(token):
-    """Board metadata {name, content} or None (used by the probe)."""
-    eu = token.startswith("eu:")
-    slug = token[3:] if eu else token
-    host = "boards-api.eu.greenhouse.io" if eu else "boards-api.greenhouse.io"
-    s, d = fetch_json(f"https://{host}/v1/boards/{slug}")
-    return d if s == 200 and isinstance(d, dict) else None
 
 
 def lever(token):
@@ -299,7 +292,7 @@ def personio(token):
                            for d in p.findall("jobDescriptions/jobDescription"))
         out.append(_job("personio", g("id"), g("name"), f"https://{token}.jobs.personio.{tld}/job/{g('id')}",
                         g("office"), g("department"), employment_type=g("employmentType"),
-                        posted_at=g("createdAt") or None, description=desc[:20000]))
+                        posted_at=g("createdAt") or None, description=desc[:20000], org=g("subcompany")))
     return out
 
 
@@ -315,7 +308,7 @@ def recruitee(token):
             for j in d["offers"]]
 
 
-def smartrecruiters(token):
+def smartrecruiters(token, max_jobs=None):
     out, offset, total = [], 0, None
     while True:
         s, d = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}")
@@ -334,9 +327,11 @@ def smartrecruiters(token):
                             ", ".join(x for x in [loc.get("city"), (loc.get("country") or "").upper()] if x),
                             (j.get("department") or {}).get("label", ""), remote=remote,
                             employment_type=(j.get("typeOfEmployment") or {}).get("label", ""),
-                            posted_at=j.get("releasedDate")))
+                            posted_at=j.get("releasedDate"), org=(j.get("company") or {}).get("name", ""),
+                            ref=j["id"]))
         offset += len(content)
-        if not content or len(out) == before or offset >= total or offset >= 2000:
+        if (not content or len(out) == before or offset >= total or offset >= 2000
+                or (max_jobs and len(out) >= max_jobs)):
             return out
 
 
@@ -355,7 +350,7 @@ def bamboohr(token):
                         f"https://{token}.bamboohr.com/careers/{j['id']}",
                         ", ".join(x for x in [loc.get("city"), loc.get("state")] if x),
                         j.get("departmentLabel", ""), remote=remote,
-                        employment_type=j.get("employmentStatusLabel", "")))
+                        employment_type=j.get("employmentStatusLabel", ""), ref=j["id"]))
     return out
 
 
@@ -407,7 +402,7 @@ def workday_job_id(external_path: str, bullets) -> str:
     return external_path
 
 
-def workday(token):
+def workday(token, max_jobs=None):
     host, tenant, site = token.split("|")
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     public = f"https://{host}/recruiting/{tenant}/{site}" if "myworkdaysite.com" in host else f"https://{host}/{site}"
@@ -433,9 +428,10 @@ def workday(token):
             seen.add(jid)
             out.append(_job("workday", f"{tenant}:{jid}", p.get("title"), public + path,
                             p.get("locationsText") or "", remote=_mode(p.get("remoteType")),
-                            posted_at=workday_posted(p.get("postedOn"))))
+                            posted_at=workday_posted(p.get("postedOn")), ref=path))
         offset += len(posts)
-        if not posts or len(seen) == before or offset >= total or offset >= WORKDAY_MAX:
+        if (not posts or len(seen) == before or offset >= total or offset >= WORKDAY_MAX
+                or (max_jobs and len(out) >= max_jobs)):
             return out
 
 
@@ -443,7 +439,7 @@ def workday(token):
 ORACLE_PAGE = 25
 
 
-def oracle(token):
+def oracle(token, max_jobs=None):
     host, site = token.split("|")
     out, seen, offset, total = [], set(), 0, None
     version = "latest"
@@ -480,14 +476,15 @@ def oracle(token):
                             remote=_mode(r.get("WorkplaceType") or r.get("WorkplaceTypeCode")),
                             employment_type=r.get("JobSchedule") or r.get("JobType") or "",
                             posted_at=r.get("PostedDate"),
-                            description=(r.get("ShortDescriptionStr") or "")[:4000]))
+                            description=(r.get("ShortDescriptionStr") or "")[:4000], ref=rid))
         offset += len(reqs)
-        if not reqs or len(seen) == before or offset >= total or offset >= 4000:
+        if (not reqs or len(seen) == before or offset >= total or offset >= 4000
+                or (max_jobs and len(out) >= max_jobs)):
             return out
 
 
 # ---- Eightfold (public endpoint behind <tenant>.eightfold.ai/careers)
-def eightfold(token):
+def eightfold(token, max_jobs=None):
     if "|" not in token:
         raise RuntimeError("eightfold: the company domain is unknown")
     tenant, domain = token.split("|")
@@ -511,9 +508,10 @@ def eightfold(token):
                             p.get("canonicalPositionUrl") or f"https://{tenant}.eightfold.ai/careers/job/{pid}",
                             loc, p.get("department") or "",
                             remote=_mode(p.get("work_location_option") or p.get("location_flexibility")),
-                            posted_at=_s_to_iso(p.get("t_create"))))
+                            posted_at=_s_to_iso(p.get("t_create")), ref=pid))
         start += len(positions)
-        if not positions or len(seen) == before or (isinstance(count, int) and start >= count) or start >= 3000:
+        if (not positions or len(seen) == before or (isinstance(count, int) and start >= count) or start >= 3000
+                or (max_jobs and len(out) >= max_jobs)):
             return out
 
 
@@ -569,15 +567,65 @@ def board_url(ats: str, token: str) -> str | None:
     return None
 
 
-def fetch_board(ats: str, token: str) -> list[dict]:
+PAGINATED = {"workday", "oracle", "smartrecruiters", "eightfold"}
+
+
+def fetch_board(ats: str, token: str, max_jobs: int | None = None) -> list[dict]:
+    """Postings of a board. max_jobs stops the paginated readers early (enough to judge a board)."""
     if ats not in FETCHERS:
         raise RuntimeError(f"{ats}: no reader")
+    if max_jobs and ats in PAGINATED:
+        return FETCHERS[ats](token, max_jobs=max_jobs)
     return FETCHERS[ats](token)
 
 
-def verify(ats: str, token: str) -> int | None:
-    """Number of open roles if the board answers, else None."""
-    try:
-        return len(fetch_board(ats, token))
-    except Exception:
-        return None
+# --------------------------------------------------------------- full postings (for the board check)
+def _strings(obj, limit: int = 12000) -> str:
+    """Every text value of a JSON answer, in order (robust to the shapes of detail endpoints)."""
+    out, n, stack = [], 0, [obj]
+    while stack and n < limit:
+        x = stack.pop()
+        if isinstance(x, str):
+            if len(x) > 2 and not x.startswith("http"):
+                out.append(x)
+                n += len(x)
+        elif isinstance(x, dict):
+            stack.extend(reversed([v for k, v in x.items() if k not in ("similarJobs", "links", "facets")]))
+        elif isinstance(x, list):
+            stack.extend(reversed(x))
+    return clean_html("\n".join(out))[:limit]
+
+
+def detail_text(ats: str, token: str, job: dict) -> str:
+    """Full text of one posting (description, hiring organisation), for boards whose list
+    gives titles only (Workday, Oracle, SmartRecruiters, Eightfold, BambooHR, Breezy...)."""
+    ref = job.get("ref")
+    if ats == "workday" and ref:
+        host, tenant, site = token.split("|")
+        s, d = fetch_json(f"https://{host}/wday/cxs/{tenant}/{site}{ref}", ua=BROWSER_UA)
+        if s == 200 and isinstance(d, dict):
+            return _strings({"org": d.get("hiringOrganization"), "job": d.get("jobPostingInfo")})
+    elif ats == "oracle" and ref:
+        host, site = token.split("|")
+        s, d = fetch_json(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+                          f"?expand=all&onlyData=true&finder=ById;Id=%22{ref}%22,siteNumber={site}", ua=BROWSER_UA)
+        if s == 200 and isinstance(d, dict):
+            return _strings((d.get("items") or [{}])[0])
+    elif ats == "smartrecruiters" and ref:
+        s, d = fetch_json(f"https://api.smartrecruiters.com/v1/companies/{token}/postings/{ref}")
+        if s == 200 and isinstance(d, dict):
+            return _strings({"company": d.get("company"), "ad": d.get("jobAd")})
+    elif ats == "eightfold" and ref and "|" in token:
+        tenant, domain = token.split("|")
+        s, d = fetch_json(f"https://{tenant}.eightfold.ai/api/apply/v2/jobs/{ref}?domain={domain}", ua=BROWSER_UA)
+        if s == 200 and isinstance(d, dict):
+            return _strings(d)
+    elif ats == "bamboohr" and ref:
+        s, d = fetch_json(f"https://{token}.bamboohr.com/careers/{ref}/detail")
+        if s == 200 and isinstance(d, dict):
+            return _strings(d.get("result") or d)
+    if job.get("url", "").startswith("http"):
+        s, _, page = fetch(job["url"], ua=BROWSER_UA)
+        if s == 200:
+            return clean_html(page)[:12000]
+    return ""
