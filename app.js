@@ -1,33 +1,38 @@
-/* FinRadar: a globe, a companies dashboard and a jobs board for three finance
-   sectors (investment banking, quant, commodities). Static site: everything
-   comes from config/*.json and data/*.json, refreshed daily by GitHub Actions. */
+/* FinRadar: a holographic radar of hiring in investment banking, quant finance and commodities
+   trading. A 3D globe carries one stick per city, as tall as the city's open roles; the HUD
+   around it reads out the sector. Static site: config/*.json and data/*.json are refreshed
+   every day by the GitHub Actions pipeline. */
 
-const NEW_WINDOW_H = 72;          // a role counts as "new" for 3 days after it is first seen
-const CLOSED_WINDOW_D = 14;       // "recently closed" roles shown on demand
-const PAGE = 200;                 // jobs rendered per "show more"
+const NEW_H = 72;            // a role is "new" for 72 hours after it is first seen
+const PAGE = 150;            // rows rendered per "show more"
+const IDLE_MS = 35000;       // idle time before the globe starts scanning its densest cities
+const MAX_STICKS = 220;      // cities drawn as sticks (the long tail of one-role towns adds nothing)
+const MAX_ARCS = 40;
+const MAX_RINGS = 16;
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => (
   { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 const safeUrl = (u) => (typeof u === "string" && /^https?:\/\//i.test(u) ? u : null);
-const plural = (n, w, p) => `${n.toLocaleString("en-US")} ${n === 1 ? w : (p || w + "s")}`;
+const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+const plural = (n, w, p) => `${fmt(n)} ${n === 1 ? w : (p || w + "s")}`;
 const norm = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
-const state = {
-  cfg: null, geo: null, sources: {}, runs: [],
-  companies: [], byId: new Map(), jobs: [], closed: [],
-  jobsBy: {}, closedBy: {}, countryStats: new Map(),
-  sector: "ib", view: "globe", selected: null, selectedCountry: "", hoverCountry: null,
-  globeF: { query: "", active: new Set(), country: "", hiring: false },
-  dash: { query: "", category: "", country: "", coverage: "", sort: "name", hiring: false },
-  board: { query: "", family: "", seniority: "", country: "", mode: "", onlyNew: false, core: false,
-           closed: false, company: "", shown: PAGE },
+const S = {
+  cfg: null, geo: null, sources: {}, runs: [], companies: [], byId: new Map(),
+  jobs: [], closed: [], rejected: null, cityTable: {}, bySector: {}, closedBySector: {},
+  sector: "ib", view: "globe",
+  q: "", desk: "",                                   // globe filters
+  agg: null, target: null,                           // aggregation of the current sector, locked target
+  comp: { q: "", category: "", country: "", board: "", sort: "roles" },
+  jb: { status: "open", q: "", desk: "", level: "", city: "", mode: "", onlyNew: false, core: false, company: "", shown: PAGE },
 };
 let globe = null;
-let countriesGeo = [];
+let countries = [];
+let idleTimer = null, scanTimer = null, scanIndex = 0;
 
-/* ============================================================ loading */
+/* ================================================================== loading */
 async function getJSON(url, fallback) {
   try {
     const r = await fetch(url, { cache: "no-cache" });
@@ -40,758 +45,893 @@ async function getJSON(url, fallback) {
 }
 
 async function init() {
-  const [cfg, geo, sources, companies, jobs, closed, runs, countries] = await Promise.all([
+  const [cfg, geo, sources, companies, jobs, closed, runs, cities, shapes] = await Promise.all([
     getJSON("config/sectors.json"), getJSON("config/geo.json"), getJSON("config/sources.json", { sources: {} }),
     getJSON("data/companies.json"), getJSON("data/jobs.json", []), getJSON("data/jobs_closed.json", []),
-    getJSON("data/runs.json", []), getJSON("data/countries.geojson", { features: [] }),
+    getJSON("data/runs.json", []), getJSON("data/cities.json", {}), getJSON("data/countries.geojson", { features: [] }),
   ]);
-  state.cfg = cfg; state.geo = geo; state.sources = sources.sources || {}; state.runs = runs;
-  state.companies = companies.filter((c) => c.sectors && Object.keys(c.sectors).length);
-  state.companies.forEach((c) => state.byId.set(c.id, c));
-  state.jobs = jobs.filter((j) => state.byId.has(j.company_id));
-  const cutoff = Date.now() - CLOSED_WINDOW_D * 864e5;
-  state.closed = closed.filter((j) => state.byId.has(j.company_id) && Date.parse(j.closed_at) >= cutoff);
-  countriesGeo = countries.features || [];
+  Object.assign(S, { cfg, geo, sources: sources.sources || {}, runs, cityTable: cities });
+  S.companies = companies.filter((c) => c.sectors && Object.keys(c.sectors).length);
+  S.companies.forEach((c) => S.byId.set(c.id, c));
+  S.jobs = jobs.filter((j) => S.byId.has(j.company_id));
+  S.closed = closed.filter((j) => S.byId.has(j.company_id));
+  countries = shapes.features || [];
   indexJobs();
 
-  const saved = (() => { try { return localStorage.getItem("finradar.sector"); } catch { return null; } })();
-  const fromHash = parseHash();
-  setSector(fromHash.sector || (saved in cfg.sectors ? saved : "ib"), { fly: false, push: false });
+  const h = parseHash();
+  let saved = null;
+  try { saved = localStorage.getItem("finradar.sector"); } catch { /* storage blocked */ }
+  S.sector = h.sector || (saved in cfg.sectors ? saved : "ib");
   bindEvents();
+  if (window.matchMedia("(max-width: 860px)").matches) {
+    $("readout").classList.add("collapsed");
+    $("toggleReadout").setAttribute("aria-expanded", "false");
+  }
   buildGlobe();
-  applySector(false);
-  routeFromHash(fromHash);
+  setSector(S.sector, { fly: false, push: false });
+  route(h);
+  boot();
+  setInterval(tick, 1000);
+  tick();
 }
 
 function indexJobs() {
-  const byKey = (list) => {
-    const out = {};
-    for (const s of Object.keys(state.cfg.sectors)) out[s] = new Map();
-    for (const j of list) {
-      for (const s of j.sectors || []) {
-        if (!out[s]) continue;
-        if (!out[s].has(j.company_id)) out[s].set(j.company_id, []);
-        out[s].get(j.company_id).push(j);
-      }
-    }
-    return out;
+  const now = Date.now();
+  const prep = (j) => {
+    j._c = S.byId.get(j.company_id);
+    j._new = !j.baseline && !j.closed_at && (now - Date.parse(j.first_seen_at)) / 36e5 < NEW_H;
+    return j;
   };
-  for (const j of state.jobs.concat(state.closed)) j._cc = jobCountry(j.location);
-  state.jobsBy = byKey(state.jobs);
-  state.closedBy = byKey(state.closed);
+  for (const s of Object.keys(S.cfg.sectors)) { S.bySector[s] = []; S.closedBySector[s] = []; }
+  for (const j of S.jobs) { prep(j); for (const s of j.sectors || []) S.bySector[s]?.push(j); }
+  for (const j of S.closed) { prep(j); for (const s of j.sectors || []) S.closedBySector[s]?.push(j); }
 }
 
-/* ============================================================ helpers */
-const sectorCfg = () => state.cfg.sectors[state.sector];
-const inSector = (c) => !!(c.sectors && c.sectors[state.sector]);
-const catOf = (c) => c.sectors[state.sector];
-const catInfo = (key) => sectorCfg().categories[key] || { label: key, color: "#b9c2cc" };
+/* ================================================================== helpers */
+const sc = () => S.cfg.sectors[S.sector];
+const inSector = (c) => !!(c.sectors && c.sectors[S.sector]);
+const catOf = (c) => c.sectors[S.sector] || Object.values(c.sectors)[0];
+const catInfo = (k) => sc().categories[k] || { label: k || "Other", color: "#8aa9bb" };
 const colorOf = (c) => catInfo(catOf(c)).color;
-const jobsOf = (c) => state.jobsBy[state.sector].get(c.id) || [];
-const closedOf = (c) => state.closedBy[state.sector].get(c.id) || [];
-const isNew = (j) => !j.baseline && (Date.now() - Date.parse(j.first_seen_at)) / 36e5 < NEW_WINDOW_H;
-const hasNew = (c) => jobsOf(c).some(isNew);
-const countryName = (cc) => (state.geo.countries[cc] || {}).name || cc || "";
-const sectorCompanies = () => state.companies.filter(inSector);
+const famLabel = (f) => S.cfg.families[f] || f || "Other";
+const levelLabel = (l) => S.cfg.seniority[l] || "";
+const countryName = (cc) => (S.geo.countries[cc] || {}).name || cc || "";
+const cityName = (key) => (S.cityTable[key] || {}).city || String(key).split("|")[0];
+const cityLine = (key) => { const p = S.cityTable[key]; return p ? `${p.city}, ${countryName(p.country)}` : key; };
+const sectorCompanies = () => S.companies.filter(inSector);
+const accepted = (c) => [c.ats, ...(c.ats_extra || [])].filter((b) => b && b.accepted_at);
+const pendingBoards = (c) => [c.ats, ...(c.ats_extra || [])].filter((b) => b && !b.accepted_at && ATS[b.type]?.reads);
+const jobsOf = (c) => S.bySector[S.sector].filter((j) => j.company_id === c.id);
 const isNewCompany = (c) => c.added_at && Date.now() - Date.parse(c.added_at) < 30 * 864e5;
+
+const ATS = {
+  greenhouse: { label: "Greenhouse", reads: true }, lever: { label: "Lever", reads: true }, ashby: { label: "Ashby", reads: true },
+  workable: { label: "Workable", reads: true }, personio: { label: "Personio", reads: true }, recruitee: { label: "Recruitee", reads: true },
+  smartrecruiters: { label: "SmartRecruiters", reads: true }, bamboohr: { label: "BambooHR", reads: true },
+  breezy: { label: "Breezy HR", reads: true }, workday: { label: "Workday", reads: true }, oracle: { label: "Oracle Recruiting", reads: true },
+  eightfold: { label: "Eightfold", reads: true }, icims: { label: "iCIMS" }, taleo: { label: "Taleo" }, avature: { label: "Avature" },
+  successfactors: { label: "SAP SuccessFactors" }, jobvite: { label: "Jobvite" }, teamtailor: { label: "Teamtailor" },
+  oleeo: { label: "Oleeo" }, hibob: { label: "HiBob" }, adp: { label: "ADP" }, rippling: { label: "Rippling" },
+  pinpoint: { label: "Pinpoint" }, join: { label: "JOIN" }, jazzhr: { label: "JazzHR" }, brassring: { label: "BrassRing" },
+};
+const atsLabel = (t) => (ATS[t] || {}).label || t;
 
 function where(c) {
   const city = c.city || c.approx_city;
   const cc = c.country || c.approx_country;
-  return [city, countryName(cc)].filter(Boolean).join(", ") || "Location not known yet";
+  return [city, countryName(cc)].filter(Boolean).join(", ") || "Headquarters not known yet";
 }
 
-function relTime(iso) {
+function ago(iso) {
   if (!iso) return "";
   const d = (Date.now() - Date.parse(iso)) / 864e5;
   if (d < 1 / 24) return "just now";
   if (d < 1) return `${Math.max(1, Math.round(d * 24))} h ago`;
   if (d < 2) return "yesterday";
-  if (d < 45) return `${Math.floor(d)} days ago`;
+  if (d < 60) return `${Math.floor(d)} days ago`;
   return new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 }
 
-function familyLabel(f) { return state.cfg.families[f] || f; }
-function seniorityLabel(s) { return state.cfg.seniority[s] || ""; }
-
-/* job location -> ISO3, from city names, country names and US state codes */
-let _locIndex = null;
-const US_STATES = new Set("AL AK AZ AR CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(" "));
-function locIndex() {
-  if (_locIndex) return _locIndex;
-  const idx = new Map();
-  for (const key of Object.keys(state.geo.cities)) {
-    const [city, cc] = key.split("|");
-    if (!idx.has(norm(city))) idx.set(norm(city), cc);
+function jobText(j) {
+  if (!j._q) {
+    const c = j._c || {};
+    j._q = norm(`${j.title} ${j.location} ${(j.cities || []).map(cityName).join(" ")} ${c.name} ${(c.aliases || []).join(" ")} ${famLabel(j.family)}`);
   }
-  for (const [cc, c] of Object.entries(state.geo.countries)) idx.set(norm(c.name), cc);
-  const extra = {
-    "usa": "USA", "us": "USA", "u.s.": "USA", "u.s.a.": "USA", "united states of america": "USA", "nyc": "USA",
-    "new york city": "USA", "san francisco bay area": "USA", "uk": "GBR", "u.k.": "GBR", "great britain": "GBR",
-    "england": "GBR", "scotland": "GBR", "wales": "GBR", "hong kong sar": "HKG", "uae": "ARE", "emirates": "ARE",
-    "abu dhabi": "ARE", "the netherlands": "NLD", "holland": "NLD", "deutschland": "DEU", "schweiz": "CHE",
-    "suisse": "CHE", "zug": "CHE", "chicago": "USA", "houston": "USA", "austin": "USA", "dallas": "USA",
-    "boston": "USA", "miami": "USA", "seattle": "USA", "jersey city": "USA", "toronto": "CAN", "montreal": "CAN",
-    "calgary": "CAN", "vancouver": "CAN", "dublin": "IRL", "edinburgh": "GBR", "glasgow": "GBR", "bangalore": "IND",
-    "bengaluru": "IND", "hyderabad": "IND", "pune": "IND", "chennai": "IND", "gurgaon": "IND", "warsaw": "POL",
-    "krakow": "POL", "budapest": "HUN", "bucharest": "ROU", "lisbon": "PRT", "barcelona": "ESP", "munich": "DEU",
-    "berlin": "DEU", "copenhagen": "DNK", "luxembourg": "LUX", "shenzhen": "CHN", "taipei": "TWN", "seoul": "KOR",
-    "melbourne": "AUS", "brisbane": "AUS", "perth": "AUS", "auckland": "NZL", "mexico city": "MEX",
-  };
-  for (const [k, v] of Object.entries(extra)) if (!idx.has(k)) idx.set(k, v);
-  _locIndex = idx;
-  return idx;
-}
-function jobCountry(loc) {
-  if (!loc) return "";
-  const idx = locIndex();
-  const parts = String(loc).split(/[,;|/()–—-]+/).map((p) => p.trim()).filter(Boolean);
-  for (const p of parts) { const cc = idx.get(norm(p)); if (cc) return cc; }
-  for (const p of parts) if (US_STATES.has(p)) return "USA";
-  return "";
+  return j._q;
 }
 
-/* ============================================================ sector + routing */
+function hexA(hex, a) {
+  const n = parseInt(hex.slice(1), 16);
+  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${Math.max(0, Math.min(1, a)).toFixed(3)})`;
+}
+function mix(hex, to, t) {
+  const a = parseInt(hex.slice(1), 16), b = parseInt(to.slice(1), 16);
+  const ch = (x, y) => Math.round(x + (y - x) * t);
+  const r = ch((a >> 16) & 255, (b >> 16) & 255), g = ch((a >> 8) & 255, (b >> 8) & 255), bl = ch(a & 255, b & 255);
+  return `#${((1 << 24) | (r << 16) | (g << 8) | bl).toString(16).slice(1)}`;
+}
+
+/* ================================================================== aggregation */
+function queryJobs() {
+  const q = norm(S.q.trim());
+  return q ? S.bySector[S.sector].filter((j) => jobText(j).includes(q)) : S.bySector[S.sector];
+}
+
+function aggregate() {
+  const matched = queryJobs();
+  const fams = new Map();
+  for (const j of matched) fams.set(j.family, (fams.get(j.family) || 0) + 1);
+  const jobs = S.desk ? matched.filter((j) => j.family === S.desk) : matched;
+  const cities = new Map(), hiring = new Set();
+  let fresh = 0;
+  for (const j of jobs) {
+    hiring.add(j.company_id);
+    if (j._new) fresh++;
+    for (const k of j.cities || []) {
+      const p = S.cityTable[k];
+      if (!p) continue;
+      let a = cities.get(k);
+      if (!a) {
+        a = { key: k, city: p.city, country: p.country, lat: p.lat, lng: p.lng, n: 0, fresh: 0, comps: new Map(), fams: new Map(), jobs: [] };
+        cities.set(k, a);
+      }
+      a.n++;
+      if (j._new) a.fresh++;
+      a.comps.set(j.company_id, (a.comps.get(j.company_id) || 0) + 1);
+      a.fams.set(j.family, (a.fams.get(j.family) || 0) + 1);
+      a.jobs.push(j);
+    }
+  }
+  const list = [...cities.values()].sort((a, b) => b.n - a.n || a.city.localeCompare(b.city));
+  const byCountry = new Map();
+  for (const a of list) byCountry.set(a.country, (byCountry.get(a.country) || 0) + a.n);
+  S.agg = { jobs, cities: list, byKey: cities, hiring, fresh, fams, max: list[0]?.n || 1, byCountry };
+  return S.agg;
+}
+
+/* ================================================================== sector, views, routing */
 function setSector(sector, { fly = true, push = true } = {}) {
-  if (!state.cfg.sectors[sector]) sector = "ib";
-  state.sector = sector;
+  if (!S.cfg.sectors[sector]) sector = "ib";
+  S.sector = sector;
   document.body.dataset.sector = sector;
-  try { localStorage.setItem("finradar.sector", sector); } catch { /* private mode */ }
+  try { localStorage.setItem("finradar.sector", sector); } catch { /* storage blocked */ }
   document.querySelectorAll(".sector").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.sector === sector)));
-  state.globeF.active = new Set(Object.keys(sectorCfg().categories));
-  state.globeF.country = "";
-  state.selected = null; state.selectedCountry = "";
-  Object.assign(state.dash, { category: "", country: "" });
-  Object.assign(state.board, { family: "", company: "", country: "", shown: PAGE });
-  computeCountryStats();
-  if (globe) applySector(fly);
+  S.desk = "";
+  S.target = null;
+  Object.assign(S.comp, { category: "", country: "" });
+  Object.assign(S.jb, { desk: "", company: "", city: "", shown: PAGE });
+  $("target").hidden = true;
+  refresh();
+  if (globe) {
+    globe.atmosphereColor(sc().accent);
+    if (fly) flyTo(sc().pov, 1600);
+  }
   if (push) writeHash();
+}
+
+function refresh() {
+  aggregate();
+  renderReadout();
+  renderGlobeLayers();
+  renderTicker();
+  renderCallouts(true);
+  if (S.view === "companies") renderCompanies();
+  if (S.view === "jobs") renderJobs();
+  $("nCompanies").textContent = sectorCompanies().length;
+  $("nJobs").textContent = fmt(S.bySector[S.sector].length);
+}
+
+function setView(view, push = true) {
+  S.view = view;
+  document.body.dataset.view = view;
+  document.querySelectorAll(".view[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+  $("companiesView").hidden = view !== "companies";
+  $("jobsView").hidden = view !== "jobs";
+  if (view === "companies") renderCompanies();
+  if (view === "jobs") renderJobs();
+  renderLoop();
+  calloutsDirty = true;
+  if (push) writeHash();
+}
+
+/* the globe stops drawing while a board or a dialog covers it, and starts again on return */
+function renderLoop() {
+  if (!globe || typeof globe.pauseAnimation !== "function") return;
+  const covered = S.view !== "globe" || !!document.querySelector("dialog[open]");
+  if (covered && !renderLoop.paused) { globe.pauseAnimation(); renderLoop.paused = true; }
+  if (!covered && renderLoop.paused) { globe.resumeAnimation(); renderLoop.paused = false; }
 }
 
 function parseHash() {
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/").filter(Boolean);
   const out = {};
-  if (parts[0] && state.cfg && state.cfg.sectors[parts[0]]) out.sector = parts.shift();
+  if (parts[0] && S.cfg && S.cfg.sectors[parts[0]]) out.sector = parts.shift();
   if (["globe", "companies", "jobs"].includes(parts[0])) out.view = parts.shift();
   if (parts[0] === "company" && parts[1]) out.company = parts[1];
-  if (parts[0] === "country" && parts[1]) out.country = parts[1];
+  if (parts[0] === "city" && parts[1]) out.city = parts.slice(1).join("/");
   return out;
 }
 
-function writeHash(extra = "") {
-  const h = `#${state.sector}${state.view !== "globe" ? "/" + state.view : ""}${extra}`;
-  if (location.hash !== h) history.replaceState(null, "", h);
+function writeHash() {
+  let extra = "";
+  if (S.view === "globe" && S.target) extra = S.target.type === "city" ? `/city/${S.target.key}` : `/company/${S.target.id}`;
+  const h = `#${S.sector}${S.view !== "globe" ? "/" + S.view : ""}${extra}`;
+  try {
+    if (decodeURIComponent(location.hash) !== h) history.replaceState(null, "", encodeURI(h));
+  } catch { /* a sandboxed frame may refuse: the page works without the address */ }
 }
 
-function routeFromHash(h) {
-  if (h.sector && h.sector !== state.sector) setSector(h.sector, { push: false });
+function route(h) {
+  if (h.sector && h.sector !== S.sector) setSector(h.sector, { push: false, fly: false });
   setView(h.view || "globe", false);
-  if (h.company && state.byId.has(h.company)) {
-    const c = state.byId.get(h.company);
-    if (!inSector(c)) setSector(Object.keys(c.sectors)[0], { push: false });
-    openProfile(c);
-  } else if (h.country && state.countryStats.has(h.country)) {
-    setView("globe", false);
-    selectCountry(h.country, true);
+  if (h.company && S.byId.has(h.company)) {
+    const c = S.byId.get(h.company);
+    if (!inSector(c)) setSector(Object.keys(c.sectors)[0], { push: false, fly: false });
+    if (h.view) openDossier(c); else targetCompany(c, true);
+  } else if (h.city && S.agg.byKey.has(h.city)) {
+    targetCity(h.city, true);
   }
 }
 
-/* ============================================================ views */
-function setView(view, push = true) {
-  state.view = view;
-  document.body.dataset.view = view;
-  document.querySelectorAll(".view[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
-  $("dash").hidden = view !== "companies";
-  $("jobsView").hidden = view !== "jobs";
-  if (view === "companies") renderDash();
-  if (view === "jobs") renderJobs();
-  if (push) writeHash();
+/* ================================================================== readout (left HUD) */
+const shown = {};
+function countTo(id, value) {
+  const el = $(id);
+  const from = shown[id] ?? 0;
+  shown[id] = value;
+  if (reduceMotion || from === value) { el.textContent = fmt(value); return; }
+  const t0 = performance.now(), dur = 700;
+  const step = (t) => {
+    const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = fmt(Math.round(from + (value - from) * e));
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 
-function applySector(fly = true) {
-  const sc = sectorCfg();
-  $("tagline").textContent = sc.tagline;
-  $("dashTitle").textContent = `${sc.label}: companies`;
-  $("jobsTitle").textContent = `${sc.label}: open roles`;
-  renderStats();
-  buildChips();
-  buildCountrySelect();
-  buildDashSelects();
-  buildJobSelects();
-  $("card").hidden = true;
-  if (globe) {
-    globe.atmosphereColor(sc.accent);
-    refreshPolygons();
-  }
-  renderGlobe();
-  if (fly && globe) {
-    globe.controls().autoRotate = false;
-    globe.pointOfView(sc.pov, reduceMotion ? 0 : 1400);
-  }
-  if (state.view === "companies") renderDash();
-  if (state.view === "jobs") renderJobs();
+function lastRun(kind) { return [...S.runs].reverse().find((r) => r.kind === kind); }
+
+function renderReadout() {
+  const a = S.agg;
+  $("sectorCode").textContent = sc().code || sc().short;
+  countTo("kRoles", a.jobs.length);
+  countTo("kNew", a.fresh);
+  countTo("kCompanies", a.hiring.size);
+  countTo("kCities", a.cities.length);
+  const tracked = sectorCompanies();
+  const read = tracked.filter((c) => accepted(c).length).length;
+  const run = lastRun("jobs");
+  $("updated").textContent = `${plural(tracked.length, "company", "companies")} tracked, ${fmt(read)} with a job board read daily. ` +
+    (run ? `Roles updated ${ago(run.at)}.` : "Roles appear after the first daily run.");
+
+  const fams = [...a.fams.entries()].sort((x, y) => y[1] - x[1]);
+  const max = fams[0]?.[1] || 1;
+  $("desks").classList.toggle("filtered", !!S.desk);
+  $("clearDesk").hidden = !S.desk;
+  const all = fams.slice(0, 9);
+  if (S.desk && !all.some(([f]) => f === S.desk)) all.push([S.desk, a.fams.get(S.desk) || 0]);
+  $("desks").innerHTML = all.length ? all.map(([f, n]) => `<li><button class="desk" data-desk="${esc(f)}" aria-pressed="${S.desk === f}"
+      style="--w:${Math.max(2, (n / max) * 100)}%"><span>${esc(famLabel(f))}</span><em>${fmt(n)}</em><i></i></button></li>`).join("")
+    : `<li class="empty">No roles yet.</li>`;
+
+  $("topCities").innerHTML = a.cities.length ? a.cities.slice(0, 14).map((c) => `<li><button data-city="${esc(c.key)}">
+      <span><b>${esc(c.city)}</b><small>${esc(countryName(c.country))}</small></span>
+      <em class="${c.fresh ? "new" : ""}" data-new="+${c.fresh}">${fmt(c.n)}</em></button></li>`).join("")
+    : `<li class="empty">${S.jobs.length ? "No city matches this filter." : "Cities light up after the first daily run."}</li>`;
 }
 
-function renderStats() {
-  const comps = sectorCompanies();
-  const roles = comps.reduce((s, c) => s + jobsOf(c).length, 0);
-  const fresh = comps.reduce((s, c) => s + jobsOf(c).filter(isNew).length, 0);
-  const countries = new Set(comps.map((c) => c.country).filter(Boolean)).size;
-  const lastJobs = [...state.runs].reverse().find((r) => r.kind === "jobs");
-  const updated = lastJobs ? `Roles updated ${relTime(lastJobs.at)}.` : "Roles not fetched yet.";
-  $("stats").textContent = `${plural(comps.length, "company", "companies")} in ${plural(countries, "country", "countries")}, ` +
-    `${plural(roles, "open role")}${fresh ? `, ${fresh.toLocaleString("en-US")} new in the last 3 days` : ""}. ${updated}`;
-  $("nCompanies").textContent = comps.length;
-  $("nJobs").textContent = roles.toLocaleString("en-US");
-}
-
-/* ============================================================ globe */
-function computeCountryStats() {
-  state.countryStats = new Map();
-  for (const c of sectorCompanies()) {
-    if (!c.country) continue;
-    const s = state.countryStats.get(c.country) || { n: 0, roles: 0, byCat: {}, ids: [] };
-    s.n += 1;
-    s.roles += jobsOf(c).length;
-    s.byCat[catOf(c)] = (s.byCat[catOf(c)] || 0) + 1;
-    s.ids.push(c.id);
-    state.countryStats.set(c.country, s);
-  }
-}
-const statsOfFeat = (f) => state.countryStats.get(f.properties.a3) || null;
-
-function hexA(hex, a) {
-  const n = parseInt(hex.slice(1), 16);
-  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
-}
-
-function capColor(f) {
-  const s = statsOfFeat(f);
-  const sel = f.properties.a3 === state.selectedCountry;
-  if (!s) return f === state.hoverCountry ? "rgba(238,231,217,0.10)" : "rgba(238,231,217,0.045)";
-  const t = Math.min(1, Math.log(1 + s.n) / Math.log(60));
-  return hexA(sectorCfg().accent, 0.10 + t * 0.34 + (f === state.hoverCountry ? 0.12 : 0) + (sel ? 0.16 : 0));
-}
-
+/* ================================================================== globe */
 function buildGlobe() {
   if (typeof Globe !== "function") {
-    $("globe").innerHTML = `<p class="globe-missing">The globe library did not load. The Companies and Jobs views still work.</p>`;
+    $("globe").innerHTML = `<p class="globe-missing">The 3D globe could not load. The Companies and Jobs views still work.</p>`;
     return;
   }
-  globe = Globe({ animateIn: !reduceMotion })($("globe"))
+  globe = Globe({ animateIn: false, rendererConfig: { antialias: true, alpha: true, powerPreference: "high-performance" } })($("globe"))
     .backgroundColor("rgba(0,0,0,0)")
+    .showAtmosphere(true)
+    .atmosphereColor(sc().accent)
+    .atmosphereAltitude(0.16)
     .showGraticules(true)
-    .atmosphereColor(sectorCfg().accent)
-    .atmosphereAltitude(0.15)
-    .polygonsData(countriesGeo)
-    .polygonAltitude((f) => (f === state.hoverCountry && statsOfFeat(f) ? 0.012 : 0.005))
-    .polygonCapColor(capColor)
-    .polygonSideColor(() => "rgba(238,231,217,0.04)")
-    .polygonStrokeColor((f) => (f.properties.a3 === state.selectedCountry ? "#eee7d9" : "rgba(238,231,217,0.22)"))
-    .polygonsTransitionDuration(200)
-    .polygonLabel((f) => {
-      const s = statsOfFeat(f);
-      const name = countryName(f.properties.a3) || f.properties.name;
-      if (!s) return `<div class="tt"><b>${esc(name)}</b><span>No ${esc(sectorCfg().short)} companies tracked here</span></div>`;
-      return `<div class="tt"><b>${esc(name)}</b><span>${plural(s.n, "company", "companies")}, ${plural(s.roles, "open role")}</span>
-        <span class="hot">Click to see them</span></div>`;
-    })
-    .onPolygonHover((f) => {
-      state.hoverCountry = f || null;
-      globe.polygonAltitude(globe.polygonAltitude()).polygonCapColor(globe.polygonCapColor());
-      $("globe").style.cursor = f && statsOfFeat(f) ? "pointer" : "";
-    })
-    .onPolygonClick((f) => { if (statsOfFeat(f)) selectCountry(f.properties.a3, true); })
+    .hexPolygonsData(countries)
+    .hexPolygonResolution(3)
+    .hexPolygonMargin(0.42)
+    .hexPolygonAltitude(0.003)
+    .hexPolygonColor(hexColor)
     .pointLat("lat").pointLng("lng")
-    .pointColor((c) => colorOf(c))
-    .pointAltitude((c) => 0.012 + Math.min(jobsOf(c).length, 60) * 0.0035 + (state.selected === c ? 0.04 : 0))
-    .pointRadius((c) => (state.selected === c ? 0.36 : 0.22))
-    .pointResolution(12)
-    .pointsTransitionDuration(250)
-    .pointLabel((c) => {
-      const n = jobsOf(c).length;
-      const fresh = jobsOf(c).filter(isNew).length;
-      return `<div class="tt"><b>${esc(c.name)}</b><span>${esc(catInfo(catOf(c)).label)}, ${esc(where(c))}</span>
-        <span class="${n ? "hot" : ""}">${n ? plural(n, "open role") : "No roles read yet"}${fresh ? `, ${fresh} new` : ""}</span></div>`;
+    .pointAltitude((a) => stickAlt(a))
+    .pointRadius((a) => 0.14 + 0.18 * Math.sqrt(a.n / S.agg.max) + (isTarget(a) ? 0.08 : 0))
+    .pointColor((a) => (isTarget(a) ? "#ffffff" : mix(sc().accent, "#ffffff", Math.min(0.75, Math.sqrt(a.n / S.agg.max) * 0.8))))
+    .pointResolution(6)
+    .pointsMerge(false)
+    .pointsTransitionDuration(reduceMotion ? 0 : 600)
+    .pointLabel((a) => {
+      const top = [...a.comps.entries()].sort((x, y) => y[1] - x[1]).slice(0, 3)
+        .map(([id, n]) => `${esc(S.byId.get(id)?.name || id)} ${n}`).join(", ");
+      return `<div class="tt"><b>${esc(a.city)}, ${esc(countryName(a.country))}</b>
+        <span class="hot">${plural(a.n, "open role")}${a.fresh ? `, ${a.fresh} new` : ""}</span><span>${top}</span></div>`;
     })
-    .onPointClick((c) => selectCompany(c, true))
+    .onPointClick((a) => targetCity(a.key, true))
     .ringLat("lat").ringLng("lng")
-    .ringColor((c) => (t) => hexA(c === state.selected ? "#eee7d9" : sectorCfg().accent, 1 - t))
-    .ringMaxRadius(2.6).ringPropagationSpeed(2.2).ringRepeatPeriod(1200);
+    .ringColor((r) => (t) => hexA(r.color || (r.alert ? "#ffb02e" : sc().accent), 1 - t))
+    .ringMaxRadius((r) => r.r || 2.2)
+    .ringPropagationSpeed(1.6)
+    .ringRepeatPeriod((r) => r.period || 1600)
+    .arcStartLat((d) => d.from[0]).arcStartLng((d) => d.from[1])
+    .arcEndLat((d) => d.to[0]).arcEndLng((d) => d.to[1])
+    .arcColor((d) => [hexA(d.color, 0.05), hexA(d.color, 0.9)])
+    .arcStroke((d) => d.stroke || 0.32)
+    .arcDashLength(0.4).arcDashGap(1.2)
+    .arcDashInitialGap(() => Math.random() * 1.6)
+    .arcDashAnimateTime(reduceMotion ? 0 : 2400)
+    .arcAltitudeAutoScale(0.38)
+    .arcsTransitionDuration(0);
 
+  // optional knobs, depending on the globe.gl build: hexagonal dots, no colour tweening
+  if (typeof globe.hexPolygonUseDots === "function") globe.hexPolygonUseDots(true);
+  if (typeof globe.hexPolygonDotResolution === "function") globe.hexPolygonDotResolution(6);
+  if (typeof globe.hexPolygonsTransitionDuration === "function") globe.hexPolygonsTransitionDuration(0);
+  // a retina screen would draw four times the pixels for no visible gain on a dark globe
+  const renderer = globe.renderer && globe.renderer();
+  if (renderer && renderer.setPixelRatio) renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
   const mat = globe.globeMaterial && globe.globeMaterial();
   if (mat && mat.color) {
-    mat.color.set("#0f2336");
-    if (mat.emissive) mat.emissive.set("#071321");
-    if ("shininess" in mat) mat.shininess = 4;
+    mat.color.set("#051428");
+    if (mat.emissive) mat.emissive.set("#020a16");
+    if ("shininess" in mat) mat.shininess = 8;
   }
   const controls = globe.controls();
-  controls.autoRotate = !reduceMotion;
-  controls.autoRotateSpeed = 0.3;
-  ["mousedown", "touchstart", "wheel"].forEach((ev) =>
-    $("globe").addEventListener(ev, () => { controls.autoRotate = false; }, { passive: true }));
-  globe.pointOfView(sectorCfg().pov, 0);
-  const resize = () => globe.width(window.innerWidth).height(window.innerHeight);
+  controls.autoRotate = false;
+  controls.autoRotateSpeed = 0.35;
+  controls.enableDamping = true;
+  controls.minDistance = 130;
+  controls.maxDistance = 900;
+  globe.pointOfView({ ...sc().pov, altitude: 3.4 }, 0);
+  const resize = () => { globe.width(window.innerWidth).height(window.innerHeight); calloutsDirty = true; };
   window.addEventListener("resize", resize);
   resize();
+  requestAnimationFrame(frame);
 }
 
-function refreshPolygons() {
+function hexColor(f) {
+  const n = S.agg ? S.agg.byCountry.get(f.properties.a3) || 0 : 0;
+  if (!n) return "rgba(125,232,255,0.13)";
+  const t = Math.min(1, Math.log(1 + n) / Math.log(1 + S.agg.max * 2));
+  return hexA(sc().accent, 0.28 + 0.6 * t);
+}
+
+const isTarget = (a) => S.target && S.target.type === "city" && S.target.key === a.key;
+const stickAlt = (a) => 0.012 + 0.45 * Math.sqrt(a.n / S.agg.max);
+
+function renderGlobeLayers() {
   if (!globe) return;
-  globe.polygonCapColor(globe.polygonCapColor()).polygonStrokeColor(globe.polygonStrokeColor());
-}
-
-function globeFiltered() {
-  const f = state.globeF, q = norm(f.query);
-  return sectorCompanies().filter((c) =>
-    f.active.has(catOf(c)) &&
-    (!f.country || c.country === f.country) &&
-    (!f.hiring || jobsOf(c).length) &&
-    (!q || searchText(c).includes(q)));
-}
-
-function searchText(c) {
-  if (!c._search) {
-    c._search = norm([c.name, ...(c.aliases || []), c.city, c.approx_city, countryName(c.country), c.parent, c.style,
-      ...(c.memberships || []), c.description].filter(Boolean).join(" "));
+  const a = S.agg;
+  globe.hexPolygonColor((f) => hexColor(f));
+  globe.pointsData(a.cities.slice(0, MAX_STICKS));      // a new array: colours and sizes are recomputed
+  // rings: new roles pulse in amber, the locked city in the sector colour, a locked company's HQ in white
+  const rings = a.cities.filter((c) => c.fresh).sort((x, y) => y.fresh - x.fresh).slice(0, MAX_RINGS)
+    .map((c) => ({ lat: c.lat, lng: c.lng, alert: true, r: 1.6 + Math.min(2.4, c.fresh / 4) }));
+  if (S.target?.type === "city") {
+    const t = a.byKey.get(S.target.key);
+    if (t) rings.push({ lat: t.lat, lng: t.lng, r: 3.4, period: 1100 });
   }
-  return c._search;
-}
-
-function renderGlobe() {
-  const items = globeFiltered();
-  $("globeCount").textContent = `${plural(items.length, "company", "companies")}, ` +
-    `${plural(items.reduce((s, c) => s + jobsOf(c).length, 0), "open role")}`;
-  document.querySelectorAll("#chips .chip").forEach((ch) =>
-    ch.setAttribute("aria-pressed", String(state.globeF.active.has(ch.dataset.cat))));
-  $("globeCountry").value = state.globeF.country;
-  const sorted = items.slice().sort((a, b) => a.name.localeCompare(b.name));
-  $("globeList").innerHTML = sorted.map((c) => {
-    const n = jobsOf(c).length;
-    return `<li data-id="${esc(c.id)}" aria-selected="${state.selected === c}" style="--c:${colorOf(c)}">
-      <span class="dot"></span>
-      <div><div class="name">${esc(c.name)}</div><div class="sub">${esc(where(c))}</div></div>
-      ${n ? `<span class="count${hasNew(c) ? " new" : ""}" title="Open roles">${n}</span>` : ""}
-    </li>`;
-  }).join("") || `<li class="empty">No companies match. Clear a filter to see more.</li>`;
-  if (!globe) return;
-  globe.pointsData(items.filter((c) => typeof c.lat === "number" && typeof c.lng === "number"));
-  const rings = items.filter((c) => typeof c.lat === "number" && hasNew(c));
-  if (state.selected && items.includes(state.selected) && !rings.includes(state.selected) && typeof state.selected.lat === "number") rings.push(state.selected);
+  if (S.target?.type === "company") {
+    const c = S.byId.get(S.target.id);
+    if (c && typeof c.lat === "number") rings.push({ lat: c.lat, lng: c.lng, r: 3, period: 1000, color: "#ffffff" });
+  }
   globe.ringsData(rings);
-  refreshPolygons();
+  globe.arcsData(arcs());
+  calloutsDirty = true;
 }
 
-function buildChips() {
-  const counts = {};
-  sectorCompanies().forEach((c) => { counts[catOf(c)] = (counts[catOf(c)] || 0) + 1; });
-  $("chips").innerHTML = Object.entries(sectorCfg().categories).filter(([k]) => counts[k]).map(([k, v]) =>
-    `<button class="chip" data-cat="${k}" aria-pressed="true" style="--c:${v.color}">
-      <span class="dot"></span>${esc(v.label)} <span class="n">${counts[k]}</span></button>`).join("");
+/* data streams: company headquarters -> the cities where it hires */
+function arcs() {
+  const a = S.agg;
+  const accent = sc().accent;
+  if (S.target?.type === "company") {
+    const c = S.byId.get(S.target.id);
+    if (!c || typeof c.lat !== "number") return [];
+    const per = new Map();
+    for (const j of a.jobs) if (j.company_id === c.id) for (const k of j.cities || []) per.set(k, (per.get(k) || 0) + 1);
+    return [...per.entries()].sort((x, y) => y[1] - x[1]).slice(0, MAX_ARCS)
+      .map(([k, n]) => S.cityTable[k] && ({ from: [c.lat, c.lng], to: [S.cityTable[k].lat, S.cityTable[k].lng], color: "#ffffff", stroke: 0.25 + Math.min(0.6, n / 30) }))
+      .filter(Boolean).filter((d) => Math.abs(d.from[0] - d.to[0]) + Math.abs(d.from[1] - d.to[1]) > 1.5);
+  }
+  const fresh = a.jobs.filter((j) => j._new);
+  const flows = new Map();
+  for (const j of (fresh.length >= 8 ? fresh : a.jobs)) {
+    const c = j._c;
+    if (!c || typeof c.lat !== "number") continue;
+    for (const k of j.cities || []) {
+      const p = S.cityTable[k];
+      if (!p || Math.abs(p.lat - c.lat) + Math.abs(p.lng - c.lng) < 1.5) continue;
+      const key = `${c.id}>${k}`;
+      const f = flows.get(key) || { from: [c.lat, c.lng], to: [p.lat, p.lng], n: 0 };
+      f.n++;
+      flows.set(key, f);
+    }
+  }
+  const color = fresh.length >= 8 ? "#ffb02e" : accent;
+  return [...flows.values()].sort((x, y) => y.n - x.n).slice(0, MAX_ARCS).map((f) => ({ ...f, color, stroke: 0.22 + Math.min(0.5, f.n / 40) }));
 }
 
-function buildCountrySelect() {
-  const list = [...state.countryStats.entries()].sort((a, b) => countryName(a[0]).localeCompare(countryName(b[0])));
-  $("globeCountry").innerHTML = `<option value="">All countries</option>` +
-    list.map(([cc, s]) => `<option value="${cc}">${esc(countryName(cc))} (${s.n})</option>`).join("");
+function flyTo(pov, ms = 1200) {
+  if (!globe) return;
+  globe.pointOfView(pov, reduceMotion ? 0 : ms);
 }
 
-function flyTo(items) {
-  if (!globe || !items.length) return;
-  const pts = items.filter((c) => typeof c.lat === "number");
-  if (!pts.length) return;
-  const lat = pts.reduce((s, c) => s + c.lat, 0) / pts.length;
-  const lng = pts.reduce((s, c) => s + c.lng, 0) / pts.length;
-  const spread = Math.max(...pts.map((c) => Math.abs(c.lat - lat) + Math.abs(c.lng - lng)));
-  globe.controls().autoRotate = false;
-  globe.pointOfView({ lat, lng, altitude: Math.min(2.2, 0.55 + spread / 22) }, reduceMotion ? 0 : 1100);
+/* HUD callouts on the densest cities, and the targeting reticle: DOM layers that follow the globe */
+let calloutEls = [];
+let calloutsDirty = true, lastCam = "";
+function renderCallouts(rebuild) {
+  if (!rebuild) return;
+  const top = S.agg.cities.slice(0, 8);
+  $("callouts").innerHTML = top.map((c) => `<div class="callout off" data-key="${esc(c.key)}"><i></i><span>${esc(c.city)}<b>${fmt(c.n)}</b></span></div>`).join("");
+  calloutEls = [...$("callouts").children].map((el) => ({ el, c: S.agg.byKey.get(el.dataset.key) }));
+  calloutsDirty = true;
 }
 
-function selectCountry(cc, fly = false) {
-  state.selectedCountry = cc || "";
-  state.globeF.country = cc || "";
-  state.selected = null;
-  renderGlobe();
-  if (!cc) { $("card").hidden = true; writeHash(); return; }
-  const s = state.countryStats.get(cc);
-  const comps = s.ids.map((id) => state.byId.get(id)).sort((a, b) => jobsOf(b).length - jobsOf(a).length || a.name.localeCompare(b.name));
-  if (fly) flyTo(comps);
-  writeHash(`/country/${cc}`);
-  const cities = {};
-  comps.forEach((c) => { if (c.city) cities[c.city] = (cities[c.city] || 0) + 1; });
-  const topCities = Object.entries(cities).sort((a, b) => b[1] - a[1]).slice(0, 6);
-  const card = $("card");
-  card.innerHTML = `
-    <button class="close" aria-label="Close">✕</button>
-    <span class="badge">Country</span>
-    <h2>${esc(countryName(cc))}</h2>
-    <div class="kpis">
-      <div><b>${s.n}</b><span>${s.n === 1 ? "company" : "companies"}</span></div>
-      <div><b>${s.roles.toLocaleString("en-US")}</b><span>open roles</span></div>
-      <div><b>${comps.filter((c) => jobsOf(c).length).length}</b><span>hiring now</span></div>
-    </div>
-    <h3>By category</h3>
-    <div class="bars">${Object.entries(s.byCat).sort((a, b) => b[1] - a[1]).map(([k, n]) => `
-      <div class="bar-row" data-cat="${k}" title="Show only this category">
-        <span>${esc(catInfo(k).label)}</span>
-        <span class="bar"><span style="width:${(n / s.n) * 100}%;background:${catInfo(k).color}"></span></span>
-        <span class="bar-n">${n}</span></div>`).join("")}</div>
-    ${topCities.length > 1 ? `<h3>Cities</h3><div class="tags">${topCities.map(([c, n]) => `<span class="tag">${esc(c)}, ${n}</span>`).join("")}</div>` : ""}
-    <h3>Companies</h3>
-    <ul class="mini">${comps.map((c) => `<li data-id="${esc(c.id)}"><div><div class="name">${esc(c.name)}</div>
-      <div class="sub">${esc(catInfo(catOf(c)).label)}${c.city ? ", " + esc(c.city) : ""}</div></div>
-      ${jobsOf(c).length ? `<span class="count${hasNew(c) ? " new" : ""}">${jobsOf(c).length}</span>` : ""}</li>`).join("")}</ul>
-    <div class="card-actions">
-      <button class="ghost small" data-dash>Open in Companies</button>
-      <button class="primary" data-jobs>See ${plural(s.roles, "role")}</button>
+function facing(lat, lng, alt) {
+  const cam = globe.camera().position;
+  const p = globe.getCoords(lat, lng, alt);
+  const dot = (p.x * cam.x + p.y * cam.y + p.z * cam.z) / (Math.hypot(p.x, p.y, p.z) * Math.hypot(cam.x, cam.y, cam.z) || 1);
+  return dot > 0.2;
+}
+
+function frame() {
+  requestAnimationFrame(frame);
+  if (!globe || S.view !== "globe" || document.hidden) return;
+  const cam = globe.camera().position;
+  const key = `${cam.x.toFixed(2)},${cam.y.toFixed(2)},${cam.z.toFixed(2)}`;
+  if (key === lastCam && !calloutsDirty) return;          // nothing moved: no DOM work this frame
+  lastCam = key;
+  calloutsDirty = false;
+  const placed = [];
+  for (const { el, c } of calloutEls) {             // densest first: a label never covers a denser city's
+    if (!c) continue;
+    const alt = stickAlt(c);
+    let vis = facing(c.lat, c.lng, alt);
+    if (vis) {
+      const p = globe.getScreenCoords(c.lat, c.lng, alt);
+      const box = { x: p.x + 20, y: p.y - 38, w: 18 + 8.5 * (c.city.length + String(c.n).length), h: 22 };
+      vis = !placed.some((b) => box.x < b.x + b.w && b.x < box.x + box.w && box.y < b.y + b.h && b.y < box.y + box.h);
+      if (vis) {
+        placed.push(box);
+        el.style.transform = `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`;
+      }
+    }
+    el.classList.toggle("off", !vis);
+  }
+  const t = targetPoint();
+  const r = $("reticle");
+  if (t && facing(t.lat, t.lng, t.alt)) {
+    const p = globe.getScreenCoords(t.lat, t.lng, t.alt);
+    r.style.transform = `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`;
+    r.hidden = false;
+  } else {
+    r.hidden = true;
+  }
+}
+
+function targetPoint() {
+  if (!S.target) return null;
+  if (S.target.type === "city") {
+    const a = S.agg.byKey.get(S.target.key);
+    return a ? { lat: a.lat, lng: a.lng, alt: stickAlt(a) } : null;
+  }
+  const c = S.byId.get(S.target.id);
+  return c && typeof c.lat === "number" ? { lat: c.lat, lng: c.lng, alt: 0.01 } : null;
+}
+
+function relock() {
+  const r = $("reticle");
+  r.hidden = true;
+  r.innerHTML = "<i></i><b></b>";     // restart the lock-on animation
+  calloutsDirty = true;
+}
+
+/* ================================================================== target panel (right HUD) */
+function targetCity(key, fly) {
+  const a = S.agg.byKey.get(key);
+  if (!a) return;
+  stopScan();
+  S.target = { type: "city", key };
+  relock();
+  renderGlobeLayers();
+  if (fly) flyTo({ lat: a.lat, lng: a.lng, altitude: 1.35 }, 1300);
+  const comps = [...a.comps.entries()].sort((x, y) => y[1] - x[1]);
+  const fams = [...a.fams.entries()].sort((x, y) => y[1] - x[1]);
+  const fmax = fams[0]?.[1] || 1;
+  const newest = [...a.jobs].sort((x, y) => (y._new - x._new) || Date.parse(y.first_seen_at) - Date.parse(x.first_seen_at)).slice(0, 6);
+  const el = $("target");
+  el.innerHTML = `
+    <div class="lock"><span>Target locked</span><button class="close" data-untarget aria-label="Close">✕</button></div>
+    <h2 class="target-name">${esc(a.city)}</h2>
+    <div class="coords">${esc(countryName(a.country))} ${coord(a.lat, "N", "S")} ${coord(a.lng, "E", "W")}</div>
+    <div class="stats-row"><div><b>${fmt(a.n)}</b><span>open roles</span></div>
+      <div class="alert"><b>${fmt(a.fresh)}</b><span>new in 72h</span></div>
+      <div><b>${fmt(a.comps.size)}</b><span>companies</span></div></div>
+    <h3 class="sub-title">Desks</h3>
+    <div class="bars">${fams.slice(0, 6).map(([f, n]) => `<div><span>${esc(famLabel(f))}</span><em>${fmt(n)}</em><i style="--w:${(n / fmax) * 100}%"></i></div>`).join("")}</div>
+    <h3 class="sub-title">Hiring here</h3>
+    <ul class="mini">${comps.slice(0, 8).map(([id, n]) => `<li><button data-company="${esc(id)}">${esc(S.byId.get(id)?.name || id)}</button><em>${fmt(n)}</em></li>`).join("")}</ul>
+    <h3 class="sub-title">Latest roles</h3>
+    <ul class="mini">${newest.map((j) => `<li><a href="${esc(safeUrl(j.url) || "#")}" target="_blank" rel="noopener">${esc(j.title)}</a>
+      <em class="${j._new ? "new" : ""}">${esc(j._c?.name || "")}</em></li>`).join("")}</ul>
+    <div class="actions"><button class="primary" data-city-jobs="${esc(key)}">All ${fmt(a.n)} roles in ${esc(a.city)}</button></div>`;
+  el.hidden = false;
+  writeHash();
+}
+
+function targetCompany(c, fly) {
+  stopScan();
+  S.target = { type: "company", id: c.id };
+  relock();
+  renderGlobeLayers();
+  if (fly && typeof c.lat === "number") flyTo({ lat: c.lat, lng: c.lng, altitude: 1.6 }, 1300);
+  const jobs = jobsOf(c);
+  const fresh = jobs.filter((j) => j._new).length;
+  const per = new Map();
+  for (const j of jobs) for (const k of j.cities || []) per.set(k, (per.get(k) || 0) + 1);
+  const cities = [...per.entries()].sort((x, y) => y[1] - x[1]);
+  const cat = catInfo(catOf(c));
+  const el = $("target");
+  el.innerHTML = `
+    <div class="lock"><span>Company</span><button class="close" data-untarget aria-label="Close">✕</button></div>
+    <h2 class="target-name">${esc(c.name)}${isNewCompany(c) ? `<span class="tag-new">New</span>` : ""}</h2>
+    <div class="coords">${esc(where(c))}${typeof c.lat === "number" ? ` ${coord(c.lat, "N", "S")} ${coord(c.lng, "E", "W")}` : ""}</div>
+    <span class="badge" style="--c:${cat.color}">${esc(cat.label)}</span>
+    <div class="stats-row"><div><b>${fmt(jobs.length)}</b><span>open roles</span></div>
+      <div class="alert"><b>${fmt(fresh)}</b><span>new in 72h</span></div>
+      <div><b>${fmt(cities.length)}</b><span>cities</span></div></div>
+    <p class="note">${esc(boardLine(c))}</p>
+    ${cities.length ? `<h3 class="sub-title">Where it hires</h3>
+      <ul class="mini">${cities.slice(0, 8).map(([k, n]) => `<li><button data-city="${esc(k)}">${esc(cityLine(k))}</button><em>${fmt(n)}</em></li>`).join("")}</ul>` : ""}
+    <div class="actions">
+      <button class="primary" data-dossier="${esc(c.id)}">Dossier</button>
+      ${jobs.length ? `<button class="ghost" data-company-jobs="${esc(c.id)}">Roles</button>` : ""}
+      ${safeUrl(c.careers_url) ? `<a class="ghost" href="${esc(c.careers_url)}" target="_blank" rel="noopener">Careers page</a>` : ""}
     </div>`;
-  card.hidden = false;
-  card.querySelector(".close").addEventListener("click", () => { selectCountry(""); if (globe) globe.pointOfView(sectorCfg().pov, reduceMotion ? 0 : 900); });
-  card.querySelector(".mini").addEventListener("click", (e) => { const li = e.target.closest("li[data-id]"); if (li) selectCompany(state.byId.get(li.dataset.id), true); });
-  card.querySelector(".bars").addEventListener("click", (e) => {
-    const r = e.target.closest("[data-cat]");
-    if (r) { state.globeF.active = new Set([r.dataset.cat]); renderGlobe(); }
-  });
-  card.querySelector("[data-dash]").addEventListener("click", () => { state.dash.country = cc; setView("companies"); });
-  card.querySelector("[data-jobs]").addEventListener("click", () => { state.board.country = cc; setView("jobs"); });
+  el.hidden = false;
+  writeHash();
 }
 
-function selectCompany(c, fly = false) {
-  state.selected = c || null;
-  if (!c) { $("card").hidden = true; renderGlobe(); writeHash(); return; }
-  renderGlobe();
-  if (globe) globe.pointAltitude(globe.pointAltitude()).pointRadius(globe.pointRadius());
-  if (fly && globe && typeof c.lat === "number") {
-    globe.controls().autoRotate = false;
-    globe.pointOfView({ lat: c.lat, lng: c.lng, altitude: 0.85 }, reduceMotion ? 0 : 1000);
+function untarget() {
+  S.target = null;
+  $("target").hidden = true;
+  $("reticle").hidden = true;
+  calloutsDirty = true;
+  renderGlobeLayers();
+  writeHash();
+}
+
+const coord = (v, pos, neg) => `${Math.abs(v).toFixed(2)}°${v >= 0 ? pos : neg}`;
+
+function boardLine(c) {
+  const ok = accepted(c), wait = pendingBoards(c);
+  if (ok.length) return `Roles read every day from ${[...new Set(ok.map((b) => atsLabel(b.type)))].join(" and ")}.`;
+  if (wait.length) return `${atsLabel(wait[0].type)} board found: published once its postings show it is ${c.name}'s and about the sector.`;
+  if (c.careers_status === "ats_unsupported" && c.ats) return `Careers run on ${atsLabel(c.ats.type)}, which FinRadar cannot read yet.`;
+  if (c.careers_status === "custom_page") return "Roles are on the company's own careers page.";
+  if (c.status && c.status !== "active") return c.parent ? `Part of ${c.parent}.` : "No longer independent.";
+  return c.careers_checked_at ? "No careers page found yet: searched again every week." : "Careers page not checked yet: the weekly run looks for it.";
+}
+
+/* ================================================================== live feed */
+function renderTicker() {
+  const jobs = [...S.bySector[S.sector]].sort((a, b) => (b._new - a._new) || Date.parse(b.first_seen_at) - Date.parse(a.first_seen_at)).slice(0, 36);
+  if (!jobs.length) {
+    $("tickerTrack").innerHTML = `<span class="feed-item"><span>Waiting for the first daily reading of the job boards.</span></span>`;
+    return;
   }
-  const card = $("card");
-  card.innerHTML = companyCard(c);
-  card.hidden = false;
-  card.querySelector(".close").addEventListener("click", () => selectCompany(null));
-  card.querySelector("[data-profile]").addEventListener("click", () => openProfile(c));
-  card.querySelector("[data-all]")?.addEventListener("click", () => { state.board.company = c.id; setView("jobs"); });
+  const items = jobs.map((j) => `<a class="feed-item" href="${esc(safeUrl(j.url) || "#")}" target="_blank" rel="noopener">
+      <b>${j._new ? "NEW" : "OPEN"}</b>${esc(j.title)} <span>${esc(j._c?.name || "")}${j.cities?.length ? `, ${esc(cityName(j.cities[0]))}` : ""}</span></a>`).join("");
+  const lane = $("tickerTrack");
+  lane.innerHTML = items + items;            // two copies scroll as one endless band
+  lane.style.setProperty("--dur", `${Math.max(40, jobs.length * 4.5)}s`);
 }
 
-/* ============================================================ company rendering */
-function boardLink(c) {
-  const a = c.ats;
-  if (!a || !a.token) return null;
-  const t = a.token;
-  switch (a.type) {
-    case "greenhouse": return t.startsWith("eu:") ? `https://job-boards.eu.greenhouse.io/${t.slice(3)}` : `https://job-boards.greenhouse.io/${t}`;
-    case "lever": return t.startsWith("eu:") ? `https://jobs.eu.lever.co/${t.slice(3)}` : `https://jobs.lever.co/${t}`;
-    case "ashby": return `https://jobs.ashbyhq.com/${encodeURIComponent(t)}`;
-    case "workable": return `https://apply.workable.com/${t}/`;
-    case "smartrecruiters": return `https://careers.smartrecruiters.com/${t}`;
-    case "recruitee": return `https://${t}.recruitee.com/`;
-    case "personio": return `https://${t}.jobs.personio.de/`;
-    case "bamboohr": return `https://${t}.bamboohr.com/careers`;
-    case "breezy": return `https://${t}.breezy.hr/`;
-    case "workday": { const [host, tenant, site] = t.split("|"); return host.includes("myworkdaysite") ? `https://${host}/recruiting/${tenant}/${site}` : `https://${host}/${site}`; }
-    case "oracle": { const [host, site] = t.split("|"); return `https://${host}/hcmUI/CandidateExperience/en/sites/${site}/jobs`; }
-    case "eightfold": { const [tenant, domain] = t.split("|"); return domain ? `https://${tenant}.eightfold.ai/careers?domain=${domain}` : null; }
-    default: return null;
+/* ================================================================== idle scan */
+function resetIdle() {
+  stopScan();
+  clearTimeout(idleTimer);
+  if (reduceMotion) return;
+  idleTimer = setTimeout(startScan, IDLE_MS);
+}
+function startScan() {
+  if (S.view !== "globe" || S.target || !S.agg.cities.length || document.querySelector("dialog[open]")) return;
+  const top = S.agg.cities.slice(0, 6);
+  const step = () => {
+    const c = top[scanIndex++ % top.length];
+    flyTo({ lat: c.lat, lng: c.lng, altitude: 1.9 }, 2600);
+    S.target = { type: "city", key: c.key, scan: true };
+    relock();
+    globe && globe.pointsData(S.agg.cities.slice(0, MAX_STICKS));
+  };
+  step();
+  scanTimer = setInterval(step, 6500);
+}
+function stopScan() {
+  if (scanTimer) {
+    clearInterval(scanTimer);
+    scanTimer = null;
+    if (S.target?.scan) {
+      S.target = null;
+      $("reticle").hidden = true;
+      globe && globe.pointsData(S.agg.cities.slice(0, MAX_STICKS));
+    }
   }
 }
 
-const ATS_LABEL = {
-  greenhouse: "Greenhouse", lever: "Lever", ashby: "Ashby", workable: "Workable", personio: "Personio",
-  recruitee: "Recruitee", smartrecruiters: "SmartRecruiters", bamboohr: "BambooHR", breezy: "Breezy HR",
-  workday: "Workday", oracle: "Oracle Recruiting", eightfold: "Eightfold", teamtailor: "Teamtailor", join: "JOIN",
-  pinpoint: "Pinpoint", icims: "iCIMS", taleo: "Taleo", successfactors: "SAP SuccessFactors", avature: "Avature",
-  jobvite: "Jobvite", oleeo: "Oleeo", hibob: "HiBob", adp: "ADP", applicantpro: "ApplicantPro", jazzhr: "JazzHR",
-  recsolu: "Recsolu", brassring: "BrassRing", rippling: "Rippling", webcruiter: "Webcruiter",
-};
-
-function coverageText(c) {
-  const st = c.careers_status;
-  const a = c.ats || {};
-  if (st === "ats") return `Roles read every day from ${ATS_LABEL[a.type] || a.type}.`;
-  if (st === "ats_unsupported") return `Careers run on ${ATS_LABEL[a.type] || a.type}, which FinRadar cannot read yet: open the careers page.`;
-  if (st === "custom_page") return "Roles are on the company's own careers page, which FinRadar does not read yet.";
-  if (st === "no_website") return "No website known yet.";
-  if (st === "not_found") return "No careers page found on the website yet.";
-  if (c.status && c.status !== "active") return "";
-  return "Careers page not checked yet: the weekly run will look for it.";
+/* ================================================================== companies view */
+function boardState(c) {
+  if (accepted(c).length) return "ats";
+  if (pendingBoards(c).length) return "ats_pending";
+  if (c.careers_url || c.careers_status === "ats_unsupported") return "page";
+  return "none";
 }
 
-function emptyRolesText(c) {
-  if (c.careers_status !== "ats" || !c.ats) return coverageText(c);
-  const label = ATS_LABEL[c.ats.type] || c.ats.type;
-  if (!state.runs.some((r) => r.kind === "jobs")) return `Roles will be read every day from ${label}: the first reading has not run yet.`;
-  return `No ${sectorCfg().label.toLowerCase()} roles open on its ${label} board today.`;
+function buildCompanyFilters() {
+  const comps = sectorCompanies();
+  const counts = {};
+  comps.forEach((c) => { counts[catOf(c)] = (counts[catOf(c)] || 0) + 1; });
+  $("cCategory").innerHTML = `<option value="">All categories</option>` + Object.entries(sc().categories)
+    .filter(([k]) => counts[k]).map(([k, v]) => `<option value="${k}">${esc(v.label)} (${counts[k]})</option>`).join("");
+  const cc = {};
+  comps.forEach((c) => { if (c.country) cc[c.country] = (cc[c.country] || 0) + 1; });
+  $("cCountry").innerHTML = `<option value="">All countries</option>` + Object.entries(cc).sort((a, b) => countryName(a[0]).localeCompare(countryName(b[0])))
+    .map(([k, n]) => `<option value="${k}">${esc(countryName(k))} (${n})</option>`).join("");
 }
 
-function linksHtml(c, withProfile) {
-  const site = safeUrl(c.website), careers = safeUrl(c.careers_url), board = boardLink(c);
-  const wiki = c.wikipedia ? `https://en.wikipedia.org/wiki/${encodeURIComponent(c.wikipedia)}` : null;
-  return `<div class="links">
-    ${withProfile ? `<button class="primary" data-profile>Full profile</button>` : ""}
-    ${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">Website</a>` : ""}
-    ${careers ? `<a href="${esc(careers)}" target="_blank" rel="noopener">Careers page</a>` : ""}
-    ${board && board !== careers ? `<a href="${esc(board)}" target="_blank" rel="noopener">Job board</a>` : ""}
-    ${wiki ? `<a href="${esc(wiki)}" target="_blank" rel="noopener">Wikipedia</a>` : ""}
-  </div>`;
+function renderCompanies() {
+  buildCompanyFilters();
+  const f = S.comp, q = norm(f.q);
+  ["cCategory", "cCountry", "cBoard", "cSort"].forEach((id) => { $(id).value = f[{ cCategory: "category", cCountry: "country", cBoard: "board", cSort: "sort" }[id]]; });
+  ["cCategory", "cCountry", "cBoard"].forEach((id) => $(id).classList.toggle("active", !!$(id).value));
+  const count = new Map(), fresh = new Map();
+  for (const j of S.bySector[S.sector]) {
+    count.set(j.company_id, (count.get(j.company_id) || 0) + 1);
+    if (j._new) fresh.set(j.company_id, (fresh.get(j.company_id) || 0) + 1);
+  }
+  const items = sectorCompanies().filter((c) => (!f.category || catOf(c) === f.category) && (!f.country || c.country === f.country)
+    && (!f.board || boardState(c) === f.board)
+    && (!q || norm(`${c.name} ${(c.aliases || []).join(" ")} ${c.city || ""} ${countryName(c.country)} ${c.parent || ""}`).includes(q)));
+  const by = {
+    roles: (a, b) => (count.get(b.id) || 0) - (count.get(a.id) || 0) || a.name.localeCompare(b.name),
+    new: (a, b) => (fresh.get(b.id) || 0) - (fresh.get(a.id) || 0) || (count.get(b.id) || 0) - (count.get(a.id) || 0),
+    name: (a, b) => a.name.localeCompare(b.name),
+    founded_new: (a, b) => (b.founded || -1e9) - (a.founded || -1e9) || a.name.localeCompare(b.name),
+    added: (a, b) => String(b.added_at || "").localeCompare(String(a.added_at || "")) || a.name.localeCompare(b.name),
+  };
+  items.sort(by[f.sort] || by.roles);
+  $("companiesTitle").textContent = `${sc().label}: companies`;
+  $("companiesCount").textContent = `${plural(items.length, "company", "companies")}, ${plural(items.filter((c) => count.get(c.id)).length, "hiring now", "hiring now")}`;
+  const stateText = { ats: ["ok", "Roles read daily"], ats_pending: ["wait", "Board found, being checked"], page: ["", "Careers page only"], none: ["", "No careers page found yet"] };
+  const unchecked = ["", "Careers page not checked yet"];
+  $("companiesGrid").innerHTML = items.length ? items.map((c) => {
+    const n = count.get(c.id) || 0, nf = fresh.get(c.id) || 0, cat = catInfo(catOf(c));
+    const state = boardState(c);
+    const [cls, label] = state === "none" && !c.careers_checked_at ? unchecked : stateText[state];
+    const site = safeUrl(c.website), careers = safeUrl(c.careers_url);
+    return `<article class="co" style="--c:${cat.color}">
+      <h3>${esc(c.name)}${isNewCompany(c) ? `<span class="tag-new">New</span>` : ""}</h3>
+      <p class="meta">${esc(cat.label)}, ${esc(where(c))}${c.founded ? `, founded ${esc(c.founded)}` : ""}</p>
+      ${n ? `<div class="n">${fmt(n)}${nf ? `<small>+${nf}</small>` : ""}</div>` : ""}
+      <p class="board-state ${cls}"><i></i>${label}${accepted(c).length ? `: ${esc([...new Set(accepted(c).map((b) => atsLabel(b.type)))].join(", "))}` : ""}</p>
+      <footer><button data-dossier="${esc(c.id)}">Dossier</button>
+        ${typeof c.lat === "number" ? `<button data-globe="${esc(c.id)}">Globe</button>` : ""}
+        ${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">Website</a>` : ""}
+        ${careers ? `<a href="${esc(careers)}" target="_blank" rel="noopener">Careers</a>` : ""}</footer>
+    </article>`;
+  }).join("") : `<p class="empty">No company matches these filters.</p>`;
 }
 
-function tagsHtml(c) {
-  const tags = [c.style, ...(c.memberships || []).map((m) => `${m} member`), c.ownership,
-    c.founded ? `Founded ${c.founded}` : null].filter(Boolean);
-  return tags.length ? `<div class="tags">${tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : "";
+/* ================================================================== jobs view */
+async function ensureRejected() {
+  if (S.rejected) return;
+  const list = await getJSON("data/jobs_rejected.json", []);
+  S.rejected = list.filter((j) => S.byId.has(j.company_id)).map((j) => Object.assign(j, { _c: S.byId.get(j.company_id), sectors: Object.keys(S.byId.get(j.company_id).sectors) }));
 }
 
-function statusNote(c) {
-  if (c.status === "acquired") return `<p class="note">Acquired${c.parent ? ` by <b>${esc(c.parent)}</b>` : ""}: look for roles at the parent company.</p>`;
-  if (c.status === "merged") return `<p class="note">Part of <b>${esc(c.parent || "another company")}</b>: its roles are listed there.</p>`;
-  return "";
+function jobsBase() {
+  const b = S.jb;
+  if (b.status === "closed") return S.closedBySector[S.sector];
+  if (b.status === "rejected") return (S.rejected || []).filter((j) => j.sectors.includes(S.sector));
+  return S.bySector[S.sector];
 }
 
-function locationNote(c) {
-  if (c.location_precision === "country") return `<p class="note">Globe position approximated to the country.</p>`;
-  if (c.location_precision === "approx") return `<p class="note">Headquarters not known yet: the pin sits in ${esc(c.approx_city)}, where the company lists roles.</p>`;
-  if (c.lat == null) return `<p class="note">Not on the globe yet: headquarters unknown.</p>`;
-  return "";
+function jobPasses(j, skipDesk = false) {
+  const b = S.jb;
+  if (!skipDesk && b.desk && j.family !== b.desk) return false;
+  if (b.company && j.company_id !== b.company) return false;
+  if (b.city && !(j.cities || []).includes(b.city)) return false;
+  if (b.level && j.seniority !== b.level) return false;
+  if (b.mode && j.remote !== b.mode) return false;
+  if (b.onlyNew && !j._new) return false;
+  if (b.core && !sc().core_families.includes(j.family)) return false;
+  if (b.q && !jobText(j).includes(norm(b.q))) return false;
+  return true;
 }
 
-function roleRow(j, closed = false) {
+function buildJobFilters(base) {
+  $("jLevel").innerHTML = `<option value="">Any level</option>` + Object.entries(S.cfg.seniority).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
+  const cities = new Map();
+  for (const j of base) for (const k of j.cities || []) cities.set(k, (cities.get(k) || 0) + 1);
+  const list = [...cities.entries()].sort((a, b) => b[1] - a[1]).slice(0, 120);
+  if (S.jb.city && !cities.has(S.jb.city)) list.unshift([S.jb.city, 0]);
+  $("jCity").innerHTML = `<option value="">Any city</option>` + list.map(([k, n]) => `<option value="${esc(k)}">${esc(cityLine(k))} (${fmt(n)})</option>`).join("");
+}
+
+async function renderJobs() {
+  const b = S.jb;
+  if (b.status === "rejected") await ensureRejected();
+  document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", String(t.dataset.status === b.status)));
+  const base = jobsBase();
+  buildJobFilters(base);
+  $("jLevel").value = b.level; $("jCity").value = b.city; $("jMode").value = b.mode;
+  $("jNew").checked = b.onlyNew; $("jCore").checked = b.core;
+  ["jLevel", "jCity", "jMode"].forEach((id) => $(id).classList.toggle("active", !!$(id).value));
+  $("jNew").closest("label").hidden = b.status !== "open";
+  const fams = new Map();
+  for (const j of base) if (jobPasses(j, true)) fams.set(j.family, (fams.get(j.family) || 0) + 1);
+  $("jDesks").innerHTML = `<button class="chip" data-desk="" aria-pressed="${!b.desk}">All desks</button>` +
+    [...fams.entries()].sort((x, y) => y[1] - x[1]).map(([f, n]) => `<button class="chip" data-desk="${esc(f)}" aria-pressed="${b.desk === f}">${esc(famLabel(f))}<em>${fmt(n)}</em></button>`).join("");
+  const scope = [];
+  if (b.company) scope.push(`company <b>${esc(S.byId.get(b.company)?.name || b.company)}</b> <button class="link" data-clear="company">clear</button>`);
+  if (b.city) scope.push(`city <b>${esc(cityLine(b.city))}</b> <button class="link" data-clear="city">clear</button>`);
+  $("jScope").hidden = !scope.length;
+  $("jScope").innerHTML = scope.length ? `Showing ${scope.join(" and ")}` : "";
+
+  const key = { open: (j) => Date.parse(j.first_seen_at), closed: (j) => Date.parse(j.closed_at), rejected: (j) => Date.parse(j.rejected_at) }[b.status];
+  const rows = base.filter((j) => jobPasses(j)).sort((x, y) => (b.status === "open" ? (y._new - x._new) : 0) || key(y) - key(x)
+    || (x._c?.name || "").localeCompare(y._c?.name || "") || x.title.localeCompare(y.title));
+  const label = { open: "open role", closed: "role closed in the last 60 days", rejected: "role rejected in the last 60 days" }[b.status];
+  const labels = { open: "open roles", closed: "roles closed in the last 60 days", rejected: "roles rejected in the last 60 days" }[b.status];
+  $("jobsTitle").textContent = `${sc().label}: roles`;
+  $("jobsCount").textContent = rows.length === 1 ? `1 ${label}` : `${fmt(rows.length)} ${labels}`;
+  $("jobsList").innerHTML = rows.length ? rows.slice(0, b.shown).map(rowHtml).join("") : `<li class="empty">${emptyJobs()}</li>`;
+  $("jMore").hidden = rows.length <= b.shown;
+}
+
+function emptyJobs() {
+  const b = S.jb;
+  if (!S.jobs.length && b.status === "open") return "Roles appear after the first daily reading of the job boards.";
+  if (b.status === "rejected") return "No rejected roles here. Roles are rejected when a diversified employer posts them outside the sector.";
+  if (b.status === "closed") return "No role closed in the last 60 days matches these filters.";
+  return "No role matches these filters. Remove one to see more.";
+}
+
+function rowHtml(j) {
+  const c = j._c || {};
   const url = safeUrl(j.url);
-  const sub = [j.location, j.remote === "remote" ? "Remote" : j.remote === "hybrid" ? "Hybrid" : null].filter(Boolean).join(", ");
-  return `<li class="${closed ? "closed" : ""}">
-    <a href="${esc(url || "#")}" target="_blank" rel="noopener">${esc(j.title)}</a>${!closed && isNew(j) ? `<span class="new-dot">new</span>` : ""}
-    <div class="sub">${esc(sub)}${closed ? `${sub ? ", " : ""}closed ${esc(relTime(j.closed_at))}` : ""}</div>
-    <div class="rchips"><span class="rchip fam">${esc(familyLabel(j.family))}</span>${seniorityLabel(j.seniority) ? `<span class="rchip">${esc(seniorityLabel(j.seniority))}</span>` : ""}</div>
+  const mode = j.remote === "remote" ? "Remote" : j.remote === "hybrid" ? "Hybrid" : "";
+  const place = j.cities?.length ? j.cities.map(cityName).join(", ") : j.location;
+  const when = j.closed_at ? `closed ${ago(j.closed_at)}` : j.rejected_at ? `rejected ${ago(j.rejected_at)}` : `seen ${ago(j.first_seen_at)}`;
+  return `<li class="row ${j.closed_at ? "closed" : ""}">
+    <div><a class="title" href="${esc(url || "#")}" target="_blank" rel="noopener">${esc(j.title)}</a>${j._new ? `<span class="flag-new">New</span>` : ""}
+      <div class="meta"><button class="co-link" data-dossier="${esc(c.id)}" style="--c:${c.sectors ? colorOf(c) : "#8aa9bb"}">${esc(c.name || "")}</button>
+        ${place ? `<span>${esc(place)}</span>` : ""}${mode ? `<span>${mode}</span>` : ""}
+        <span class="tags"><span class="fam">${esc(famLabel(j.family))}</span>${levelLabel(j.seniority) ? `<span>${esc(levelLabel(j.seniority))}</span>` : ""}</span></div>
+      ${j.reason ? `<div class="reason">Rejected: ${esc(j.reason)}</div>` : ""}</div>
+    <div class="when">${esc(when)}</div>
   </li>`;
 }
 
-const sortRoles = (list) => list.slice().sort((a, b) => isNew(b) - isNew(a) || Date.parse(b.first_seen_at) - Date.parse(a.first_seen_at) || a.title.localeCompare(b.title));
-
-function companyCard(c) {
-  const jobs = sortRoles(jobsOf(c));
+/* ================================================================== dossier */
+function openDossier(c) {
+  if (!inSector(c)) setSector(Object.keys(c.sectors)[0], { push: false, fly: false });
+  const jobs = jobsOf(c).sort((x, y) => (y._new - x._new) || Date.parse(y.first_seen_at) - Date.parse(x.first_seen_at));
+  const closed = S.closedBySector[S.sector].filter((j) => j.company_id === c.id);
   const cat = catInfo(catOf(c));
-  return `
-    <button class="close" aria-label="Close">✕</button>
-    <span class="badge" style="--c:${cat.color}">${esc(cat.label)}</span>
-    <h2>${esc(c.name)}</h2>
-    <div class="loc">${esc(where(c))}</div>
-    ${c.description ? `<p class="desc">${esc(c.description[0].toUpperCase() + c.description.slice(1))}.</p>` : ""}
-    ${statusNote(c)}
-    ${linksHtml(c, true)}
-    ${tagsHtml(c)}
-    <h3>Open roles${jobs.length ? `, ${jobs.length}` : ""}</h3>
-    ${jobs.length ? `<ul class="roles">${jobs.slice(0, 6).map((j) => roleRow(j)).join("")}</ul>` +
-      (jobs.length > 6 ? `<button class="link" data-all>See all ${jobs.length} roles</button>` : "")
-      : `<p class="placeholder">${esc(emptyRolesText(c))}</p>`}
-    ${locationNote(c)}`;
-}
-
-function openProfile(c) {
-  if (!inSector(c)) setSector(Object.keys(c.sectors)[0], { push: false });
-  const jobs = sortRoles(jobsOf(c));
-  const closed = closedOf(c).slice().sort((a, b) => Date.parse(b.closed_at) - Date.parse(a.closed_at));
-  const cat = catInfo(catOf(c));
-  const wd = c.wikidata || {};
-  const otherSectors = Object.keys(c.sectors).filter((s) => s !== state.sector);
+  const other = Object.keys(c.sectors).filter((s) => s !== S.sector).map((s) => S.cfg.sectors[s].label);
   const facts = [
-    ["Category", cat.label],
-    ["Headquarters", c.city || c.country ? where(c) : null],
-    ["Founded", c.founded],
-    ["Ownership", c.ownership],
-    ["Employees", c.employees ? `${Number(c.employees).toLocaleString("en-US")}${c.employees_as_of ? ` (${c.employees_as_of})` : ""}` : null],
-    ["Parent", c.parent],
-    ["Style", c.style],
-    ["Member of", (c.memberships || []).join(", ")],
-    ["Also in", otherSectors.map((s) => state.cfg.sectors[s].label).join(", ")],
-    ["Careers", coverageText(c)],
+    ["Category", cat.label], ["Headquarters", where(c)], ["Founded", c.founded], ["Ownership", c.ownership],
+    ["Employees", c.employees ? `${fmt(c.employees)}${c.employees_as_of ? ` (${c.employees_as_of})` : ""}` : null],
+    ["Parent", c.parent], ["Style", c.style], ["Member of", (c.memberships || []).join(", ")], ["Also in", other.join(", ")],
   ].filter(([, v]) => v);
-  const sources = (c.sources || []).map((k) => state.sources[k]).filter(Boolean);
+  const boardsHtml = [
+    ...accepted(c).map((b) => `<li class="ok"><b>${esc(atsLabel(b.type))}</b> read daily<small>${esc(b.why || "")}</small></li>`),
+    ...pendingBoards(c).map((b) => `<li class="wait"><b>${esc(atsLabel(b.type))}</b> being checked<small>${esc(b.pending_why || "Judged on its postings at the next run.")}</small></li>`),
+    ...(c.ats_rejected || []).map((r) => `<li class="no"><b>${esc(atsLabel(r.type))} ${esc(r.token)}</b> rejected<small>${esc(r.reason || "")}</small></li>`),
+  ].join("");
+  const sources = (c.sources || []).map((k) => S.sources[k]).filter(Boolean);
+  const links = [["Website", c.website], ["Careers page", c.careers_url], ["Wikipedia", c.wikipedia ? `https://en.wikipedia.org/wiki/${encodeURIComponent(c.wikipedia)}` : null]]
+    .filter(([, u]) => safeUrl(u));
   $("profileBody").innerHTML = `
+    <div class="lock"><span>Dossier</span></div>
+    <h2 id="profileTitle" class="target-name">${esc(c.name)}${isNewCompany(c) ? `<span class="tag-new">New</span>` : ""}</h2>
+    <div class="coords">${esc(where(c))}</div>
     <span class="badge" style="--c:${cat.color}">${esc(cat.label)}</span>
-    <h2 id="profileTitle">${esc(c.name)}</h2>
-    <div class="loc">${esc(where(c))}</div>
     ${c.description ? `<p class="desc">${esc(c.description[0].toUpperCase() + c.description.slice(1))}.</p>` : ""}
-    ${statusNote(c)}
-    ${linksHtml(c, false)}
-    <div class="pf-grid">
+    <div class="actions">${links.map(([l, u]) => `<a class="ghost" href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`).join("")}
+      ${typeof c.lat === "number" ? `<button class="ghost" data-globe="${esc(c.id)}">Show on the globe</button>` : ""}</div>
+    <div class="dossier">
       <div>
-        <h3>Open roles${jobs.length ? `, ${jobs.length}` : ""}</h3>
-        ${jobs.length ? `<ul class="roles">${jobs.map((j) => roleRow(j)).join("")}</ul>` : `<p class="placeholder">${esc(emptyRolesText(c))}</p>`}
-        ${closed.length ? `<h3>Closed in the last ${CLOSED_WINDOW_D} days, ${closed.length}</h3><ul class="roles">${closed.map((j) => roleRow(j, true)).join("")}</ul>` : ""}
+        <h3 class="sub-title">Open roles, ${fmt(jobs.length)}</h3>
+        ${jobs.length ? `<ul class="mini">${jobs.slice(0, 60).map((j) => `<li><a href="${esc(safeUrl(j.url) || "#")}" target="_blank" rel="noopener">${esc(j.title)}</a>
+          <em class="${j._new ? "new" : ""}">${esc(j.cities?.length ? cityName(j.cities[0]) : j.location || "")}</em></li>`).join("")}</ul>
+          ${jobs.length > 60 ? `<button class="link" data-company-jobs="${esc(c.id)}">See all ${fmt(jobs.length)} roles</button>` : ""}`
+          : `<p class="note">${esc(boardLine(c))}</p>`}
+        ${closed.length ? `<h3 class="sub-title">Closed in the last 60 days, ${fmt(closed.length)}</h3>
+          <ul class="mini">${closed.slice(0, 20).map((j) => `<li><span>${esc(j.title)}</span><em>${esc(ago(j.closed_at))}</em></li>`).join("")}</ul>` : ""}
       </div>
       <aside>
-        <h3>Key facts</h3>
+        <h3 class="sub-title">Key facts</h3>
         <dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
-        ${sources.length ? `<h3>Sources</h3><ul class="mini">${sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join("")}</ul>` : ""}
-        <p class="note">${wd.qid ? `Founding year, headquarters and size from <a href="https://www.wikidata.org/wiki/${esc(wd.qid)}" target="_blank" rel="noopener">Wikidata</a> where not curated by hand. ` : ""}Roles come straight from the company's job board.</p>
-        <div class="card-actions"><button class="ghost small" data-globe>Show on the globe</button>
-          ${jobs.length ? `<button class="ghost small" data-jobs>Open in Jobs</button>` : ""}</div>
+        <h3 class="sub-title">Job boards</h3>
+        ${boardsHtml ? `<ul class="boards-list">${boardsHtml}</ul>` : `<p class="note">${esc(boardLine(c))}</p>`}
+        ${sources.length ? `<h3 class="sub-title">Sources</h3><ul class="mini">${sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>` : esc(s.label)}</li>`).join("")}</ul>` : ""}
       </aside>
     </div>`;
   const dlg = $("profile");
   if (!dlg.open) dlg.showModal();
+  renderLoop();
   $("profileBody").scrollTop = 0;
   $("profileBody").focus();
-  writeHash(`/company/${c.id}`);
-  $("profileBody").querySelector("[data-globe]").addEventListener("click", () => { dlg.close(); setView("globe"); selectCompany(c, true); });
-  $("profileBody").querySelector("[data-jobs]")?.addEventListener("click", () => { dlg.close(); state.board.company = c.id; setView("jobs"); });
 }
 
-/* ============================================================ companies dashboard */
-function buildDashSelects() {
-  const counts = {};
-  sectorCompanies().forEach((c) => { counts[catOf(c)] = (counts[catOf(c)] || 0) + 1; });
-  $("dashCategory").innerHTML = `<option value="">All categories</option>` + Object.entries(sectorCfg().categories)
-    .filter(([k]) => counts[k]).map(([k, v]) => `<option value="${k}">${esc(v.label)} (${counts[k]})</option>`).join("");
-  const cs = [...state.countryStats.entries()].sort((a, b) => countryName(a[0]).localeCompare(countryName(b[0])));
-  $("dashCountry").innerHTML = `<option value="">All countries</option>` + cs.map(([cc, s]) => `<option value="${cc}">${esc(countryName(cc))} (${s.n})</option>`).join("");
-}
-
-function coverageOf(c) {
-  if (c.careers_status === "ats") return "ats";
-  if (c.careers_url || ["custom_page", "ats_unsupported"].includes(c.careers_status)) return "page";
-  return "none";
-}
-
-function renderDash() {
-  const d = state.dash, q = norm(d.query);
-  $("dashCategory").value = d.category; $("dashCountry").value = d.country; $("dashCoverage").value = d.coverage;
-  $("dashSort").value = d.sort; $("dashHiring").checked = d.hiring;
-  ["dashCategory", "dashCountry", "dashCoverage"].forEach((id) => $(id).classList.toggle("active", !!$(id).value));
-  const items = sectorCompanies().filter((c) =>
-    (!d.category || catOf(c) === d.category) && (!d.country || c.country === d.country) &&
-    (!d.coverage || coverageOf(c) === d.coverage) && (!d.hiring || jobsOf(c).length) && (!q || searchText(c).includes(q)));
-  const by = {
-    name: (a, b) => a.name.localeCompare(b.name),
-    roles: (a, b) => jobsOf(b).length - jobsOf(a).length || a.name.localeCompare(b.name),
-    new: (a, b) => jobsOf(b).filter(isNew).length - jobsOf(a).filter(isNew).length || jobsOf(b).length - jobsOf(a).length,
-    founded_new: (a, b) => (b.founded || -1e9) - (a.founded || -1e9) || a.name.localeCompare(b.name),
-    founded_old: (a, b) => (a.founded || 1e9) - (b.founded || 1e9) || a.name.localeCompare(b.name),
-    added: (a, b) => String(b.added_at || "").localeCompare(String(a.added_at || "")) || a.name.localeCompare(b.name),
-  };
-  items.sort(by[d.sort] || by.name);
-  const roles = items.reduce((s, c) => s + jobsOf(c).length, 0);
-  $("dashCount").textContent = `${plural(items.length, "company", "companies")}, ${plural(roles, "open role")}`;
-  $("dashGrid").innerHTML = items.length ? items.map((c) => {
-    const n = jobsOf(c).length, fresh = jobsOf(c).filter(isNew).length, cat = catInfo(catOf(c));
-    const site = safeUrl(c.website), careers = safeUrl(c.careers_url) || boardLink(c);
-    return `<article class="co" style="--c:${cat.color}">
-      <header><div><h3>${esc(c.name)}${isNewCompany(c) ? `<span class="new-co" title="Added to the radar on ${esc(c.added_at)}">New</span>` : ""}</h3>
-        <div class="sub">${esc(cat.label)}</div></div>
-        ${n ? `<span class="count${fresh ? " new" : ""}" title="${fresh ? fresh + " new" : "Open roles"}">${n}</span>` : ""}</header>
-      <div class="sub">${esc(where(c))}${c.founded ? `, founded ${esc(c.founded)}` : ""}</div>
-      ${c.description ? `<p>${esc(c.description[0].toUpperCase() + c.description.slice(1))}.</p>` : ""}
-      ${tagsHtml({ style: c.style, memberships: c.memberships })}
-      <footer>
-        <button class="primary" data-open="${esc(c.id)}">Profile</button>
-        ${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">Website</a>` : ""}
-        ${careers ? `<a href="${esc(careers)}" target="_blank" rel="noopener">Careers</a>` : ""}
-        ${typeof c.lat === "number" ? `<button class="link" data-globe="${esc(c.id)}">Globe</button>` : ""}
-      </footer>
-    </article>`;
-  }).join("") : `<p class="empty">No companies match these filters. Reset them to see all ${sectorCompanies().length}.</p>`;
-}
-
-/* ============================================================ jobs board */
-function buildJobSelects() {
-  $("jobsSeniority").innerHTML = `<option value="">Any level</option>` +
-    Object.entries(state.cfg.seniority).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
-  const counts = {};
-  for (const list of state.jobsBy[state.sector].values()) for (const j of list) if (j._cc) counts[j._cc] = (counts[j._cc] || 0) + 1;
-  $("jobsCountry").innerHTML = `<option value="">Any location</option>` + Object.entries(counts)
-    .sort((a, b) => countryName(a[0]).localeCompare(countryName(b[0])))
-    .map(([cc, n]) => `<option value="${cc}">${esc(countryName(cc))} (${n.toLocaleString("en-US")})</option>`).join("");
-}
-
-function boardBase() {
-  const b = state.board;
-  const lists = b.closed ? [state.jobsBy[state.sector], state.closedBy[state.sector]] : [state.jobsBy[state.sector]];
-  const out = [];
-  for (const m of lists) for (const [cid, list] of m) if (!b.company || b.company === cid) out.push(...list);
-  return out;
-}
-
-function boardFilter(j, skipFamily = false) {
-  const b = state.board, c = state.byId.get(j.company_id);
-  if (!skipFamily && b.family && j.family !== b.family) return false;
-  if (b.seniority && j.seniority !== b.seniority) return false;
-  if (b.country && j._cc !== b.country) return false;
-  if (b.mode && j.remote !== b.mode) return false;
-  if (b.onlyNew && !isNew(j)) return false;
-  if (b.core && !sectorCfg().core_families.includes(j.family)) return false;
-  if (b.query) {
-    if (!j._search) j._search = norm(`${j.title} ${j.location} ${j.department || ""} ${c.name} ${(c.aliases || []).join(" ")} ${familyLabel(j.family)}`);
-    if (!j._search.includes(norm(b.query))) return false;
-  }
-  return true;
-}
-
-function renderJobs() {
-  const b = state.board;
-  $("jobsSeniority").value = b.seniority; $("jobsCountry").value = b.country; $("jobsMode").value = b.mode;
-  $("jobsNew").checked = b.onlyNew; $("jobsCore").checked = b.core; $("jobsClosed").checked = b.closed;
-  ["jobsSeniority", "jobsCountry", "jobsMode"].forEach((id) => $(id).classList.toggle("active", !!$(id).value));
-  const base = boardBase();
-  const famCounts = {};
-  for (const j of base) if (boardFilter(j, true)) famCounts[j.family] = (famCounts[j.family] || 0) + 1;
-  $("families").innerHTML = `<button class="chip" data-fam="" aria-pressed="${!b.family}">All roles</button>` +
-    Object.keys(state.cfg.families).filter((f) => famCounts[f]).map((f) =>
-      `<button class="chip" data-fam="${f}" aria-pressed="${b.family === f}">${esc(familyLabel(f))} <span class="n">${famCounts[f]}</span></button>`).join("");
-  const jobs = base.filter((j) => boardFilter(j)).sort((x, y) => {
-    const cx = !!x.closed_at, cy = !!y.closed_at;
-    if (cx !== cy) return cx - cy;
-    return isNew(y) - isNew(x) || Date.parse(y.first_seen_at) - Date.parse(x.first_seen_at) ||
-      state.byId.get(x.company_id).name.localeCompare(state.byId.get(y.company_id).name) || x.title.localeCompare(y.title);
-  });
-  const open = jobs.filter((j) => !j.closed_at).length;
-  const comp = b.company && state.byId.get(b.company);
-  $("jobsCompany").hidden = !comp;
-  if (comp) $("jobsCompanyName").textContent = comp.name;
-  $("jobsCount").textContent = `${plural(open, "open role")}${b.closed ? `, ${plural(jobs.length - open, "recently closed role")}` : ""}`;
-  const shown = jobs.slice(0, b.shown);
-  $("jobsList").innerHTML = shown.length ? shown.map((j) => {
-    const c = state.byId.get(j.company_id);
-    const url = safeUrl(j.url);
-    const mode = j.remote === "remote" ? "Remote" : j.remote === "hybrid" ? "Hybrid" : "";
-    const when = j.closed_at ? `Closed ${relTime(j.closed_at)}` : j.baseline && !j.posted_at ? `Listed ${relTime(j.first_seen_at)}` : `First seen ${relTime(j.first_seen_at)}`;
-    return `<li class="${j.closed_at ? "closed" : ""}">
-      <div>
-        <a class="title" href="${esc(url || "#")}" target="_blank" rel="noopener">${esc(j.title)}</a>${!j.closed_at && isNew(j) ? `<span class="new-dot">new</span>` : ""}
-        <div class="meta"><a class="company-link" href="#${state.sector}/company/${esc(c.id)}" data-company="${esc(c.id)}" style="--c:${colorOf(c)}">${esc(c.name)}</a>
-          ${j.location ? `<span>${esc(j.location)}</span>` : ""}${mode ? `<span>${mode}</span>` : ""}</div>
-        <div class="rchips"><span class="rchip fam">${esc(familyLabel(j.family))}</span>${seniorityLabel(j.seniority) ? `<span class="rchip">${esc(seniorityLabel(j.seniority))}</span>` : ""}</div>
-      </div>
-      <div class="when">${esc(when)}</div>
-    </li>`;
-  }).join("") : `<li class="empty">${state.jobs.length ? "No roles match these filters. Remove one to see more." : "Roles have not been fetched yet: they appear after the first daily run."}</li>`;
-  $("jobsMore").hidden = jobs.length <= b.shown;
-}
-
-/* ============================================================ about */
+/* ================================================================== about */
 function openAbout() {
-  const last = (kind) => [...state.runs].reverse().find((r) => r.kind === kind);
-  const jobsRun = last("jobs");
-  const src = Object.values(state.sources).filter((s) => s.url);
-  const counts = Object.keys(state.cfg.sectors).map((s) => {
-    const comps = state.companies.filter((c) => c.sectors[s]);
-    const ats = comps.filter((c) => c.careers_status === "ats").length;
-    const roles = [...state.jobsBy[s].values()].reduce((n, l) => n + l.length, 0);
-    return `<tr><td>${esc(state.cfg.sectors[s].label)}</td><td>${comps.length}</td><td>${ats}</td><td>${roles.toLocaleString("en-US")}</td></tr>`;
+  const run = lastRun("jobs");
+  const rows = Object.keys(S.cfg.sectors).map((s) => {
+    const comps = S.companies.filter((c) => c.sectors[s]);
+    return `<tr><td>${esc(S.cfg.sectors[s].label)}</td><td>${fmt(comps.length)}</td><td>${fmt(comps.filter((c) => accepted(c).length).length)}</td><td>${fmt(S.bySector[s].length)}</td></tr>`;
   }).join("");
+  const src = Object.values(S.sources).filter((s) => s.url);
   $("aboutBody").innerHTML = `
     <h2 id="aboutTitle">How FinRadar works</h2>
-    <p>The companies come from public lists: Wikipedia's lists of investment banks and boutique banks, the Kadoa and Northwestern FinTech quant-firm lists, the FIA principal-trader associations, and a directory of energy and commodity trading firms, plus a few well-known employers added by hand. Every week the lists are read again and companies that are new on them are added and tagged New for 30 days.</p>
-    <p>Each company's careers page is found from its website, and the job board behind it is detected: Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, SmartRecruiters, BambooHR, Breezy, Workday, Oracle Recruiting or Eightfold. Every morning the roles are downloaded from those boards, compared with the day before, and new and closed roles are flagged. At big diversified employers (global banks, oil majors, agri groups) only the roles relevant to the sector are kept.</p>
-    <table><thead><tr><th>Sector</th><th>Companies</th><th>Read from a job board</th><th>Open roles</th></tr></thead><tbody>${counts}</tbody></table>
-    <p class="muted">${jobsRun ? `Last update ${esc(relTime(jobsRun.at))}: ${jobsRun.boards_ok} of ${jobsRun.boards_checked} job boards answered, ${jobsRun.jobs_new} new and ${jobsRun.jobs_closed} closed roles.` : "Roles have not been fetched yet."}</p>
+    <p>Each stick on the globe is a city; its height is the number of open roles there in the selected sector. Amber rings mark cities with roles first seen in the last 72 hours, and the moving arcs link companies to the cities where they hire.</p>
+    <h3>Companies</h3>
+    <p>The companies come from public lists: Wikipedia's lists of investment banks and boutique banks, the Kadoa and Northwestern FinTech lists of quant firms, the FIA principal-trader associations and a directory of energy and commodity traders, plus well-known employers added by hand. The lists are read again every week and companies that are new on them are added and tagged New for 30 days.</p>
+    <h3>Job boards</h3>
+    <p>Every week each company's careers page is followed to the job boards it uses: Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, SmartRecruiters, BambooHR, Breezy, Workday, Oracle Recruiting or Eightfold. When a careers page shows none, the Greenhouse, Ashby and Lever APIs are queried directly. However it was found, a board is accepted only if its postings name the company (full name or website domain) and are about the sector. A board that fails goes into the company's rejected boards and is never tried again.</p>
+    <h3>Roles</h3>
+    <p>Every morning the roles are downloaded from the accepted boards and compared with the day before: new roles are flagged for 72 hours, closed roles stay listed for 60 days. At diversified employers (global banks, oil majors, asset managers) only roles of the sector are kept; the others are listed as rejected, with the reason, for 60 days.</p>
+    <table><thead><tr><th>Sector</th><th>Companies</th><th>Read daily</th><th>Open roles</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="fine">${run ? `Last reading ${esc(ago(run.at))}: ${fmt(run.boards_ok)} of ${fmt(run.boards_checked)} boards published, ${fmt(run.jobs_new)} new and ${fmt(run.jobs_closed)} closed roles.` : "The job boards have not been read yet."}</p>
     <h3>Sources</h3>
     <ul>${src.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("")}
       <li><a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> for founding years, headquarters and sizes</li></ul>
-    <p class="muted">Geocoding © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Country shapes from Natural Earth. Built after <a href="https://ettomagni.github.io/neuroradar/" target="_blank" rel="noopener">NeuroRadar</a>. Every role links to the company's own posting.</p>`;
+    <p class="fine">Geocoding © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Country shapes from Natural Earth. Built after <a href="https://ettomagni.github.io/neuroradar/" target="_blank" rel="noopener">NeuroRadar</a>. Every role links to the company's own posting.</p>`;
   $("about").showModal();
+  renderLoop();
   $("aboutBody").focus();
 }
 
-/* ============================================================ events */
+/* ================================================================== boot and clock */
+function boot() {
+  const body = document.body;
+  let seen = false;
+  try { seen = sessionStorage.getItem("finradar.booted") === "1"; sessionStorage.setItem("finradar.booted", "1"); } catch { /* storage blocked */ }
+  if (reduceMotion || seen) { body.classList.remove("booting"); flyTo(sc().pov, reduceMotion ? 0 : 1200); resetIdle(); return; }
+  const read = S.companies.filter((c) => accepted(c).length).length;
+  const lines = [
+    "FINRADAR // live hiring radar",
+    `> companies tracked .............. ${fmt(S.companies.length)}`,
+    `> job boards read daily .......... ${fmt(read)}`,
+    `> open roles indexed ............. ${fmt(S.jobs.length)}`,
+    `> cities located ................. ${fmt(Object.keys(S.cityTable).length)}`,
+    `> sector locked: <b>${esc(sc().label.toUpperCase())}</b>`,
+  ];
+  const log = $("bootLog");
+  let i = 0;
+  const done = () => { body.classList.remove("booting"); flyTo(sc().pov, 1600); resetIdle(); };
+  const next = () => {
+    if (i >= lines.length) { setTimeout(done, 160); return; }
+    log.innerHTML += (i ? "\n" : "") + lines[i++];
+    setTimeout(next, 75);
+  };
+  next();
+  const skip = () => { if (body.classList.contains("booting")) { i = lines.length; done(); } };
+  window.addEventListener("pointerdown", skip, { once: true });
+  window.addEventListener("keydown", skip, { once: true });
+}
+
+function tick() {
+  const d = new Date();
+  $("clock").textContent = d.toISOString().slice(11, 19);
+}
+
+/* ================================================================== events */
 function bindEvents() {
   document.querySelectorAll(".sector").forEach((b) => b.addEventListener("click", () => setSector(b.dataset.sector)));
   document.querySelectorAll(".view[data-view]").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
@@ -799,99 +939,98 @@ function bindEvents() {
   document.querySelectorAll("dialog [data-close]").forEach((b) => b.addEventListener("click", () => b.closest("dialog").close()));
   document.querySelectorAll("dialog").forEach((d) => {
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
-    d.addEventListener("close", () => { if (location.hash.includes("/company/")) writeHash(); });
+    d.addEventListener("close", renderLoop);
   });
 
-  // globe panel
-  $("chips").addEventListener("click", (e) => {
-    const ch = e.target.closest(".chip");
-    if (!ch) return;
-    const k = ch.dataset.cat, a = state.globeF.active;
-    if (e.altKey || a.size === Object.keys(sectorCfg().categories).length) state.globeF.active = new Set([k]);
-    else if (a.has(k) && a.size > 1) a.delete(k);
-    else a.add(k);
-    renderGlobe();
+  let t = null;
+  $("q").addEventListener("input", (e) => {
+    clearTimeout(t);
+    t = setTimeout(() => { S.q = e.target.value; refresh(); }, 160);
   });
-  $("globeSearch").addEventListener("input", (e) => { state.globeF.query = e.target.value; renderGlobe(); });
-  $("globeCountry").addEventListener("change", (e) => {
-    if (e.target.value) selectCountry(e.target.value, true);
-    else { selectCountry(""); if (globe) globe.pointOfView(sectorCfg().pov, reduceMotion ? 0 : 900); }
+  $("desks").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-desk]");
+    if (!b) return;
+    S.desk = S.desk === b.dataset.desk ? "" : b.dataset.desk;
+    refresh();
   });
-  $("globeHiring").addEventListener("change", (e) => { state.globeF.hiring = e.target.checked; renderGlobe(); });
-  $("globeReset").addEventListener("click", () => {
-    Object.assign(state.globeF, { query: "", country: "", hiring: false, active: new Set(Object.keys(sectorCfg().categories)) });
-    $("globeSearch").value = ""; $("globeHiring").checked = false;
-    selectCompany(null); selectCountry("");
-    if (globe) globe.pointOfView(sectorCfg().pov, reduceMotion ? 0 : 900);
+  $("clearDesk").addEventListener("click", () => { S.desk = ""; refresh(); });
+  $("topCities").addEventListener("click", (e) => { const b = e.target.closest("[data-city]"); if (b) targetCity(b.dataset.city, true); });
+  $("toggleReadout").addEventListener("click", () => {
+    const el = $("readout");
+    el.classList.toggle("collapsed");
+    $("toggleReadout").setAttribute("aria-expanded", String(!el.classList.contains("collapsed")));
   });
-  $("globeList").addEventListener("click", (e) => {
-    const li = e.target.closest("li[data-id]");
-    if (!li) return;
-    selectCompany(state.byId.get(li.dataset.id), true);
-    if (window.matchMedia("(max-width: 900px)").matches) togglePanel(false);
+
+  // shared actions on buttons rendered inside panels, boards and the dossier
+  document.addEventListener("click", (e) => {
+    const el = e.target.closest("[data-untarget],[data-city],[data-company],[data-dossier],[data-company-jobs],[data-city-jobs],[data-globe],[data-clear]");
+    if (!el || el.closest("#topCities")) return;
+    const d = el.dataset;
+    if ("untarget" in d) return untarget();
+    if (d.cityJobs) { Object.assign(S.jb, { city: d.cityJobs, company: "", status: "open", shown: PAGE }); return setView("jobs"); }
+    if (d.companyJobs) {
+      $("profile").open && $("profile").close();
+      Object.assign(S.jb, { company: d.companyJobs, city: "", status: "open", shown: PAGE });
+      return setView("jobs");
+    }
+    if (d.globe) {
+      $("profile").open && $("profile").close();
+      setView("globe");
+      return targetCompany(S.byId.get(d.globe), true);
+    }
+    if (d.dossier) return openDossier(S.byId.get(d.dossier));
+    if (d.company) return targetCompany(S.byId.get(d.company), true);
+    if (d.city) return targetCity(d.city, true);
+    if (d.clear) { S.jb[d.clear] = ""; S.jb.shown = PAGE; return renderJobs(); }
   });
-  $("togglePanel").addEventListener("click", () => togglePanel($("panel").classList.contains("collapsed")));
 
   // companies
-  $("dashSearch").addEventListener("input", (e) => { state.dash.query = e.target.value; renderDash(); });
-  for (const [id, key] of [["dashCategory", "category"], ["dashCountry", "country"], ["dashCoverage", "coverage"], ["dashSort", "sort"]]) {
-    $(id).addEventListener("change", (e) => { state.dash[key] = e.target.value; renderDash(); });
+  $("cSearch").addEventListener("input", (e) => { S.comp.q = e.target.value; renderCompanies(); });
+  for (const [id, k] of [["cCategory", "category"], ["cCountry", "country"], ["cBoard", "board"], ["cSort", "sort"]]) {
+    $(id).addEventListener("change", (e) => { S.comp[k] = e.target.value; renderCompanies(); });
   }
-  $("dashHiring").addEventListener("change", (e) => { state.dash.hiring = e.target.checked; renderDash(); });
-  $("dashReset").addEventListener("click", () => {
-    Object.assign(state.dash, { query: "", category: "", country: "", coverage: "", sort: "name", hiring: false });
-    $("dashSearch").value = "";
-    renderDash();
-  });
-  $("dashGrid").addEventListener("click", (e) => {
-    const o = e.target.closest("[data-open]");
-    if (o) return openProfile(state.byId.get(o.dataset.open));
-    const g = e.target.closest("[data-globe]");
-    if (g) { setView("globe"); selectCompany(state.byId.get(g.dataset.globe), true); }
+  $("cReset").addEventListener("click", () => {
+    Object.assign(S.comp, { q: "", category: "", country: "", board: "", sort: "roles" });
+    $("cSearch").value = "";
+    renderCompanies();
   });
 
   // jobs
-  let t = null;
-  $("jobsSearch").addEventListener("input", (e) => {
-    clearTimeout(t);
-    t = setTimeout(() => { state.board.query = e.target.value.trim(); state.board.shown = PAGE; renderJobs(); }, 120);
+  document.querySelectorAll(".tab").forEach((tb) => tb.addEventListener("click", () => {
+    Object.assign(S.jb, { status: tb.dataset.status, shown: PAGE });
+    renderJobs();
+  }));
+  let tj = null;
+  $("jSearch").addEventListener("input", (e) => {
+    clearTimeout(tj);
+    tj = setTimeout(() => { S.jb.q = e.target.value.trim(); S.jb.shown = PAGE; renderJobs(); }, 140);
   });
-  for (const [id, key] of [["jobsSeniority", "seniority"], ["jobsCountry", "country"], ["jobsMode", "mode"]]) {
-    $(id).addEventListener("change", (e) => { state.board[key] = e.target.value; state.board.shown = PAGE; renderJobs(); });
+  for (const [id, k] of [["jLevel", "level"], ["jCity", "city"], ["jMode", "mode"]]) {
+    $(id).addEventListener("change", (e) => { S.jb[k] = e.target.value; S.jb.shown = PAGE; renderJobs(); });
   }
-  for (const [id, key] of [["jobsNew", "onlyNew"], ["jobsCore", "core"], ["jobsClosed", "closed"]]) {
-    $(id).addEventListener("change", (e) => { state.board[key] = e.target.checked; state.board.shown = PAGE; renderJobs(); });
+  for (const [id, k] of [["jNew", "onlyNew"], ["jCore", "core"]]) {
+    $(id).addEventListener("change", (e) => { S.jb[k] = e.target.checked; S.jb.shown = PAGE; renderJobs(); });
   }
-  $("families").addEventListener("click", (e) => {
-    const ch = e.target.closest("[data-fam]");
-    if (!ch) return;
-    state.board.family = state.board.family === ch.dataset.fam ? "" : ch.dataset.fam;
-    state.board.shown = PAGE;
+  $("jDesks").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-desk]");
+    if (!b) return;
+    S.jb.desk = S.jb.desk === b.dataset.desk ? "" : b.dataset.desk;
+    S.jb.shown = PAGE;
     renderJobs();
   });
-  $("jobsClearCompany").addEventListener("click", () => { state.board.company = ""; renderJobs(); });
-  $("jobsMore").addEventListener("click", () => { state.board.shown += PAGE; renderJobs(); });
-  $("jobsList").addEventListener("click", (e) => {
-    const a = e.target.closest("[data-company]");
-    if (!a) return;
-    e.preventDefault();
-    openProfile(state.byId.get(a.dataset.company));
-  });
+  $("jMore").addEventListener("click", () => { S.jb.shown += PAGE; renderJobs(); });
 
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape" || document.querySelector("dialog[open]")) return;
-    if (state.view !== "globe") setView("globe");
-    else if (!$("card").hidden) selectCompany(null);
+    if (S.view !== "globe") setView("globe");
+    else if (S.target) untarget();
   });
-  window.addEventListener("hashchange", () => routeFromHash(parseHash()));
-}
-
-function togglePanel(open) {
-  $("panel").classList.toggle("collapsed", !open);
-  $("togglePanel").setAttribute("aria-expanded", String(open));
+  ["pointerdown", "wheel", "keydown", "touchstart"].forEach((ev) => window.addEventListener(ev, resetIdle, { passive: true }));
+  window.addEventListener("hashchange", () => route(parseHash()));
 }
 
 init().catch((err) => {
   console.error(err);
-  $("stats").textContent = "The data could not be loaded. Serve the folder over HTTP (python3 -m http.server), not from file://.";
+  document.body.classList.remove("booting");
+  $("updated").textContent = "The data could not be loaded. Serve the folder over HTTP (python3 -m http.server), not from file://.";
 });

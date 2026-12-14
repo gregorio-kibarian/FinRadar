@@ -3,7 +3,7 @@
   "ib": {
    "label": "Investment banking",
    "short": "IB",
-   "accent": "#D4AF37",
+   "accent": "#FFC65C",
    "tagline": "Bulge brackets, elite boutiques and global banks: trading, structuring, sales, M&A and capital markets.",
    "categories": {
     "bulge": {
@@ -52,12 +52,13 @@
     "global",
     "regional",
     "advisory"
-   ]
+   ],
+   "code": "IB"
   },
   "quant": {
    "label": "Quantitative finance",
    "short": "Quant",
-   "accent": "#47D4F0",
+   "accent": "#4DF2FF",
    "tagline": "Prop trading firms, market makers and systematic funds: quant traders, researchers and developers.",
    "categories": {
     "prop": {
@@ -97,12 +98,13 @@
    },
    "diversified_categories": [
     "asset_manager"
-   ]
+   ],
+   "code": "QF"
   },
   "commodities": {
    "label": "Commodities trading",
    "short": "Commodities",
-   "accent": "#E2733A",
+   "accent": "#FF8A3D",
    "tagline": "Trading houses, agri merchants, energy traders and the commodity desks of majors and banks.",
    "categories": {
     "trading_house": {
@@ -151,7 +153,8 @@
     "oil_major",
     "agri",
     "broker_bank"
-   ]
+   ],
+   "code": "CT"
   }
  },
  "families": {

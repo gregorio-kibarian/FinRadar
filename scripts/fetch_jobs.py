@@ -100,9 +100,9 @@ def retire_board(c: dict, ats: str, token: str) -> None:
 
 
 def why_rejected(c: dict, cls: dict) -> str:
-    labels = " / ".join(sectors()["sectors"][s]["label"].lower() for s in c.get("sectors", {}))
+    labels = " or ".join(sectors()["sectors"][s]["label"].lower() for s in c.get("sectors", {}))
     family = sectors()["families"].get(cls["family"], cls["family"])
-    return f"{family} role, not a {labels} role"
+    return f"{family} role, outside {labels}"
 
 
 def main():

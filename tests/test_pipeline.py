@@ -455,7 +455,7 @@ class FetchJobsDiffTest(unittest.TestCase):
         self.assertEqual(set(self.read("cities.json")), {"New York|USA", "London|GBR"})
         rejected = self.read("jobs_rejected.json")                     # not an IB role at a bank: kept 60 days
         self.assertEqual([r["title"] for r in rejected], ["Branch Teller"])
-        self.assertIn("not a investment banking role", rejected[0]["reason"])
+        self.assertEqual(rejected[0]["reason"], "Other role, outside investment banking")
 
         # day 2: one quant role closed, one new; the bank board errors -> its roles are kept
         jobs, closed = self.run_with({"greenhouse": [(1, "Quantitative Trader"), (3, "Quant Researcher")],
