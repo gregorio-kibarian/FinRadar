@@ -6,6 +6,8 @@ A live map of the employers in three corners of finance, and of the roles they h
 - **Quant finance**: prop trading firms and market makers, systematic hedge funds, quant asset managers, crypto trading firms (quant traders, researchers, developers).
 - **Commodities trading**: trading houses, energy and power traders, agri merchants, oil majors' trading arms, bank and broker desks (traders, analysts, schedulers, risk).
 
+Link for localhost: https://gregorio-kibarian.github.io/FinRadar/
+
 Three views for each sector:
 
 - **Globe**: a 3D Earth with accurate country shapes and one stick per city, as tall as its number of open roles. Countries are tinted by their open roles, amber rings mark cities with roles first seen in the last 72 hours, arcs link companies to the cities where they hire, and a radar sweep circles the globe. Drag to turn it, scroll or pinch to zoom, click a stick to lock on a city (its desks, the companies hiring there, the latest roles), or pick a company to see its hiring footprint. The readout on the left filters by role, company or city and by desk; a live feed of the newest roles runs along the bottom.
