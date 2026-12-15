@@ -173,6 +173,12 @@
   "lat": 39.2904,
   "lng": -76.6122
  },
+ "Baramati|IND": {
+  "city": "Baramati",
+  "country": "IND",
+  "lat": 18.2199,
+  "lng": 74.4534
+ },
  "Batavia, IL|USA": {
   "city": "Batavia, IL",
   "country": "USA",
@@ -659,6 +665,12 @@
   "lat": 9.9837,
   "lng": 76.274
  },
+ "Estevan|CAN": {
+  "city": "Estevan",
+  "country": "CAN",
+  "lat": 49.1428,
+  "lng": -102.9911
+ },
  "Evansville, IN|USA": {
   "city": "Evansville, IN",
   "country": "USA",
@@ -814,6 +826,12 @@
   "country": "CHN",
   "lat": 23.1291,
   "lng": 113.2644
+ },
+ "Gulbarga|IND": {
+  "city": "Gulbarga",
+  "country": "IND",
+  "lat": 17.331,
+  "lng": 76.8334
  },
  "Gurugram|IND": {
   "city": "Gurugram",
@@ -1613,6 +1631,12 @@
   "lat": 37.7742,
   "lng": -87.1133
  },
+ "PEMBROKE PINES, FL|USA": {
+  "city": "PEMBROKE PINES, FL",
+  "country": "USA",
+  "lat": 26.0062,
+  "lng": -80.2872
+ },
  "POMONA, CA|USA": {
   "city": "POMONA, CA",
   "country": "USA",
@@ -2170,6 +2194,12 @@
   "country": "TWN",
   "lat": 25.033,
   "lng": 121.5654
+ },
+ "Tamba|IND": {
+  "city": "Tamba",
+  "country": "IND",
+  "lat": 16.9993,
+  "lng": 75.9933
  },
  "Tampa|USA": {
   "city": "Tampa",

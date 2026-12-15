@@ -76,6 +76,10 @@
   "lat": 47.6515,
   "lng": -122.5247
  },
+ "baramati|ind": {
+  "lat": 18.2199,
+  "lng": 74.4534
+ },
  "batavia, il|usa": {
   "lat": 41.85,
   "lng": -88.3126
@@ -285,6 +289,7 @@
   "lat": 35.0457,
   "lng": -85.3095
  },
+ "chenathur|ind": null,
  "cherry hill, nj|usa": {
   "lat": 39.9348,
   "lng": -75.0307
@@ -430,6 +435,10 @@
   "lat": 9.9837,
   "lng": 76.274
  },
+ "estevan|can": {
+  "lat": 49.1428,
+  "lng": -102.9911
+ },
  "european union|gbr": null,
  "evansville, in|usa": {
   "lat": 37.9705,
@@ -540,6 +549,10 @@
  "greenwood village|usa": {
   "lat": 39.6172,
   "lng": -104.9508
+ },
+ "gulbarga|ind": {
+  "lat": 17.331,
+  "lng": 76.8334
  },
  "hajipur|ind": {
   "lat": 25.6906,
@@ -985,6 +998,10 @@
   "lat": -28.2551,
   "lng": -52.3967
  },
+ "pembroke pines, fl|usa": {
+  "lat": 26.0062,
+  "lng": -80.2872
+ },
  "peoria, az|usa": {
   "lat": 33.6104,
   "lng": -112.2423
@@ -1282,6 +1299,10 @@
  "taguig city|phl": {
   "lat": 14.5271,
   "lng": 121.0745
+ },
+ "tamba|ind": {
+  "lat": 16.9993,
+  "lng": 75.9933
  },
  "teaneck, nj|usa": {
   "lat": 40.886,
