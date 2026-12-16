@@ -56,6 +56,10 @@
   "lat": -23.6464,
   "lng": -70.398
  },
+ "assam|ind": {
+  "lat": 26.4074,
+  "lng": 93.2551
+ },
  "atlanta|geo": {
   "lat": 33.7545,
   "lng": -84.3898
@@ -322,9 +326,17 @@
   "lat": 19.4326,
   "lng": -99.1332
  },
+ "clayton, mo|usa": {
+  "lat": 38.6504,
+  "lng": -90.3362
+ },
  "coimbatore|ind": {
   "lat": 11.0018,
   "lng": 76.9628
+ },
+ "coker|usa": {
+  "lat": 33.246,
+  "lng": -87.6878
  },
  "columbia, tn|usa": {
   "lat": 35.6148,
@@ -582,6 +594,10 @@
   "lat": 28.7784,
   "lng": -81.3746
  },
+ "himachal pradesh|ind": {
+  "lat": 31.9292,
+  "lng": 77.1828
+ },
  "hisar|ind": {
   "lat": 29.2397,
   "lng": 75.8175
@@ -599,6 +615,10 @@
  "hubli-dharwad|ind": {
   "lat": 15.3518,
   "lng": 75.138
+ },
+ "huntington beach, ca|usa": {
+  "lat": 33.6783,
+  "lng": -118.0
  },
  "huntington park, ca|usa": {
   "lat": 33.9806,
@@ -760,6 +780,10 @@
   "lat": 34.7465,
   "lng": -92.2896
  },
+ "lloydminster|can": {
+  "lat": 53.28,
+  "lng": -110.0088
+ },
  "london|are": null,
  "london|can": {
   "lat": 42.9837,
@@ -807,6 +831,10 @@
  "madrid|usa": {
   "lat": 41.8767,
   "lng": -93.8233
+ },
+ "madurai|ind": {
+  "lat": 9.9261,
+  "lng": 78.1141
  },
  "manchester, nh|usa": {
   "lat": 42.9956,
@@ -867,6 +895,10 @@
  "miamisburg, oh|usa": {
   "lat": 39.6428,
   "lng": -84.2866
+ },
+ "milpitas, ca|usa": {
+  "lat": 37.4332,
+  "lng": -121.8989
  },
  "mississauga|can": {
   "lat": 43.5885,
@@ -937,6 +969,10 @@
  "norwalk|usa": {
   "lat": 41.1176,
   "lng": -73.4079
+ },
+ "oakville|can": {
+  "lat": 43.4474,
+  "lng": -79.6667
  },
  "odisha|ind": {
   "lat": 20.5431,
@@ -1022,6 +1058,10 @@
  "plano, tx|usa": {
   "lat": 33.0137,
   "lng": -96.6925
+ },
+ "plantation, fl|usa": {
+  "lat": 26.1276,
+  "lng": -80.2331
  },
  "plymouth meeting, pa|usa": null,
  "pointe-claire|can": {
@@ -1135,6 +1175,10 @@
  "roseville|usa": {
   "lat": 38.7521,
   "lng": -121.288
+ },
+ "royal palm beach, fl|usa": {
+  "lat": 26.7051,
+  "lng": -80.228
  },
  "sacramento, ca|usa": {
   "lat": 38.5811,
@@ -1413,6 +1457,10 @@
   "lat": 17.9821,
   "lng": 79.5971
  },
+ "waterloo|can": {
+  "lat": 43.4653,
+  "lng": -80.5223
+ },
  "waukesha, wi|usa": {
   "lat": 43.0623,
   "lng": -88.3124
@@ -1472,6 +1520,10 @@
  "winnipeg|can": {
   "lat": 49.8955,
   "lng": -97.1385
+ },
+ "wood buffalo|can": {
+  "lat": 57.6528,
+  "lng": -111.4667
  },
  "woodbridge, va|usa": {
   "lat": 38.6627,

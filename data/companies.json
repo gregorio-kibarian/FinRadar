@@ -2236,7 +2236,7 @@
    "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:46:36+00:00",
-   "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
+   "pending_why": "postings carry its domain brookfield.com, but none of its 167 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -2929,7 +2929,7 @@
    "token": "centrica.wd3.myworkdayjobs.com|centrica|Centrica",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:46:42+00:00",
-   "pending_why": "postings carry its name \"Centrica\", but none of its 57 roles is a commodities trading role today"
+   "pending_why": "postings carry its name \"Centrica\", but none of its 55 roles is a commodities trading role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -4866,7 +4866,7 @@
    "token": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:48:17+00:00",
-   "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
+   "pending_why": "postings carry its name \"Equinor\", but none of its 2 roles is a commodities trading role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -6083,7 +6083,7 @@
     "token": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Partners",
     "found_by": "careers_page",
     "pending_since": "2026-12-14T21:31:36+00:00",
-    "pending_why": "postings carry its name \"Guggenheim Partners\", but none of its 4 roles is a investment banking role today"
+    "pending_why": "postings carry its domain guggenheimpartners.com, but none of its 4 roles is a investment banking role today"
    }
   ],
   "careers_checked_at": "2026-12-14T22:10:25+00:00"
@@ -12834,7 +12834,7 @@
    "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:54:26+00:00",
-   "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
+   "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 136 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -12874,7 +12874,7 @@
     "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePriceInternational",
     "found_by": "careers_page",
     "pending_since": "2026-12-14T21:33:16+00:00",
-    "pending_why": "the Workday postings carry no text to check whose board it is (titles only)"
+    "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 28 roles is a quantitative finance role today"
    }
   ],
   "careers_checked_at": "2026-12-14T22:10:25+00:00"

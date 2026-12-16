@@ -107,6 +107,12 @@
   "lat": -23.6464,
   "lng": -70.398
  },
+ "Assam|IND": {
+  "city": "Assam",
+  "country": "IND",
+  "lat": 26.4074,
+  "lng": 93.2551
+ },
  "Athens|GRC": {
   "city": "Athens",
   "country": "GRC",
@@ -521,6 +527,12 @@
   "lat": 11.0018,
   "lng": 76.9628
  },
+ "Coker|USA": {
+  "city": "Coker",
+  "country": "USA",
+  "lat": 33.246,
+  "lng": -87.6878
+ },
  "Columbia, TN|USA": {
   "city": "Columbia, TN",
   "country": "USA",
@@ -899,6 +911,12 @@
   "lat": 28.7784,
   "lng": -81.3746
  },
+ "Himachal Pradesh|IND": {
+  "city": "Himachal Pradesh",
+  "country": "IND",
+  "lat": 31.9292,
+  "lng": 77.1828
+ },
  "Hisar|IND": {
   "city": "Hisar",
   "country": "IND",
@@ -1139,6 +1157,12 @@
   "lat": 40.1571,
   "lng": -76.3072
  },
+ "LLOYDMINSTER|CAN": {
+  "city": "LLOYDMINSTER",
+  "country": "CAN",
+  "lat": 53.28,
+  "lng": -110.0088
+ },
  "LONG BEACH, CA|USA": {
   "city": "LONG BEACH, CA",
   "country": "USA",
@@ -1300,6 +1324,12 @@
   "country": "USA",
   "lat": 41.8767,
   "lng": -93.8233
+ },
+ "Madurai|IND": {
+  "city": "Madurai",
+  "country": "IND",
+  "lat": 9.9261,
+  "lng": 78.1141
  },
  "Manchester, NH|USA": {
   "city": "Manchester, NH",
@@ -1559,6 +1589,12 @@
   "lat": 34.2346,
   "lng": -118.5369
  },
+ "OAKVILLE|CAN": {
+  "city": "OAKVILLE",
+  "country": "CAN",
+  "lat": 43.4474,
+  "lng": -79.6667
+ },
  "ORLANDO, FL|USA": {
   "city": "ORLANDO, FL",
   "country": "USA",
@@ -1714,6 +1750,12 @@
   "country": "USA",
   "lat": 33.0137,
   "lng": -96.6925
+ },
+ "Plantation, FL|USA": {
+  "city": "Plantation, FL",
+  "country": "USA",
+  "lat": 26.1276,
+  "lng": -80.2331
  },
  "Port Hawkesbury|CAN": {
   "city": "Port Hawkesbury",
@@ -1912,6 +1954,12 @@
   "country": "USA",
   "lat": 41.0662,
   "lng": -73.4459
+ },
+ "Royal Palm Beach, FL|USA": {
+  "city": "Royal Palm Beach, FL",
+  "country": "USA",
+  "lat": 26.7051,
+  "lng": -80.228
  },
  "SAINT CLOUD, MN|USA": {
   "city": "SAINT CLOUD, MN",
@@ -2363,6 +2411,12 @@
   "lat": 48.2082,
   "lng": 16.3738
  },
+ "WATERLOO|CAN": {
+  "city": "WATERLOO",
+  "country": "CAN",
+  "lat": 43.4653,
+  "lng": -80.5223
+ },
  "WEST DES MOINES, IA|USA": {
   "city": "WEST DES MOINES, IA",
   "country": "USA",
@@ -2380,6 +2434,12 @@
   "country": "CAN",
   "lat": 49.8955,
   "lng": -97.1385
+ },
+ "WOOD BUFFALO|CAN": {
+  "city": "WOOD BUFFALO",
+  "country": "CAN",
+  "lat": 57.6528,
+  "lng": -111.4667
  },
  "WOODBRIDGE, VA|USA": {
   "city": "WOODBRIDGE, VA",
