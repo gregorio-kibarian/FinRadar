@@ -131,6 +131,12 @@
   "lat": 33.749,
   "lng": -84.388
  },
+ "Aurangabad|IND": {
+  "city": "Aurangabad",
+  "country": "IND",
+  "lat": 19.8773,
+  "lng": 75.339
+ },
  "Austin|USA": {
   "city": "Austin",
   "country": "USA",
@@ -256,6 +262,12 @@
   "country": "IND",
   "lat": 28.7932,
   "lng": 76.1391
+ },
+ "Bhuj|IND": {
+  "city": "Bhuj",
+  "country": "IND",
+  "lat": 23.2472,
+  "lng": 69.6683
  },
  "Bidar|IND": {
   "city": "Bidar",
@@ -1121,6 +1133,12 @@
   "lat": 11.2451,
   "lng": 75.7755
  },
+ "Kuala Lumpur|MYS": {
+  "city": "Kuala Lumpur",
+  "country": "MYS",
+  "lat": 3.139,
+  "lng": 101.6869
+ },
  "Kukup|MYS": {
   "city": "Kukup",
   "country": "MYS",
@@ -1895,6 +1913,18 @@
   "lat": -8.0585,
   "lng": -34.8848
  },
+ "Red Deer|CAN": {
+  "city": "Red Deer",
+  "country": "CAN",
+  "lat": 52.2691,
+  "lng": -113.8141
+ },
+ "Regina|CAN": {
+  "city": "Regina",
+  "country": "CAN",
+  "lat": 50.448,
+  "lng": -104.6159
+ },
  "Reno, NV|USA": {
   "city": "Reno, NV",
   "country": "USA",
@@ -2080,6 +2110,12 @@
   "country": "CAN",
   "lat": 52.1318,
   "lng": -106.6608
+ },
+ "Sault Ste Marie|CAN": {
+  "city": "Sault Ste Marie",
+  "country": "CAN",
+  "lat": 46.5127,
+  "lng": -84.333
  },
  "Seattle|USA": {
   "city": "Seattle",
@@ -2404,6 +2440,12 @@
   "country": "USA",
   "lat": 34.4458,
   "lng": -119.0779
+ },
+ "Vernon|CAN": {
+  "city": "Vernon",
+  "country": "CAN",
+  "lat": 50.2669,
+  "lng": -119.2718
  },
  "Vienna|AUT": {
   "city": "Vienna",

@@ -64,6 +64,10 @@
   "lat": 33.7545,
   "lng": -84.3898
  },
+ "aurangabad|ind": {
+  "lat": 19.8773,
+  "lng": 75.339
+ },
  "aventura, fl|usa": {
   "lat": 25.9565,
   "lng": -80.1392
@@ -136,6 +140,10 @@
  "bhiwani|ind": {
   "lat": 28.7932,
   "lng": 76.1391
+ },
+ "bhuj|ind": {
+  "lat": 23.2472,
+  "lng": 69.6683
  },
  "bidar|ind": {
   "lat": 18.0207,
@@ -353,6 +361,10 @@
  "copiapo|chl": {
   "lat": -27.3665,
   "lng": -70.3323
+ },
+ "coquitlam|can": {
+  "lat": 49.2843,
+  "lng": -122.7933
  },
  "coral gables|usa": {
   "lat": 25.7331,
@@ -1136,6 +1148,10 @@
   "lat": 52.2691,
   "lng": -113.8141
  },
+ "regina|can": {
+  "lat": 50.448,
+  "lng": -104.6159
+ },
  "reno, nv|usa": {
   "lat": 39.5262,
   "lng": -119.8127
@@ -1151,6 +1167,10 @@
  "richmond hill|can": {
   "lat": 43.8801,
   "lng": -79.4393
+ },
+ "richmond|can": {
+  "lat": 49.1632,
+  "lng": -123.1374
  },
  "riverwoods, il|usa": {
   "lat": 42.1676,
@@ -1267,6 +1287,10 @@
  "saskatoon|can": {
   "lat": 52.1318,
   "lng": -106.6608
+ },
+ "sault ste marie|can": {
+  "lat": 46.5127,
+  "lng": -84.333
  },
  "scarborough|can": {
   "lat": 43.773,
@@ -1448,6 +1472,10 @@
  "ventura, ca|usa": {
   "lat": 34.4458,
   "lng": -119.0779
+ },
+ "vernon|can": {
+  "lat": 50.2669,
+  "lng": -119.2718
  },
  "virginia beach, va|usa": {
   "lat": 36.8497,
