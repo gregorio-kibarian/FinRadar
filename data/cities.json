@@ -833,6 +833,12 @@
   "lat": 42.9632,
   "lng": -85.6679
  },
+ "Grande Prairie|CAN": {
+  "city": "Grande Prairie",
+  "country": "CAN",
+  "lat": 55.1711,
+  "lng": -118.795
+ },
  "Greensburg, PA|USA": {
   "city": "Greensburg, PA",
   "country": "USA",
@@ -995,6 +1001,12 @@
   "lat": 33.6846,
   "lng": -117.8265
  },
+ "Jackson, MS|USA": {
+  "city": "Jackson, MS",
+  "country": "USA",
+  "lat": 32.2999,
+  "lng": -90.183
+ },
  "Jacksonville, FL|USA": {
   "city": "Jacksonville, FL",
   "country": "USA",
@@ -1006,6 +1018,12 @@
   "country": "IDN",
   "lat": -6.2088,
   "lng": 106.8456
+ },
+ "Jalgaon|IND": {
+  "city": "Jalgaon",
+  "country": "IND",
+  "lat": 20.8429,
+  "lng": 75.5261
  },
  "Jamnagar|IND": {
   "city": "Jamnagar",
@@ -1121,6 +1139,12 @@
   "lat": 22.5726,
   "lng": 88.3639
  },
+ "Kothagudem|IND": {
+  "city": "Kothagudem",
+  "country": "IND",
+  "lat": 17.5477,
+  "lng": 80.6137
+ },
  "Kottayam|IND": {
   "city": "Kottayam",
   "country": "IND",
@@ -1180,6 +1204,12 @@
   "country": "CAN",
   "lat": 53.28,
   "lng": -110.0088
+ },
+ "LONDON|CAN": {
+  "city": "LONDON",
+  "country": "CAN",
+  "lat": 42.9837,
+  "lng": -81.2496
  },
  "LONG BEACH, CA|USA": {
   "city": "LONG BEACH, CA",
@@ -1522,6 +1552,12 @@
   "country": "IND",
   "lat": 12.3052,
   "lng": 76.6554
+ },
+ "Nagapur|IND": {
+  "city": "Nagapur",
+  "country": "IND",
+  "lat": 20.6088,
+  "lng": 76.6025
  },
  "Nagpur|IND": {
   "city": "Nagpur",
@@ -2218,6 +2254,12 @@
   "country": "JEY",
   "lat": 49.1858,
   "lng": -2.1068
+ },
+ "St Paul|CAN": {
+  "city": "St Paul",
+  "country": "CAN",
+  "lat": 53.9876,
+  "lng": -111.2911
  },
  "St. Louis|USA": {
   "city": "St. Louis",

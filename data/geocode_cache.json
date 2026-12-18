@@ -189,6 +189,10 @@
   "lat": 40.015,
   "lng": -105.2705
  },
+ "bowie, md|usa": {
+  "lat": 39.0081,
+  "lng": -76.7798
+ },
  "bowling green, ky|usa": {
   "lat": 36.9929,
   "lng": -86.4429
@@ -477,6 +481,7 @@
   "lng": -96.8961
  },
  "for those who work at home, oh|usa": null,
+ "for those who work at home, ut|usa": null,
  "fort frances|can": {
   "lat": 48.6114,
   "lng": -93.3968
@@ -553,6 +558,10 @@
  "grand rapids, mi|usa": {
   "lat": 42.9632,
   "lng": -85.6679
+ },
+ "grande prairie|can": {
+  "lat": 55.1711,
+  "lng": -118.795
  },
  "grandview heights, oh|usa": {
   "lat": 39.9819,
@@ -652,9 +661,17 @@
   "lat": 40.5725,
   "lng": -74.3163
  },
+ "jackson, ms|usa": {
+  "lat": 32.2999,
+  "lng": -90.183
+ },
  "jacksonville, fl|usa": {
   "lat": 30.3262,
   "lng": -81.6579
+ },
+ "jalgaon|ind": {
+  "lat": 20.8429,
+  "lng": 75.5261
  },
  "jamnagar|ind": {
   "lat": 22.4732,
@@ -723,6 +740,10 @@
  "kolhapur|ind": {
   "lat": 16.7028,
   "lng": 74.2405
+ },
+ "kothagudem|ind": {
+  "lat": 17.5477,
+  "lng": 80.6137
  },
  "kottayam|ind": {
   "lat": 9.6287,
@@ -868,6 +889,10 @@
   "lat": 47.3664,
   "lng": -122.0437
  },
+ "markham|can": {
+  "lat": 43.8564,
+  "lng": -79.3377
+ },
  "marsh harbour|bhs": {
   "lat": 26.5383,
   "lng": -77.061
@@ -928,6 +953,10 @@
   "lat": 12.3052,
   "lng": 76.6554
  },
+ "nagapur|ind": {
+  "lat": 20.6088,
+  "lng": 76.6025
+ },
  "nagpur|ind": {
   "lat": 21.1498,
   "lng": 79.0821
@@ -969,6 +998,10 @@
  "north andover, ma|usa": {
   "lat": 42.703,
   "lng": -71.1309
+ },
+ "north york|can": {
+  "lat": 43.7543,
+  "lng": -79.4491
  },
  "northridge, ca|usa": {
   "lat": 34.2346,
@@ -1343,6 +1376,10 @@
  "soyagaon|ind": {
   "lat": 20.4409,
   "lng": 75.9886
+ },
+ "st paul|can": {
+  "lat": 53.9876,
+  "lng": -111.2911
  },
  "stittsville|can": {
   "lat": 45.2585,
