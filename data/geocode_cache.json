@@ -217,6 +217,10 @@
   "lat": 41.1793,
   "lng": -73.1888
  },
+ "bridgewater|usa": {
+  "lat": 41.9902,
+  "lng": -70.9754
+ },
  "brooklyn, oh|usa": {
   "lat": 41.4398,
   "lng": -81.7406
@@ -1376,6 +1380,10 @@
  "soyagaon|ind": {
   "lat": 20.4409,
   "lng": 75.9886
+ },
+ "spokane, wa|usa": {
+  "lat": 47.6572,
+  "lng": -117.4235
  },
  "st paul|can": {
   "lat": 53.9876,

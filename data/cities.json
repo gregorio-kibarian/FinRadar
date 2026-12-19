@@ -365,6 +365,12 @@
   "lat": 43.1408,
   "lng": -80.2632
  },
+ "Bridgewater|USA": {
+  "city": "Bridgewater",
+  "country": "USA",
+  "lat": 41.9902,
+  "lng": -70.9754
+ },
  "Brisbane|AUS": {
   "city": "Brisbane",
   "country": "AUS",
@@ -2050,6 +2056,12 @@
   "country": "USA",
   "lat": 27.3366,
   "lng": -82.5309
+ },
+ "SPOKANE, WA|USA": {
+  "city": "SPOKANE, WA",
+  "country": "USA",
+  "lat": 47.6572,
+  "lng": -117.4235
  },
  "Sacramento, CA|USA": {
   "city": "Sacramento, CA",
