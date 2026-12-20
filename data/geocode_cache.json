@@ -129,6 +129,10 @@
   "lat": 41.0602,
   "lng": -76.2461
  },
+ "bethesda, md|usa": {
+  "lat": 38.9847,
+  "lng": -77.0942
+ },
  "beverly hills, ca|usa": {
   "lat": 34.0697,
   "lng": -118.3963
@@ -314,6 +318,10 @@
   "lat": 39.9348,
   "lng": -75.0307
  },
+ "chesapeake, va|usa": {
+  "lat": 36.7168,
+  "lng": -76.2494
+ },
  "chesterfield, va|usa": {
   "lat": 37.386,
   "lng": -77.5785
@@ -443,6 +451,10 @@
   "lat": 44.8113,
   "lng": -91.4985
  },
+ "eden prairie, mn|usa": {
+  "lat": 44.8547,
+  "lng": -93.4708
+ },
  "edina, mn|usa": {
   "lat": 44.8897,
   "lng": -93.3501
@@ -470,6 +482,10 @@
  "estevan|can": {
   "lat": 49.1428,
   "lng": -102.9911
+ },
+ "euless, tx|usa": {
+  "lat": 32.8371,
+  "lng": -97.082
  },
  "european union|gbr": null,
  "evansville, in|usa": {
@@ -578,6 +594,10 @@
  "greenbelt, md|usa": {
   "lat": 39.0046,
   "lng": -76.8757
+ },
+ "greenbrae, ca|usa": {
+  "lat": 37.9485,
+  "lng": -122.5247
  },
  "greensburg, pa|usa": {
   "lat": 40.3025,
@@ -736,6 +756,10 @@
  "kingston|can": {
   "lat": 44.3054,
   "lng": -76.4284
+ },
+ "kirkland, wa|usa": {
+  "lat": 47.6765,
+  "lng": -122.2071
  },
  "kochi|ind": {
   "lat": 9.9679,
@@ -995,9 +1019,17 @@
   "lat": 44.0563,
   "lng": -79.4617
  },
+ "newport news, va|usa": {
+  "lat": 36.9775,
+  "lng": -76.4298
+ },
  "newport|usa": {
   "lat": 41.49,
   "lng": -71.3138
+ },
+ "norfolk, va|usa": {
+  "lat": 36.8494,
+  "lng": -76.29
  },
  "north andover, ma|usa": {
   "lat": 42.703,
@@ -1026,6 +1058,10 @@
  "odisha|ind": {
   "lat": 20.5431,
   "lng": 84.6897
+ },
+ "omaha, ne|usa": {
+  "lat": 41.2587,
+  "lng": -95.9384
  },
  "onalaska, wi|usa": {
   "lat": 43.8831,
@@ -1113,6 +1149,10 @@
   "lng": -80.2331
  },
  "plymouth meeting, pa|usa": null,
+ "plymouth, mi|usa": {
+  "lat": 42.3712,
+  "lng": -83.4675
+ },
  "pointe-claire|can": {
   "lat": 45.4567,
   "lng": -73.8067
@@ -1185,6 +1225,10 @@
   "lat": 52.2691,
   "lng": -113.8141
  },
+ "redmond, wa|usa": {
+  "lat": 47.6694,
+  "lng": -122.1239
+ },
  "regina|can": {
   "lat": 50.448,
   "lng": -104.6159
@@ -1240,6 +1284,10 @@
  "sacramento, ca|usa": {
   "lat": 38.5811,
   "lng": -121.4939
+ },
+ "saddle brook, nj|usa": {
+  "lat": 40.899,
+  "lng": -74.0926
  },
  "saharanpur|ind": {
   "lat": 29.9857,
@@ -1393,6 +1441,14 @@
   "lat": 45.2585,
   "lng": -75.9206
  },
+ "suffolk, va|usa": {
+  "lat": 36.7281,
+  "lng": -76.5835
+ },
+ "sugar land, tx|usa": {
+  "lat": 29.6197,
+  "lng": -95.6349
+ },
  "surat|ind": {
   "lat": 21.2095,
   "lng": 72.8317
@@ -1502,6 +1558,10 @@
   "lat": 34.4132,
   "lng": -118.5598
  },
+ "valparaiso, in|usa": {
+  "lat": 41.4673,
+  "lng": -87.0604
+ },
  "vancouver, wa|usa": {
   "lat": 45.6307,
   "lng": -122.6745
@@ -1605,6 +1665,10 @@
  "woodbridge|can": {
   "lat": 43.7849,
   "lng": -79.5924
+ },
+ "woodland hills, ca|usa": {
+  "lat": 34.1684,
+  "lng": -118.6058
  },
  "woodstock|can": {
   "lat": 46.1503,

@@ -509,6 +509,12 @@
   "lat": 13.0827,
   "lng": 80.2707
  },
+ "Chesapeake, VA|USA": {
+  "city": "Chesapeake, VA",
+  "country": "USA",
+  "lat": 36.7168,
+  "lng": -76.2494
+ },
  "Chhattisgarh|IND": {
   "city": "Chhattisgarh",
   "country": "IND",
@@ -700,6 +706,12 @@
   "country": "CAN",
   "lat": 49.1428,
   "lng": -102.9911
+ },
+ "Euless, TX|USA": {
+  "city": "Euless, TX",
+  "country": "USA",
+  "lat": 32.8371,
+  "lng": -97.082
  },
  "Evansville, IN|USA": {
   "city": "Evansville, IN",
@@ -1625,6 +1637,12 @@
   "lat": 33.6189,
   "lng": -117.9298
  },
+ "Newport News, VA|USA": {
+  "city": "Newport News, VA",
+  "country": "USA",
+  "lat": 36.9775,
+  "lng": -76.4298
+ },
  "Newport|USA": {
   "city": "Newport",
   "country": "USA",
@@ -1636,6 +1654,12 @@
   "country": "IND",
   "lat": 28.5355,
   "lng": 77.391
+ },
+ "Norfolk, VA|USA": {
+  "city": "Norfolk, VA",
+  "country": "USA",
+  "lat": 36.8494,
+  "lng": -76.29
  },
  "North Andover, MA|USA": {
   "city": "North Andover, MA",
@@ -1672,6 +1696,12 @@
   "country": "USA",
   "lat": 41.0334,
   "lng": -73.5671
+ },
+ "Omaha, NE|USA": {
+  "city": "Omaha, NE",
+  "country": "USA",
+  "lat": 41.2587,
+  "lng": -95.9384
  },
  "Onalaska, WI|USA": {
   "city": "Onalaska, WI",
@@ -1816,6 +1846,12 @@
   "country": "USA",
   "lat": 26.1276,
   "lng": -80.2331
+ },
+ "Plymouth, MI|USA": {
+  "city": "Plymouth, MI",
+  "country": "USA",
+  "lat": 42.3712,
+  "lng": -83.4675
  },
  "Port Hawkesbury|CAN": {
   "city": "Port Hawkesbury",
@@ -2297,6 +2333,18 @@
   "lat": 59.3293,
   "lng": 18.0686
  },
+ "Suffolk, VA|USA": {
+  "city": "Suffolk, VA",
+  "country": "USA",
+  "lat": 36.7281,
+  "lng": -76.5835
+ },
+ "Sugar Land, TX|USA": {
+  "city": "Sugar Land, TX",
+  "country": "USA",
+  "lat": 29.6197,
+  "lng": -95.6349
+ },
  "Surat|IND": {
   "city": "Surat",
   "country": "IND",
@@ -2471,6 +2519,12 @@
   "lat": 34.4132,
   "lng": -118.5598
  },
+ "Valparaiso, IN|USA": {
+  "city": "Valparaiso, IN",
+  "country": "USA",
+  "lat": 41.4673,
+  "lng": -87.0604
+ },
  "Vancouver, WA|USA": {
   "city": "Vancouver, WA",
   "country": "USA",
@@ -2506,6 +2560,12 @@
   "country": "AUT",
   "lat": 48.2082,
   "lng": 16.3738
+ },
+ "Virginia Beach, VA|USA": {
+  "city": "Virginia Beach, VA",
+  "country": "USA",
+  "lat": 36.8497,
+  "lng": -75.9761
  },
  "WATERLOO|CAN": {
   "city": "WATERLOO",
@@ -2614,6 +2674,12 @@
   "country": "CAN",
   "lat": 49.8955,
   "lng": -97.1385
+ },
+ "Woodland Hills, CA|USA": {
+  "city": "Woodland Hills, CA",
+  "country": "USA",
+  "lat": 34.1684,
+  "lng": -118.6058
  },
  "Woodstock|CAN": {
   "city": "Woodstock",

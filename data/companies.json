@@ -6083,7 +6083,7 @@
     "token": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Partners",
     "found_by": "careers_page",
     "pending_since": "2026-12-14T21:31:36+00:00",
-    "pending_why": "postings carry its name \"Guggenheim Partners\", but none of its 5 roles is a investment banking role today"
+    "pending_why": "postings carry its domain guggenheimpartners.com, but none of its 5 roles is a investment banking role today"
    }
   ],
   "careers_checked_at": "2026-12-14T22:10:25+00:00"
