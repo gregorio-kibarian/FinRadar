@@ -617,5 +617,126 @@
   "cities": 454,
   "located_share": 0.761,
   "geocoded": 16
+ },
+ {
+  "at": "2026-12-21T06:11:50+00:00",
+  "kind": "discover",
+  "sources_ok": 5,
+  "sources_failed": {},
+  "new": [],
+  "gone": {
+   "wikipedia-list-of-investment-banks": [
+    "Brewin Dolphin"
+   ],
+   "kadoa-quant-jobs": [
+    "Archimed",
+    "Balyasny Asset Management",
+    "GAM Investments",
+    "GTS",
+    "Marshall Wace",
+    "Norges Bank Investment Management",
+    "Susquehanna International Group",
+    "Systematica Investments",
+    "Walleye Capital"
+   ],
+   "nu-fintech-quant-internships": [
+    "Cubist Systematic Strategies"
+   ]
+  },
+  "boards_added": []
+ },
+ {
+  "at": "2026-12-21T06:11:50+00:00",
+  "kind": "wikidata",
+  "items": 0,
+  "linked_by_search": [],
+  "website_mismatch": [],
+  "untrusted": [],
+  "no_article": 106
+ },
+ {
+  "at": "2026-12-21T06:30:47+00:00",
+  "kind": "careers_pages",
+  "checked": 288,
+  "boards": {
+   "unreachable": 8
+  },
+  "status": {
+   "custom_page": 65,
+   "ats": 137,
+   "no_website": 20,
+   "site_http_0": 10,
+   "ats_unsupported": 20,
+   "ats_pending": 8,
+   "not_found": 8,
+   "site_http_403": 18,
+   "unchecked": 3,
+   "site_http_404": 1,
+   "site_http_500": 1
+  },
+  "accepted_boards": {
+   "greenhouse": 67,
+   "lever": 7,
+   "workday": 61,
+   "bamboohr": 1,
+   "ashby": 6,
+   "oracle": 13,
+   "workable": 3,
+   "breezy": 1,
+   "eightfold": 2,
+   "smartrecruiters": 1
+  }
+ },
+ {
+  "at": "2026-12-21T06:30:52+00:00",
+  "kind": "probe",
+  "probed": 1,
+  "accepted": 0,
+  "rejected": 0,
+  "found": []
+ },
+ {
+  "at": "2026-12-21T06:41:19+00:00",
+  "kind": "careers_llm",
+  "pages": 65,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 4,
+  "switched_to_board": 0,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-21T06:41:20+00:00",
+  "kind": "jobs",
+  "baseline": false,
+  "boards_checked": 179,
+  "boards_ok": 162,
+  "errors": {
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422"
+  },
+  "jobs_open": 8842,
+  "jobs_new": 45,
+  "jobs_closed": 74,
+  "jobs_rejected": 186,
+  "per_sector": {
+   "ib": 5544,
+   "quant": 3001,
+   "commodities": 311
+  },
+  "boards_judged": {
+   "pending": 16
+  },
+  "boards_retired": [],
+  "cities": 454,
+  "located_share": 0.761,
+  "geocoded": 0
  }
 ]
