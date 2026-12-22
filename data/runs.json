@@ -738,5 +738,51 @@
   "cities": 454,
   "located_share": 0.761,
   "geocoded": 0
+ },
+ {
+  "at": "2026-12-22T06:00:37+00:00",
+  "kind": "careers_llm",
+  "pages": 65,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 3,
+  "switched_to_board": 0,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-22T06:00:37+00:00",
+  "kind": "jobs",
+  "baseline": false,
+  "boards_checked": 179,
+  "boards_ok": 160,
+  "errors": {
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422",
+   "m-and-t-bank|workday|mtb.wd5.myworkdayjobs.com|mtb|MTB": "RuntimeError: workday: HTTP 429",
+   "morgan-stanley|workday|ms.wd5.myworkdayjobs.com|ms|External": "RuntimeError: workday: HTTP 429"
+  },
+  "jobs_open": 8863,
+  "jobs_new": 216,
+  "jobs_closed": 181,
+  "jobs_rejected": 1276,
+  "per_sector": {
+   "quant": 3006,
+   "ib": 5554,
+   "commodities": 319
+  },
+  "boards_judged": {
+   "pending": 16
+  },
+  "boards_retired": [],
+  "cities": 464,
+  "located_share": 0.758,
+  "geocoded": 10
  }
 ]

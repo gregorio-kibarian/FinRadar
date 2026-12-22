@@ -41,6 +41,12 @@
   "lat": 23.0215,
   "lng": 72.5801
  },
+ "Airdrie|CAN": {
+  "city": "Airdrie",
+  "country": "CAN",
+  "lat": 51.286,
+  "lng": -114.0106
+ },
  "Akola|IND": {
   "city": "Akola",
   "country": "IND",
@@ -839,6 +845,12 @@
   "lat": 55.8642,
   "lng": -4.2518
  },
+ "Granada Hills, CA|USA": {
+  "city": "Granada Hills, CA",
+  "country": "USA",
+  "lat": 34.2662,
+  "lng": -118.5174
+ },
  "Granby|CAN": {
   "city": "Granby",
   "country": "CAN",
@@ -1138,6 +1150,12 @@
   "country": "CAN",
   "lat": 45.45,
   "lng": -73.8667
+ },
+ "Knoxville, TN|USA": {
+  "city": "Knoxville, TN",
+  "country": "USA",
+  "lat": 35.9604,
+  "lng": -83.921
  },
  "Kochi|IND": {
   "city": "Kochi",
@@ -1505,6 +1523,12 @@
   "lat": 25.7617,
   "lng": -80.1918
  },
+ "Midland, TX|USA": {
+  "city": "Midland, TX",
+  "country": "USA",
+  "lat": 31.8369,
+  "lng": -102.0104
+ },
  "Milan|ITA": {
   "city": "Milan",
   "country": "ITA",
@@ -1685,6 +1709,12 @@
   "lat": 28.5421,
   "lng": -81.379
  },
+ "Odessa, TX|USA": {
+  "city": "Odessa, TX",
+  "country": "USA",
+  "lat": 31.8457,
+  "lng": -102.3677
+ },
  "Odisha|IND": {
   "city": "Odisha",
   "country": "IND",
@@ -1780,6 +1810,12 @@
   "country": "USA",
   "lat": 37.4419,
   "lng": -122.143
+ },
+ "Panipat|IND": {
+  "city": "Panipat",
+  "country": "IND",
+  "lat": 29.3913,
+  "lng": 76.9772
  },
  "Paramus, NJ|USA": {
   "city": "Paramus, NJ",
@@ -2237,6 +2273,12 @@
   "lat": 45.4033,
   "lng": -71.889
  },
+ "Sherwood Park|CAN": {
+  "city": "Sherwood Park",
+  "country": "CAN",
+  "lat": 53.5257,
+  "lng": -113.2966
+ },
  "Silverdale, WA|USA": {
   "city": "Silverdale, WA",
   "country": "USA",
@@ -2429,6 +2471,12 @@
   "lat": 8.4882,
   "lng": 76.9476
  },
+ "Thornhill|CAN": {
+  "city": "Thornhill",
+  "country": "CAN",
+  "lat": 49.1873,
+  "lng": -122.5071
+ },
  "Thousand Oaks, CA|USA": {
   "city": "Thousand Oaks, CA",
   "country": "USA",
@@ -2561,6 +2609,12 @@
   "lat": 48.2082,
   "lng": 16.3738
  },
+ "Vilnius|LTU": {
+  "city": "Vilnius",
+  "country": "LTU",
+  "lat": 54.6872,
+  "lng": 25.2797
+ },
  "Virginia Beach, VA|USA": {
   "city": "Virginia Beach, VA",
   "country": "USA",
@@ -2584,6 +2638,12 @@
   "country": "CAN",
   "lat": 49.6651,
   "lng": -103.854
+ },
+ "WINDSOR|CAN": {
+  "city": "WINDSOR",
+  "country": "CAN",
+  "lat": 42.2859,
+  "lng": -82.9781
  },
  "WINNIPEG|CAN": {
   "city": "WINNIPEG",

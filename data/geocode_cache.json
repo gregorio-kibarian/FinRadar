@@ -12,6 +12,10 @@
   "lat": 23.0215,
   "lng": 72.5801
  },
+ "airdrie|can": {
+  "lat": 51.286,
+  "lng": -114.0106
+ },
  "akola|ind": {
   "lat": 20.7618,
   "lng": 77.1921
@@ -571,6 +575,10 @@
   "lat": 28.775,
   "lng": 77.4587
  },
+ "granada hills, ca|usa": {
+  "lat": 34.2662,
+  "lng": -118.5174
+ },
  "granby|can": {
   "lat": 45.399,
   "lng": -72.7218
@@ -760,6 +768,10 @@
  "kirkland, wa|usa": {
   "lat": 47.6765,
   "lng": -122.2071
+ },
+ "knoxville, tn|usa": {
+  "lat": 35.9604,
+  "lng": -83.921
  },
  "kochi|ind": {
   "lat": 9.9679,
@@ -961,6 +973,10 @@
   "lat": 39.6428,
   "lng": -84.2866
  },
+ "midland, tx|usa": {
+  "lat": 31.8369,
+  "lng": -102.0104
+ },
  "milpitas, ca|usa": {
   "lat": 37.4332,
   "lng": -121.8989
@@ -1035,6 +1051,10 @@
   "lat": 42.703,
   "lng": -71.1309
  },
+ "north vancouver|can": {
+  "lat": 49.3206,
+  "lng": -123.0738
+ },
  "north york|can": {
   "lat": 43.7543,
   "lng": -79.4491
@@ -1054,6 +1074,10 @@
  "oakville|can": {
   "lat": 43.4474,
   "lng": -79.6667
+ },
+ "odessa, tx|usa": {
+  "lat": 31.8457,
+  "lng": -102.3677
  },
  "odisha|ind": {
   "lat": 20.5431,
@@ -1102,6 +1126,10 @@
  "palm beach gardens, fl|usa": {
   "lat": 26.8234,
   "lng": -80.1387
+ },
+ "panipat|ind": {
+  "lat": 29.3913,
+  "lng": 76.9772
  },
  "paramus, nj|usa": {
   "lat": 40.9453,
@@ -1395,6 +1423,10 @@
   "lat": 45.4033,
   "lng": -71.889
  },
+ "sherwood park|can": {
+  "lat": 53.5257,
+  "lng": -113.2966
+ },
  "silverdale, wa|usa": {
   "lat": 47.6594,
   "lng": -122.6766
@@ -1501,6 +1533,10 @@
   "lat": 8.4882,
   "lng": 76.9476
  },
+ "thornhill|can": {
+  "lat": 49.1873,
+  "lng": -122.5071
+ },
  "thousand oaks, ca|usa": {
   "lat": 34.1706,
   "lng": -118.8376
@@ -1573,6 +1609,10 @@
  "vaudreuil-dorion|can": {
   "lat": 45.3972,
   "lng": -74.0255
+ },
+ "vaughan|can": {
+  "lat": 43.7942,
+  "lng": -79.5268
  },
  "ventura, ca|usa": {
   "lat": 34.4458,
