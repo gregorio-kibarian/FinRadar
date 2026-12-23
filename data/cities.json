@@ -71,6 +71,12 @@
   "lat": 34.0756,
   "lng": -84.2946
  },
+ "Amherst|CAN": {
+  "city": "Amherst",
+  "country": "CAN",
+  "lat": 46.0092,
+  "lng": -74.7632
+ },
  "Amravati|IND": {
   "city": "Amravati",
   "country": "IND",
@@ -671,6 +677,12 @@
   "lat": 51.2277,
   "lng": 6.7735
  },
+ "EDMONTON|CAN": {
+  "city": "EDMONTON",
+  "country": "CAN",
+  "lat": 53.5462,
+  "lng": -113.4912
+ },
  "East Hartford, CT|USA": {
   "city": "East Hartford, CT",
   "country": "USA",
@@ -730,6 +742,18 @@
   "country": "USA",
   "lat": 38.3001,
   "lng": -77.4571
+ },
+ "FREDERICTON|CAN": {
+  "city": "FREDERICTON",
+  "country": "CAN",
+  "lat": 45.9488,
+  "lng": -66.6292
+ },
+ "Federal Way, WA|USA": {
+  "city": "Federal Way, WA",
+  "country": "USA",
+  "lat": 47.3135,
+  "lng": -122.3393
  },
  "Florham Park|USA": {
   "city": "Florham Park",
@@ -1114,6 +1138,12 @@
   "country": "IND",
   "lat": 26.4609,
   "lng": 80.3218
+ },
+ "Karnal|IND": {
+  "city": "Karnal",
+  "country": "IND",
+  "lat": 29.7256,
+  "lng": 76.9107
  },
  "Kelowna|CAN": {
   "city": "Kelowna",
@@ -1631,11 +1661,23 @@
   "lat": 28.6139,
   "lng": 77.209
  },
+ "New Glasgow|CAN": {
+  "city": "New Glasgow",
+  "country": "CAN",
+  "lat": 45.5869,
+  "lng": -62.6484
+ },
  "New Haven|USA": {
   "city": "New Haven",
   "country": "USA",
   "lat": 41.3082,
   "lng": -72.9251
+ },
+ "New Liskeard|CAN": {
+  "city": "New Liskeard",
+  "country": "CAN",
+  "lat": 47.5087,
+  "lng": -79.6789
  },
  "New York|USA": {
   "city": "New York",
@@ -1702,6 +1744,12 @@
   "country": "CAN",
   "lat": 43.4474,
   "lng": -79.6667
+ },
+ "OKLAHOMA CITY, OK|USA": {
+  "city": "OKLAHOMA CITY, OK",
+  "country": "USA",
+  "lat": 35.473,
+  "lng": -97.5171
  },
  "ORLANDO, FL|USA": {
   "city": "ORLANDO, FL",
@@ -1822,6 +1870,12 @@
   "country": "USA",
   "lat": 40.9453,
   "lng": -74.0736
+ },
+ "Paris|CAN": {
+  "city": "Paris",
+  "country": "CAN",
+  "lat": 63.8155,
+  "lng": -138.6512
  },
  "Paris|FRA": {
   "city": "Paris",
@@ -2147,6 +2201,12 @@
   "lat": 29.9857,
   "lng": 77.5041
  },
+ "Saint-Hyacinthe|CAN": {
+  "city": "Saint-Hyacinthe",
+  "country": "CAN",
+  "lat": 45.6275,
+  "lng": -72.9406
+ },
  "Saint-Jérôme|CAN": {
   "city": "Saint-Jérôme",
   "country": "CAN",
@@ -2302,6 +2362,12 @@
   "country": "USA",
   "lat": 42.4967,
   "lng": -96.4059
+ },
+ "Sirsa|IND": {
+  "city": "Sirsa",
+  "country": "IND",
+  "lat": 29.6063,
+  "lng": 74.9037
  },
  "Solapur|IND": {
   "city": "Solapur",
@@ -2567,6 +2633,12 @@
   "lat": 34.4132,
   "lng": -118.5598
  },
+ "Vallejo, CA|USA": {
+  "city": "Vallejo, CA",
+  "country": "USA",
+  "lat": 38.1041,
+  "lng": -122.2566
+ },
  "Valparaiso, IN|USA": {
   "city": "Valparaiso, IN",
   "country": "USA",
@@ -2687,6 +2759,12 @@
   "lat": 43.0623,
   "lng": -88.3124
  },
+ "Wayne, PA|USA": {
+  "city": "Wayne, PA",
+  "country": "USA",
+  "lat": 41.6264,
+  "lng": -75.3045
+ },
  "Wayzata|USA": {
   "city": "Wayzata",
   "country": "USA",
@@ -2698,6 +2776,12 @@
   "country": "USA",
   "lat": 41.1415,
   "lng": -73.3579
+ },
+ "Whitby|CAN": {
+  "city": "Whitby",
+  "country": "CAN",
+  "lat": 43.8798,
+  "lng": -78.9422
  },
  "White Rock|CAN": {
   "city": "White Rock",

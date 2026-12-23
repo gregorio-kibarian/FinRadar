@@ -784,5 +784,49 @@
   "cities": 464,
   "located_share": 0.758,
   "geocoded": 10
+ },
+ {
+  "at": "2026-12-23T05:59:56+00:00",
+  "kind": "careers_llm",
+  "pages": 65,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 2,
+  "switched_to_board": 0,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-23T05:59:56+00:00",
+  "kind": "jobs",
+  "baseline": false,
+  "boards_checked": 179,
+  "boards_ok": 162,
+  "errors": {
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422"
+  },
+  "jobs_open": 8848,
+  "jobs_new": 251,
+  "jobs_closed": 255,
+  "jobs_rejected": 1407,
+  "per_sector": {
+   "quant": 2993,
+   "ib": 5551,
+   "commodities": 318
+  },
+  "boards_judged": {
+   "pending": 16
+  },
+  "boards_retired": [],
+  "cities": 478,
+  "located_share": 0.758,
+  "geocoded": 23
  }
 ]

@@ -36,9 +36,17 @@
   "lat": 34.0756,
   "lng": -84.2946
  },
+ "amherst|can": {
+  "lat": 46.0092,
+  "lng": -74.7632
+ },
  "amravati|ind": {
   "lat": 21.1545,
   "lng": 77.6443
+ },
+ "anaheim, ca|usa": {
+  "lat": 33.8348,
+  "lng": -117.9117
  },
  "anchorage, ak|usa": {
   "lat": 61.2163,
@@ -366,6 +374,10 @@
   "lat": 33.246,
   "lng": -87.6878
  },
+ "columbia, md|usa": {
+  "lat": 39.2156,
+  "lng": -76.8582
+ },
  "columbia, tn|usa": {
   "lat": 35.6148,
   "lng": -87.0338
@@ -390,9 +402,14 @@
   "lat": 25.7331,
   "lng": -80.2585
  },
+ "corso vittorio emanuele ii|ita": null,
  "corvallis, or|usa": {
   "lat": 44.5646,
   "lng": -123.262
+ },
+ "cos cob, ct|usa": {
+  "lat": 41.039,
+  "lng": -73.5978
  },
  "costa mesa, ca|usa": {
   "lat": 33.6633,
@@ -504,6 +521,10 @@
   "lat": 32.9266,
   "lng": -96.8961
  },
+ "federal way, wa|usa": {
+  "lat": 47.3135,
+  "lng": -122.3393
+ },
  "for those who work at home, oh|usa": null,
  "for those who work at home, ut|usa": null,
  "fort frances|can": {
@@ -546,9 +567,17 @@
   "lat": 38.3001,
   "lng": -77.4571
  },
+ "fredericton|can": {
+  "lat": 45.9488,
+  "lng": -66.6292
+ },
  "fresno, ca|usa": {
   "lat": 36.7394,
   "lng": -119.7848
+ },
+ "fullerton, ca|usa": {
+  "lat": 33.8708,
+  "lng": -117.9294
  },
  "gaithersburg, md|usa": {
   "lat": 39.1399,
@@ -647,6 +676,10 @@
   "lat": 28.7784,
   "lng": -81.3746
  },
+ "hickory hills, il|usa": {
+  "lat": 41.7256,
+  "lng": -87.8251
+ },
  "himachal pradesh|ind": {
   "lat": 31.9292,
   "lng": 77.1828
@@ -744,6 +777,10 @@
  "kanpur|ind": {
   "lat": 26.4609,
   "lng": 80.3218
+ },
+ "karnal|ind": {
+  "lat": 29.7256,
+  "lng": 76.9107
  },
  "kelowna|can": {
   "lat": 49.8879,
@@ -1017,9 +1054,21 @@
   "lat": -12.9693,
   "lng": 28.6366
  },
+ "nepean|can": {
+  "lat": 45.3447,
+  "lng": -75.7639
+ },
+ "new glasgow|can": {
+  "lat": 45.5869,
+  "lng": -62.6484
+ },
  "new haven|usa": {
   "lat": 41.3082,
   "lng": -72.9251
+ },
+ "new liskeard|can": {
+  "lat": 47.5087,
+  "lng": -79.6789
  },
  "new westminster|can": {
   "lat": 49.2068,
@@ -1071,6 +1120,10 @@
   "lat": 41.1176,
   "lng": -73.4079
  },
+ "oakland, ca|usa": {
+  "lat": 37.8045,
+  "lng": -122.2714
+ },
  "oakville|can": {
   "lat": 43.4474,
   "lng": -79.6667
@@ -1082,6 +1135,10 @@
  "odisha|ind": {
   "lat": 20.5431,
   "lng": 84.6897
+ },
+ "oklahoma city, ok|usa": {
+  "lat": 35.473,
+  "lng": -97.5171
  },
  "omaha, ne|usa": {
   "lat": 41.2587,
@@ -1135,9 +1192,17 @@
   "lat": 40.9453,
   "lng": -74.0736
  },
+ "paris|can": {
+  "lat": 63.8155,
+  "lng": -138.6512
+ },
  "parsippany|usa": {
   "lat": 40.8579,
   "lng": -74.426
+ },
+ "pasadena, ca|usa": {
+  "lat": 34.1477,
+  "lng": -118.1442
  },
  "passaic|usa": {
   "lat": 41.0462,
@@ -1329,6 +1394,10 @@
   "lat": 45.5043,
   "lng": -73.4217
  },
+ "saint-hyacinthe|can": {
+  "lat": 45.6275,
+  "lng": -72.9406
+ },
  "saint-jérôme|can": {
   "lat": 45.778,
   "lng": -74.0033
@@ -1440,6 +1509,10 @@
  "sioux city, ia|usa": {
   "lat": 42.4967,
   "lng": -96.4059
+ },
+ "sirsa|ind": {
+  "lat": 29.6063,
+  "lng": 74.9037
  },
  "solapur|ind": {
   "lat": 17.8499,
@@ -1594,6 +1667,10 @@
   "lat": 34.4132,
   "lng": -118.5598
  },
+ "vallejo, ca|usa": {
+  "lat": 38.1041,
+  "lng": -122.2566
+ },
  "valparaiso, in|usa": {
   "lat": 41.4673,
   "lng": -87.0604
@@ -1638,6 +1715,14 @@
   "lat": 43.0623,
   "lng": -88.3124
  },
+ "wayne, pa|usa": {
+  "lat": 41.6264,
+  "lng": -75.3045
+ },
+ "west conshohocken, pa|usa": {
+  "lat": 40.0698,
+  "lng": -75.3163
+ },
  "west des moines, ia|usa": {
   "lat": 41.5644,
   "lng": -93.7594
@@ -1665,6 +1750,10 @@
  "weyburn|can": {
   "lat": 49.6651,
   "lng": -103.854
+ },
+ "whitby|can": {
+  "lat": 43.8798,
+  "lng": -78.9422
  },
  "white rock|can": {
   "lat": 49.0235,
