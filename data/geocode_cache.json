@@ -100,6 +100,10 @@
   "lat": 18.2199,
   "lng": 74.4534
  },
+ "baroda|ind": {
+  "lat": 22.2973,
+  "lng": 73.1943
+ },
  "batavia, il|usa": {
   "lat": 41.85,
   "lng": -88.3126
@@ -280,6 +284,10 @@
  "campana|arg": {
   "lat": -34.1637,
   "lng": -58.9587
+ },
+ "campbellford|can": {
+  "lat": 44.3086,
+  "lng": -77.7981
  },
  "campinas|bra": {
   "lat": -22.9056,
@@ -966,6 +974,10 @@
   "lat": 47.3664,
   "lng": -122.0437
  },
+ "markdale|can": {
+  "lat": 44.3187,
+  "lng": -80.6486
+ },
  "markham|can": {
   "lat": 43.8564,
   "lng": -79.3377
@@ -1211,6 +1223,10 @@
  "passo fundo|bra": {
   "lat": -28.2551,
   "lng": -52.3967
+ },
+ "peace river|can": {
+  "lat": 56.9023,
+  "lng": -122.6273
  },
  "pembroke pines, fl|usa": {
   "lat": 26.0062,
@@ -1742,6 +1758,14 @@
  "westminster, co|usa": {
   "lat": 39.8367,
   "lng": -105.0372
+ },
+ "wetaskiwin|can": {
+  "lat": 52.9685,
+  "lng": -113.3679
+ },
+ "wethersfield, ct|usa": {
+  "lat": 41.7143,
+  "lng": -72.6526
  },
  "wexford, pa|usa": {
   "lat": 40.6265,

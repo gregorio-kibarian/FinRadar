@@ -2236,7 +2236,7 @@
    "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:46:36+00:00",
-   "pending_why": "postings carry its domain brookfield.com, but none of its 158 roles is a quantitative finance role today"
+   "pending_why": "postings carry its name \"Brookfield\", but none of its 155 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -4670,15 +4670,15 @@
     "found_by": "evidence"
    }
   ],
-  "lat": 51.5134,
-  "lng": -0.1102,
+  "lat": 29.7664,
+  "lng": -95.3522,
   "location_precision": "approx",
   "wikidata": {
    "searched_at": "2026-12-14T21:27:08+00:00"
   },
   "careers_checked_at": "2026-12-21T06:29:20+00:00",
-  "approx_city": "London",
-  "approx_country": "GBR"
+  "approx_city": "Houston",
+  "approx_country": "USA"
  },
  {
   "id": "engie-global-energy-management-and-sales",
@@ -6083,7 +6083,7 @@
     "token": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Partners",
     "found_by": "careers_page",
     "pending_since": "2026-12-14T21:31:36+00:00",
-    "pending_why": "postings carry its domain guggenheimpartners.com, but none of its 5 roles is a investment banking role today"
+    "pending_why": "postings carry its name \"Guggenheim Partners\", but none of its 5 roles is a investment banking role today"
    }
   ],
   "careers_checked_at": "2026-12-21T06:29:20+00:00"
@@ -12842,7 +12842,7 @@
    "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:54:26+00:00",
-   "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 124 roles is a quantitative finance role today"
+   "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 123 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [

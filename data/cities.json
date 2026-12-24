@@ -203,6 +203,12 @@
   "lat": 18.2199,
   "lng": 74.4534
  },
+ "Baroda|IND": {
+  "city": "Baroda",
+  "country": "IND",
+  "lat": 22.2973,
+  "lng": 73.1943
+ },
  "Batavia, IL|USA": {
   "city": "Batavia, IL",
   "country": "USA",
@@ -473,6 +479,12 @@
   "lat": -34.1637,
   "lng": -58.9587
  },
+ "Campbellford|CAN": {
+  "city": "Campbellford",
+  "country": "CAN",
+  "lat": 44.3086,
+  "lng": -77.7981
+ },
  "Campinas|BRA": {
   "city": "Campinas",
   "country": "BRA",
@@ -736,6 +748,12 @@
   "country": "USA",
   "lat": 37.9705,
   "lng": -87.5716
+ },
+ "FORT WORTH, TX|USA": {
+  "city": "FORT WORTH, TX",
+  "country": "USA",
+  "lat": 32.7532,
+  "lng": -97.3327
  },
  "FREDERICKSBURG, VA|USA": {
   "city": "FREDERICKSBURG, VA",
@@ -1487,6 +1505,12 @@
   "lat": 47.3664,
   "lng": -122.0437
  },
+ "Markdale|CAN": {
+  "city": "Markdale",
+  "country": "CAN",
+  "lat": 44.3187,
+  "lng": -80.6486
+ },
  "Marsh Harbour|BHS": {
   "city": "Marsh Harbour",
   "country": "BHS",
@@ -1894,6 +1918,12 @@
   "country": "BRA",
   "lat": -28.2551,
   "lng": -52.3967
+ },
+ "Peace River|CAN": {
+  "city": "Peace River",
+  "country": "CAN",
+  "lat": 56.9023,
+  "lng": -122.6273
  },
  "Philadelphia|USA": {
   "city": "Philadelphia",
@@ -2776,6 +2806,24 @@
   "country": "USA",
   "lat": 41.1415,
   "lng": -73.3579
+ },
+ "Wetaskiwin|CAN": {
+  "city": "Wetaskiwin",
+  "country": "CAN",
+  "lat": 52.9685,
+  "lng": -113.3679
+ },
+ "Wethersfield, CT|USA": {
+  "city": "Wethersfield, CT",
+  "country": "USA",
+  "lat": 41.7143,
+  "lng": -72.6526
+ },
+ "Weyburn|CAN": {
+  "city": "Weyburn",
+  "country": "CAN",
+  "lat": 49.6651,
+  "lng": -103.854
  },
  "Whitby|CAN": {
   "city": "Whitby",
