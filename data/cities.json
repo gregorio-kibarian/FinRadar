@@ -17,6 +17,12 @@
   "lat": 56.1629,
   "lng": 10.2039
  },
+ "Abidjan|CIV": {
+  "city": "Abidjan",
+  "country": "CIV",
+  "lat": 5.36,
+  "lng": -4.0083
+ },
  "Abilene, TX|USA": {
   "city": "Abilene, TX",
   "country": "USA",
@@ -118,6 +124,12 @@
   "country": "CHL",
   "lat": -23.6464,
   "lng": -70.398
+ },
+ "Arthur|CAN": {
+  "city": "Arthur",
+  "country": "CAN",
+  "lat": 43.8309,
+  "lng": -80.5356
  },
  "Assam|IND": {
   "city": "Assam",
@@ -2447,6 +2459,12 @@
   "lat": 53.9876,
   "lng": -111.2911
  },
+ "St. Albert|CAN": {
+  "city": "St. Albert",
+  "country": "CAN",
+  "lat": 53.6332,
+  "lng": -113.6288
+ },
  "St. Louis|USA": {
   "city": "St. Louis",
   "country": "USA",
@@ -2686,6 +2704,12 @@
   "country": "CAN",
   "lat": 49.2827,
   "lng": -123.1207
+ },
+ "Vapi|IND": {
+  "city": "Vapi",
+  "country": "IND",
+  "lat": 20.3716,
+  "lng": 72.9167
  },
  "Varanasi|IND": {
   "city": "Varanasi",

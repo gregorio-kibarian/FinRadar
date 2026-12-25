@@ -873,5 +873,50 @@
   "cities": 486,
   "located_share": 0.755,
   "geocoded": 6
+ },
+ {
+  "at": "2026-12-25T06:04:12+00:00",
+  "kind": "careers_llm",
+  "pages": 65,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 3,
+  "switched_to_board": 1,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-25T06:04:12+00:00",
+  "kind": "jobs",
+  "baseline": false,
+  "boards_checked": 180,
+  "boards_ok": 162,
+  "errors": {
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422",
+   "jpmorgan-chase|oracle|jpmc.fa.oraclecloud.com|CX_1001": "RuntimeError: oracle: HTTP 302"
+  },
+  "jobs_open": 8886,
+  "jobs_new": 105,
+  "jobs_closed": 104,
+  "jobs_rejected": 568,
+  "per_sector": {
+   "commodities": 324,
+   "ib": 5588,
+   "quant": 2988
+  },
+  "boards_judged": {
+   "pending": 16
+  },
+  "boards_retired": [],
+  "cities": 490,
+  "located_share": 0.753,
+  "geocoded": 3
  }
 ]

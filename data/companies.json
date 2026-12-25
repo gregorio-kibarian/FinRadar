@@ -2236,7 +2236,7 @@
    "token": "brookfield.wd5.myworkdayjobs.com|brookfield|brookfield",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:46:36+00:00",
-   "pending_why": "postings carry its name \"Brookfield\", but none of its 155 roles is a quantitative finance role today"
+   "pending_why": "postings carry its name \"Brookfield\", but none of its 151 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [
@@ -4808,7 +4808,7 @@
    "curated"
   ],
   "seed_boards": [],
-  "careers_status": "custom_page",
+  "careers_status": "ats",
   "lat": 41.9076,
   "lng": 12.492,
   "location_precision": "city",
@@ -4838,7 +4838,14 @@
   "employees_as_of": 2025,
   "description": "multinational oil and gas company based in Italy",
   "careers_checked_at": "2026-12-21T06:29:20+00:00",
-  "probed_at": "2026-12-14T21:38:45+00:00"
+  "probed_at": "2026-12-14T21:38:45+00:00",
+  "ats": {
+   "type": "oracle",
+   "token": "fa-evkm-saasfaprod1.fa.ocs.oraclecloud.com|CX_1004",
+   "found_by": "render",
+   "accepted_at": "2026-12-25T06:04:10+00:00",
+   "why": "postings carry its name \"Eni\"; 6 of its 106 roles are commodities trading roles"
+  }
  },
  {
   "id": "equinor",
