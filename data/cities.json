@@ -665,6 +665,12 @@
   "lat": 39.7392,
   "lng": -104.9903
  },
+ "Des Moines, IA|USA": {
+  "city": "Des Moines, IA",
+  "country": "USA",
+  "lat": 41.5869,
+  "lng": -93.6249
+ },
  "Dharwad|IND": {
   "city": "Dharwad",
   "country": "IND",
@@ -736,6 +742,12 @@
   "country": "USA",
   "lat": 42.0373,
   "lng": -88.2811
+ },
+ "Encino, CA|USA": {
+  "city": "Encino, CA",
+  "country": "USA",
+  "lat": 34.1591,
+  "lng": -118.5016
  },
  "Ernakulam|IND": {
   "city": "Ernakulam",
@@ -1168,6 +1180,18 @@
   "country": "IND",
   "lat": 26.4609,
   "lng": 80.3218
+ },
+ "Kansas City, KS|USA": {
+  "city": "Kansas City, KS",
+  "country": "USA",
+  "lat": 39.1135,
+  "lng": -94.6265
+ },
+ "Kansas City, MO|USA": {
+  "city": "Kansas City, MO",
+  "country": "USA",
+  "lat": 39.1001,
+  "lng": -94.5781
  },
  "Karnal|IND": {
   "city": "Karnal",
@@ -2824,6 +2848,12 @@
   "country": "USA",
   "lat": 44.9741,
   "lng": -93.5066
+ },
+ "Wellington, FL|USA": {
+  "city": "Wellington, FL",
+  "country": "USA",
+  "lat": 26.655,
+  "lng": -80.2375
  },
  "Westport|USA": {
   "city": "Westport",

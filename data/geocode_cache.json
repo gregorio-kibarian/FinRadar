@@ -508,6 +508,10 @@
   "lat": 48.8737,
   "lng": 2.3104
  },
+ "encino, ca|usa": {
+  "lat": 34.1591,
+  "lng": -118.5016
+ },
  "ernakulam|ind": {
   "lat": 9.9837,
   "lng": 76.274
@@ -789,6 +793,14 @@
  "kanpur|ind": {
   "lat": 26.4609,
   "lng": 80.3218
+ },
+ "kansas city, ks|usa": {
+  "lat": 39.1135,
+  "lng": -94.6265
+ },
+ "kansas city, mo|usa": {
+  "lat": 39.1001,
+  "lng": -94.5781
  },
  "karnal|ind": {
   "lat": 29.7256,
@@ -1746,6 +1758,10 @@
  "wayne, pa|usa": {
   "lat": 41.6264,
   "lng": -75.3045
+ },
+ "wellington, fl|usa": {
+  "lat": 26.655,
+  "lng": -80.2375
  },
  "west conshohocken, pa|usa": {
   "lat": 40.0698,
