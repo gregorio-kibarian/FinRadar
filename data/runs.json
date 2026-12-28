@@ -1007,5 +1007,122 @@
   "cities": 495,
   "located_share": 0.752,
   "geocoded": 4
+ },
+ {
+  "at": "2026-12-28T06:13:05+00:00",
+  "kind": "discover",
+  "sources_ok": 5,
+  "sources_failed": {},
+  "new": [],
+  "gone": {
+   "wikipedia-list-of-investment-banks": [
+    "Brewin Dolphin"
+   ],
+   "kadoa-quant-jobs": [
+    "Archimed",
+    "GAM Investments",
+    "Marshall Wace",
+    "Norges Bank Investment Management",
+    "Systematica Investments"
+   ],
+   "nu-fintech-quant-internships": [
+    "Cubist Systematic Strategies"
+   ]
+  },
+  "boards_added": []
+ },
+ {
+  "at": "2026-12-28T06:13:06+00:00",
+  "kind": "wikidata",
+  "items": 0,
+  "linked_by_search": [],
+  "website_mismatch": [],
+  "untrusted": [],
+  "no_article": 106
+ },
+ {
+  "at": "2026-12-28T06:32:41+00:00",
+  "kind": "careers_pages",
+  "checked": 288,
+  "boards": {
+   "unreachable": 7,
+   "accept": 1
+  },
+  "status": {
+   "custom_page": 68,
+   "ats": 139,
+   "no_website": 20,
+   "site_http_0": 9,
+   "ats_unsupported": 16,
+   "ats_pending": 8,
+   "not_found": 7,
+   "site_http_403": 20,
+   "unchecked": 3,
+   "site_http_404": 1
+  },
+  "accepted_boards": {
+   "greenhouse": 68,
+   "lever": 7,
+   "workday": 61,
+   "bamboohr": 1,
+   "ashby": 6,
+   "oracle": 14,
+   "workable": 3,
+   "breezy": 1,
+   "eightfold": 2,
+   "smartrecruiters": 1
+  }
+ },
+ {
+  "at": "2026-12-28T06:32:41+00:00",
+  "kind": "probe",
+  "probed": 0,
+  "accepted": 0,
+  "rejected": 0,
+  "found": []
+ },
+ {
+  "at": "2026-12-28T06:34:02+00:00",
+  "kind": "careers_llm",
+  "pages": 68,
+  "read": 0,
+  "unchanged": 0,
+  "errors": 3,
+  "switched_to_board": 0,
+  "roles": 0,
+  "usage": {
+   "backend": null,
+   "model": "claude-haiku-5-5",
+   "calls": 0,
+   "refusals": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ {
+  "at": "2026-12-28T06:34:02+00:00",
+  "kind": "jobs",
+  "baseline": false,
+  "boards_checked": 181,
+  "boards_ok": 164,
+  "errors": {
+   "castleton-commodities-international|workday|osv-cci.wd1.myworkdayjobs.com|osv-cci|CCICareers": "RuntimeError: workday: HTTP 422"
+  },
+  "jobs_open": 9064,
+  "jobs_new": 31,
+  "jobs_closed": 52,
+  "jobs_rejected": 86,
+  "per_sector": {
+   "ib": 5568,
+   "commodities": 321,
+   "quant": 3186
+  },
+  "boards_judged": {
+   "pending": 16
+  },
+  "boards_retired": [],
+  "cities": 495,
+  "located_share": 0.754,
+  "geocoded": 0
  }
 ]
