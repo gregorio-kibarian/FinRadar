@@ -6097,7 +6097,7 @@
     "token": "guggenheim.wd1.myworkdayjobs.com|guggenheim|Guggenheim_Partners",
     "found_by": "careers_page",
     "pending_since": "2026-12-14T21:31:36+00:00",
-    "pending_why": "postings carry its name \"Guggenheim Partners\", but none of its 5 roles is a investment banking role today"
+    "pending_why": "postings carry its domain guggenheimpartners.com, but none of its 5 roles is a investment banking role today"
    }
   ],
   "careers_checked_at": "2026-12-28T06:31:01+00:00"
@@ -9030,7 +9030,7 @@
    "tradinginterview-energy-commodity-firms"
   ],
   "seed_boards": [],
-  "careers_status": "custom_page",
+  "careers_status": "ats",
   "lat": 47.2119,
   "lng": 8.5107,
   "location_precision": "city",
@@ -9038,7 +9038,14 @@
    "searched_at": "2026-12-14T21:27:19+00:00"
   },
   "careers_checked_at": "2026-12-28T06:31:01+00:00",
-  "probed_at": "2026-12-14T21:40:18+00:00"
+  "probed_at": "2026-12-14T21:40:18+00:00",
+  "ats": {
+   "type": "smartrecruiters",
+   "token": "metgroup",
+   "found_by": "render",
+   "accepted_at": "2026-12-29T06:39:29+00:00",
+   "why": "postings carry its name \"MET Group\"; 100% of 26 readable roles are about commodities trading"
+  }
  },
  {
   "id": "mft-energy",
@@ -12856,7 +12863,7 @@
    "token": "troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice",
    "found_by": "seed",
    "pending_since": "2026-12-14T21:54:26+00:00",
-   "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 123 roles is a quantitative finance role today"
+   "pending_why": "postings carry its name \"T. Rowe Price\", but none of its 122 roles is a quantitative finance role today"
   },
   "careers_status": "ats_pending",
   "seed_boards": [

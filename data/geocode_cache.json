@@ -333,6 +333,10 @@
   "lat": 46.8956,
   "lng": -71.2908
  },
+ "charleston, sc|usa": {
+  "lat": 32.821,
+  "lng": -79.9561
+ },
  "chattanooga, tn|usa": {
   "lat": 35.0457,
   "lng": -85.3095
@@ -537,6 +541,10 @@
   "lat": 32.9266,
   "lng": -96.8961
  },
+ "farmington hills, mi|usa": {
+  "lat": 42.4853,
+  "lng": -83.3772
+ },
  "federal way, wa|usa": {
   "lat": 47.3135,
   "lng": -122.3393
@@ -571,6 +579,7 @@
   "lat": 50.1106,
   "lng": 8.6821
  },
+ "frankfurt, de|usa": null,
  "franklin, tn|usa": {
   "lat": 35.9252,
   "lng": -86.8689
@@ -913,6 +922,10 @@
  "little rock, ar|usa": {
   "lat": 34.7465,
   "lng": -92.2896
+ },
+ "livermore, ca|usa": {
+  "lat": 37.6821,
+  "lng": -121.7681
  },
  "lloydminster|can": {
   "lat": 53.28,
@@ -1545,6 +1558,10 @@
  "sirsa|ind": {
   "lat": 29.6063,
   "lng": 74.9037
+ },
+ "sofia|bgr": {
+  "lat": 42.6977,
+  "lng": 23.3217
  },
  "solapur|ind": {
   "lat": 17.8499,

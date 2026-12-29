@@ -191,6 +191,12 @@
   "lat": 43.3249,
   "lng": -79.7967
  },
+ "Baar|CHE": {
+  "city": "Baar",
+  "country": "CHE",
+  "lat": 47.1963,
+  "lng": 8.5295
+ },
  "Bahia Blanca|ARG": {
   "city": "Bahia Blanca",
   "country": "ARG",
@@ -425,6 +431,12 @@
   "lat": 50.8503,
   "lng": 4.3517
  },
+ "Bucharest|ROU": {
+  "city": "Bucharest",
+  "country": "ROU",
+  "lat": 44.4268,
+  "lng": 26.1025
+ },
  "Budapest|HUN": {
   "city": "Budapest",
   "country": "HUN",
@@ -526,6 +538,12 @@
   "country": "IND",
   "lat": 30.7334,
   "lng": 76.7797
+ },
+ "Charleston, SC|USA": {
+  "city": "Charleston, SC",
+  "country": "USA",
+  "lat": 32.821,
+  "lng": -79.9561
  },
  "Charlotte|USA": {
   "city": "Charlotte",
@@ -790,6 +808,12 @@
   "country": "CAN",
   "lat": 45.9488,
   "lng": -66.6292
+ },
+ "Farmington Hills, MI|USA": {
+  "city": "Farmington Hills, MI",
+  "country": "USA",
+  "lat": 42.4853,
+  "lng": -83.3772
  },
  "Federal Way, WA|USA": {
   "city": "Federal Way, WA",
@@ -1397,6 +1421,12 @@
   "lat": 34.7465,
   "lng": -92.2896
  },
+ "Livermore, CA|USA": {
+  "city": "Livermore, CA",
+  "country": "USA",
+  "lat": 37.6821,
+  "lng": -121.7681
+ },
  "London|CAN": {
   "city": "London",
   "country": "CAN",
@@ -1456,6 +1486,12 @@
   "country": "LUX",
   "lat": 49.6116,
   "lng": 6.1319
+ },
+ "Lyon|FRA": {
+  "city": "Lyon",
+  "country": "FRA",
+  "lat": 45.764,
+  "lng": 4.8357
  },
  "Lévis|CAN": {
   "city": "Lévis",
@@ -2434,6 +2470,12 @@
   "country": "IND",
   "lat": 29.6063,
   "lng": 74.9037
+ },
+ "Sofia|BGR": {
+  "city": "Sofia",
+  "country": "BGR",
+  "lat": 42.6977,
+  "lng": 23.3217
  },
  "Solapur|IND": {
   "city": "Solapur",
