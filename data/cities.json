@@ -515,6 +515,12 @@
   "lat": -22.9056,
   "lng": -47.0596
  },
+ "Camrose|CAN": {
+  "city": "Camrose",
+  "country": "CAN",
+  "lat": 53.0131,
+  "lng": -112.8406
+ },
  "Canonsburg, PA|USA": {
   "city": "Canonsburg, PA",
   "country": "USA",
@@ -706,6 +712,12 @@
   "country": "IRL",
   "lat": 53.3498,
   "lng": -6.2603
+ },
+ "Duncan|CAN": {
+  "city": "Duncan",
+  "country": "CAN",
+  "lat": 48.7787,
+  "lng": -123.708
  },
  "Dunnville|CAN": {
   "city": "Dunnville",
@@ -934,6 +946,12 @@
   "country": "GBR",
   "lat": 55.8642,
   "lng": -4.2518
+ },
+ "Goderich|CAN": {
+  "city": "Goderich",
+  "country": "CAN",
+  "lat": 43.7431,
+  "lng": -81.7111
  },
  "Granada Hills, CA|USA": {
   "city": "Granada Hills, CA",
@@ -1258,6 +1276,12 @@
   "country": "CAN",
   "lat": 45.45,
   "lng": -73.8667
+ },
+ "Kitchener|CAN": {
+  "city": "Kitchener",
+  "country": "CAN",
+  "lat": 43.4513,
+  "lng": -80.4928
  },
  "Knoxville, TN|USA": {
   "city": "Knoxville, TN",

@@ -297,6 +297,10 @@
   "lat": -22.9056,
   "lng": -47.0596
  },
+ "camrose|can": {
+  "lat": 53.0131,
+  "lng": -112.8406
+ },
  "candiac|can": {
   "lat": 45.3868,
   "lng": -73.5164
@@ -472,6 +476,10 @@
   "lng": -2.3333
  },
  "dubai|hkg": null,
+ "duncan|can": {
+  "lat": 48.7787,
+  "lng": -123.708
+ },
  "dunnville|can": {
   "lat": 42.9059,
   "lng": -79.6188
@@ -483,6 +491,10 @@
  "east hartford, ct|usa": {
   "lat": 41.7679,
   "lng": -72.6445
+ },
+ "east windsor, nj|usa": {
+  "lat": 40.2682,
+  "lng": -74.541
  },
  "eau claire, wi|usa": {
   "lat": 44.8113,
@@ -628,6 +640,10 @@
  "ghaziabad|ind": {
   "lat": 28.775,
   "lng": 77.4587
+ },
+ "goderich|can": {
+  "lat": 43.7431,
+  "lng": -81.7111
  },
  "granada hills, ca|usa": {
   "lat": 34.2662,
@@ -838,6 +854,10 @@
  "kirkland, wa|usa": {
   "lat": 47.6765,
   "lng": -122.2071
+ },
+ "kitchener|can": {
+  "lat": 43.4513,
+  "lng": -80.4928
  },
  "knoxville, tn|usa": {
   "lat": 35.9604,
