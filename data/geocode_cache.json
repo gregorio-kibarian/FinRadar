@@ -173,6 +173,10 @@
   "lat": 18.0207,
   "lng": 77.2487
  },
+ "biddeford, me|usa": {
+  "lat": 43.4926,
+  "lng": -70.4534
+ },
  "bihar|ind": {
   "lat": 25.6441,
   "lng": 85.9065
@@ -366,6 +370,10 @@
   "lat": 48.4286,
   "lng": -71.0637
  },
+ "chilliwack|can": {
+  "lat": 49.171,
+  "lng": -121.9526
+ },
  "chula vista, ca|usa": {
   "lat": 32.6401,
   "lng": -117.0842
@@ -393,6 +401,10 @@
  "coker|usa": {
   "lat": 33.246,
   "lng": -87.6878
+ },
+ "colorado springs, co|usa": {
+  "lat": 38.834,
+  "lng": -104.8253
  },
  "columbia, md|usa": {
   "lat": 39.2156,
@@ -684,6 +696,10 @@
  "greenwood village|usa": {
   "lat": 39.6172,
   "lng": -104.9508
+ },
+ "guelph|can": {
+  "lat": 43.5461,
+  "lng": -80.2493
  },
  "gulbarga|ind": {
   "lat": 17.331,
@@ -1543,6 +1559,10 @@
   "lat": 43.773,
   "lng": -79.2576
  },
+ "scottsdale, az|usa": {
+  "lat": 33.5967,
+  "lng": -111.891
+ },
  "secunderabad|ind": {
   "lat": 17.4337,
   "lng": 78.5007
@@ -1618,6 +1638,10 @@
  "stittsville|can": {
   "lat": 45.2585,
   "lng": -75.9206
+ },
+ "stratford|can": {
+  "lat": 43.3701,
+  "lng": -80.9818
  },
  "suffolk, va|usa": {
   "lat": 36.7281,

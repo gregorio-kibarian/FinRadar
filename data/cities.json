@@ -311,6 +311,12 @@
   "lat": 18.0207,
   "lng": 77.2487
  },
+ "Biddeford, ME|USA": {
+  "city": "Biddeford, ME",
+  "country": "USA",
+  "lat": 43.4926,
+  "lng": -70.4534
+ },
  "Bihar|IND": {
   "city": "Bihar",
   "country": "IND",
@@ -593,6 +599,12 @@
   "lat": 48.4286,
   "lng": -71.0637
  },
+ "Chilliwack|CAN": {
+  "city": "Chilliwack",
+  "country": "CAN",
+  "lat": 49.171,
+  "lng": -121.9526
+ },
  "Cincinnati|USA": {
   "city": "Cincinnati",
   "country": "USA",
@@ -616,6 +628,12 @@
   "country": "USA",
   "lat": 33.246,
   "lng": -87.6878
+ },
+ "Colorado Springs, CO|USA": {
+  "city": "Colorado Springs, CO",
+  "country": "USA",
+  "lat": 38.834,
+  "lng": -104.8253
  },
  "Columbia, TN|USA": {
   "city": "Columbia, TN",
@@ -994,6 +1012,12 @@
   "country": "CHN",
   "lat": 23.1291,
   "lng": 113.2644
+ },
+ "Guelph|CAN": {
+  "city": "Guelph",
+  "country": "CAN",
+  "lat": 43.5461,
+  "lng": -80.2493
  },
  "Gulbarga|IND": {
   "city": "Gulbarga",
@@ -2578,6 +2602,12 @@
   "country": "SWE",
   "lat": 59.3293,
   "lng": 18.0686
+ },
+ "Stratford|CAN": {
+  "city": "Stratford",
+  "country": "CAN",
+  "lat": 43.3701,
+  "lng": -80.9818
  },
  "Suffolk, VA|USA": {
   "city": "Suffolk, VA",
