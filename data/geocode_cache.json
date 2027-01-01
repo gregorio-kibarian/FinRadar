@@ -362,6 +362,10 @@
   "lat": 37.386,
   "lng": -77.5785
  },
+ "chesterville|can": {
+  "lat": 45.9628,
+  "lng": -71.8228
+ },
  "chhattisgarh|ind": {
   "lat": 21.6637,
   "lng": 81.8406
@@ -927,6 +931,10 @@
   "lat": 40.038,
   "lng": -76.3057
  },
+ "langley|can": {
+  "lat": 49.1039,
+  "lng": -122.657
+ },
  "las vegas, nv|usa": {
   "lat": 36.1674,
   "lng": -115.1484
@@ -1327,6 +1335,10 @@
   "lat": 42.3712,
   "lng": -83.4675
  },
+ "pointe claire|can": {
+  "lat": 45.4567,
+  "lng": -73.8067
+ },
  "pointe-claire|can": {
   "lat": 45.4567,
   "lng": -73.8067
@@ -1581,6 +1593,10 @@
   "lat": 53.5257,
   "lng": -113.2966
  },
+ "shimoga|ind": {
+  "lat": 14.0557,
+  "lng": 75.2381
+ },
  "silverdale, wa|usa": {
   "lat": 47.6594,
   "lng": -122.6766
@@ -1715,9 +1731,17 @@
   "lat": 48.4064,
   "lng": -89.2598
  },
+ "timmins|can": {
+  "lat": 48.4775,
+  "lng": -81.3304
+ },
  "timonium, md|usa": {
   "lat": 39.4368,
   "lng": -76.6187
+ },
+ "tirunelveli|ind": {
+  "lat": 8.5495,
+  "lng": 77.5805
  },
  "tiruppur|ind": {
   "lat": 10.7915,

@@ -155,6 +155,12 @@
   "lat": 33.749,
   "lng": -84.388
  },
+ "Auckland|NZL": {
+  "city": "Auckland",
+  "country": "NZL",
+  "lat": -36.8485,
+  "lng": 174.7633
+ },
  "Aurangabad|IND": {
   "city": "Aurangabad",
   "country": "IND",
@@ -580,6 +586,12 @@
   "country": "USA",
   "lat": 36.7168,
   "lng": -76.2494
+ },
+ "Chesterville|CAN": {
+  "city": "Chesterville",
+  "country": "CAN",
+  "lat": 45.9628,
+  "lng": -71.8228
  },
  "Chhattisgarh|IND": {
   "city": "Chhattisgarh",
@@ -1235,6 +1247,12 @@
   "lat": 26.9342,
   "lng": -80.0942
  },
+ "KINGSTON|CAN": {
+  "city": "KINGSTON",
+  "country": "CAN",
+  "lat": 44.3054,
+  "lng": -76.4284
+ },
  "Kalyan|IND": {
   "city": "Kalyan",
   "country": "IND",
@@ -1432,6 +1450,12 @@
   "country": "USA",
   "lat": 40.038,
   "lng": -76.3057
+ },
+ "Langley|CAN": {
+  "city": "Langley",
+  "country": "CAN",
+  "lat": 49.1039,
+  "lng": -122.657
  },
  "Las Vegas, NV|USA": {
   "city": "Las Vegas, NV",
@@ -2489,6 +2513,12 @@
   "lat": 53.5257,
   "lng": -113.2966
  },
+ "Shimoga|IND": {
+  "city": "Shimoga",
+  "country": "IND",
+  "lat": 14.0557,
+  "lng": 75.2381
+ },
  "Silverdale, WA|USA": {
   "city": "Silverdale, WA",
   "country": "USA",
@@ -2722,6 +2752,18 @@
   "country": "CAN",
   "lat": 48.4064,
   "lng": -89.2598
+ },
+ "Timmins|CAN": {
+  "city": "Timmins",
+  "country": "CAN",
+  "lat": 48.4775,
+  "lng": -81.3304
+ },
+ "Tirunelveli|IND": {
+  "city": "Tirunelveli",
+  "country": "IND",
+  "lat": 8.5495,
+  "lng": 77.5805
  },
  "Tiruppur|IND": {
   "city": "Tiruppur",
